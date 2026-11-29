@@ -9,6 +9,8 @@
 .sz-hero p{max-width:660px;font-size:17.5px;line-height:1.65;color:var(--muted);margin:0}
 .sz-lockup{height:56px;width:auto;display:block}
 .sz-herofilm{margin-top:40px}
+.sz-hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+.sz-hero-grid .sz-herofilm{margin-top:0}
 .sz-herofilm figcaption,.sz-film figcaption{font-size:14px;color:var(--muted);margin-bottom:10px}
 .sz-herofilm figcaption b,.sz-film figcaption b{color:var(--plum);font-weight:700}
 .sz-herofilm video,.sz-film video{width:100%;height:auto;aspect-ratio:16/9;display:block;border-radius:14px;border:1px solid var(--line);background:#000;object-fit:cover}
@@ -63,7 +65,7 @@
 .sz-foot-nav a{color:#CBBBDE;text-decoration:none;font-size:13.5px}
 .sz-ff{font-size:12.5px;color:#9A86B3;margin-top:18px}
 @media(max-width:900px){.sz-looks{grid-template-columns:1fr 1fr}}
-@media(max-width:820px){.sz-trio{grid-template-columns:1fr}.sz-duo{grid-template-columns:1fr}.sz-stills{grid-template-columns:1fr 1fr}.sz-hero{padding:44px 0 52px}}
+@media(max-width:820px){.sz-hero-grid{grid-template-columns:1fr}.sz-hero-grid .sz-herofilm{margin-top:28px}.sz-trio{grid-template-columns:1fr}.sz-duo{grid-template-columns:1fr}.sz-stills{grid-template-columns:1fr 1fr}.sz-hero{padding:44px 0 52px}}
 @media(max-width:560px){.sz-looks{grid-template-columns:1fr}.sz-stills{grid-template-columns:1fr}}
 @media (prefers-color-scheme:dark){.sz{--ink:#3D2B47;--muted:#6E5A78;--line:#EBDCCB;--card:#FFFFFF;color:#3D2B47;color-scheme:light}}
 </style></head><body><a class="skip" href="#main">Skip to content</a><header class="site-head"><div class="head-in"><a class="mark mark-logo" href="./" aria-label="madebydavidmartin, home"><img src="/img/logo-madebydavidmartin-portfolio.png" alt="madebydavidmartin portfolio" width="505" height="99"></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button><nav class="nav" id="site-nav" aria-label="Main"><a href="work.html">Creative Possibilities</a><a href="method.html">Method</a><span class="dd"><button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">Video Works<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><span class="dd-menu"><a href="seazn.html" aria-current="page">SEAZN</a><a href="skylet.html">SKYLET</a><a href="flamingo.html">FlaminGo</a><a href="fizzypop.html">Fizzy Pop</a><a href="orivex.html">ORIVEX ARC-7</a><a href="solentei.html">SOLENTEI 369</a><a href="occupied.html">OCCUPIED</a></span></span><a href="djc.html">DJC Media</a><span class="dd"><button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">David<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><span class="dd-menu"><a href="about.html">About</a><a href="video.html">Process</a></span></span><a href="https://jp.madebydavidmartin.com/" lang="ja">日本語</a><a class="nav-course" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener">Director&rsquo;s Chair Course</a></nav><a class="course-btn" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener"><span class="cb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span class="cb-tx"><b>Director&rsquo;s Chair</b><small>AI Enablement Course</small></span></a></div></header>
@@ -71,11 +73,15 @@
 
   <section class="sz-hero">
     <div class="sz-wrap">
+      <div class="sz-hero-grid">
+        <div>
       <img class="sz-lockup" src="img/seazn/SZ_lockup_A_plum_v2.svg" alt="SEAZN, the four-petal flower logo and the word seazn in plum">
       <div style="margin-top:30px"><span class="sz-kicker">Spec brand film &middot; Women&rsquo;s clothing</span></div>
       <h1>Always in <span class="sz-season">season.</span></h1>
       <p>A spec brand film for SEAZN, a young women&rsquo;s clothing brand with a collection for every season. One woman, Juno, walks through the year: cherry blossom in spring, a pool float in summer, falling leaves in autumn, snow in winter. The flower in the logo changes with her, a blossom, a sun, a leaf, a sparkle, and comes back whole on the end card.</p>
-      <figure class="sz-herofilm" style="margin-left:0;margin-right:0"><figcaption><b>Twenty seconds</b> &middot; The broadcast cut</figcaption><video controlsList="nodownload" controls playsinline preload="none" poster="img/seazn/SEAZN_poster_1920x1080.jpg" aria-label="SEAZN, Always in Season, the 20-second broadcast cut"><source src="video/SZ_Seasons_20s_v4_web.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/SZ_Seasons_20s_v4_web.mp4">Download the MP4</a>.</video></figure>
+        </div>
+      <figure class="sz-herofilm" style="margin:0"><figcaption><b>Twenty seconds</b> &middot; The broadcast cut</figcaption><video controlsList="nodownload" controls playsinline preload="none" poster="img/seazn/SEAZN_poster_1920x1080.jpg" aria-label="SEAZN, Always in Season, the 20-second broadcast cut"><source src="video/SZ_Seasons_20s_v4_web.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/SZ_Seasons_20s_v4_web.mp4">Download the MP4</a>.</video></figure>
+      </div>
     </div>
   </section>
 
