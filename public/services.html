@@ -231,6 +231,12 @@ body{margin:0}
 .svx .sx-field input:focus,.svx .sx-field select:focus,.svx .sx-field textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
 
 .svx .sx-form-group{grid-column:1/-1;font:600 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#14181D;margin-top:10px;padding-top:20px;border-top:1px solid rgba(20,24,29,.14)}
+.svx .sx-form-opt{background:#F2EEE6;border:1px solid rgba(20,24,29,.10);border-radius:12px;padding:20px 20px 6px;margin:4px 0 8px}
+.svx .sx-form-opt .sx-field select,.svx .sx-form-opt .sx-field input{background:#FFFFFF}
+.svx .sx-form-group{border:none;padding:0;margin:0 0 14px}
+.svx .sx-field input::placeholder,.svx .sx-field textarea::placeholder{color:rgba(20,24,29,.55)}
+.svx .sx-field input[data-other-for]{margin-top:10px}
+
 .svx .sx-hp{display:none!important}
 .svx .sx-form-btn{margin-top:22px;cursor:pointer}
 .svx .sx-form-note{margin:14px 0 0;font-size:15px;color:#14181D;min-height:1.2em}
@@ -252,7 +258,7 @@ body{margin:0}
     <h1>Commercial films, <em>from concept to final cut.</em></h1>
     <p class="sx-lede">I direct and produce commercials, product films and campaign content for brands. 15+ years of production experience, AI-powered production methods, and one director overseeing every frame.</p>
     <div class="sx-cta">
-     <a class="sx-btn sx-btn-p" href="#start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg>Start a project</a>
+     <a class="sx-btn sx-btn-p" href="#start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg>Start a conversation</a>
      <a class="sx-btn sx-btn-g" href="#work">See the work</a>
     </div>
    </div>
@@ -483,8 +489,8 @@ body{margin:0}
   </div>
  </div>
 <div class="sx-form-card" id="enquiry">
-<h3 class="sx-form-h">Start a project</h3>
-<p class="sx-form-sub">Thank you for thinking of Made by David Martin for your project. A few short answers are enough to start. You will get a first response on approach, fit and next steps, usually within one business day.</p>
+<h3 class="sx-form-h">Start a conversation</h3>
+<p class="sx-form-sub">Thank you for thinking of Made by David Martin. A few short answers are enough to start a conversation. You will get a first response on approach, fit and next steps, usually within one business day.</p>
 <form class="sx-form" id="sxEnquiryForm" method="POST" action="https://formsubmit.co/ae996f197f31cf8808c7b269f4fae994">
 <input type="hidden" name="_subject" value="New project enquiry from the services page">
 <input type="hidden" name="_template" value="table">
@@ -499,10 +505,11 @@ body{margin:0}
 <label class="sx-field"><span>Budget range</span><select name="budget"><option value="">Choose one</option><option>Under US$2,500</option><option>US$2,500 to US$5,000</option><option>US$5,000 to US$10,000</option><option>Over US$10,000</option><option>Not sure yet</option></select></label>
 <label class="sx-field"><span>Timeline</span><select name="timeline"><option value="">Choose one</option><option>A date is coming up</option><option>Within the next month</option><option>Flexible</option></select></label>
 <label class="sx-field sx-field-wide"><span>Tell me about the project *</span><textarea name="message" rows="5" required placeholder="What is the product or brand? Who is it for? What should the film make people feel or do?"></textarea></label>
-<div class="sx-form-group">Optional: a few choices that help me get closer to your vision</div><label class="sx-field"><span>Style of film</span><select name="style_genre"><option value="">Choose one</option><option>Product showcase</option><option>Brand story</option><option>Comedy</option><option>Cinematic and emotional</option><option>Music-led</option><option>Explainer, how it works</option></select></label><label class="sx-field"><span>Energy</span><select name="energy"><option value="">Choose one</option><option>Calm and premium</option><option>Warm and friendly</option><option>Upbeat</option><option>High energy</option><option>Bold and loud</option></select></label><label class="sx-field"><span>Main goal of the film</span><select name="main_goal"><option value="">Choose one</option><option>Sell the product</option><option>Launch something new</option><option>Build the brand</option><option>Explain how it works</option><option>Seasonal or gift sales</option></select></label><label class="sx-field"><span>Music</span><select name="music"><option value="">Choose one</option><option>Original song or jingle</option><option>A library music track</option><option>Light background music</option><option>No music</option><option>Not sure yet</option></select></label><label class="sx-field"><span>Voiceover</span><select name="voiceover"><option value="">Choose one</option><option>Yes, a voiceover</option><option>On-screen text instead</option><option>No voiceover</option><option>Not sure yet</option></select></label><label class="sx-field"><span>Where it will mainly run</span><select name="placement"><option value="">Choose one</option><option>Social media</option><option>Our website</option><option>Paid ads</option><option>In store or retail</option><option>Events</option><option>A mix of these</option></select></label>
 </div>
+<div class="sx-form-opt"><div class="sx-form-group">Optional: a few choices that help me get closer to your vision</div><div class="sx-form-grid"><label class="sx-field"><span>Style of film</span><select name="style_genre"><option value="">Choose one</option><option>Product showcase</option><option>Brand story</option><option>Comedy</option><option>Cinematic and emotional</option><option>Music-led</option><option>Explainer, how it works</option><option value="other">Other</option></select><input type="text" name="style_genre_other" placeholder="Type your own" data-other-for="style_genre" hidden></label><label class="sx-field"><span>Energy</span><select name="energy"><option value="">Choose one</option><option>Calm and premium</option><option>Warm and friendly</option><option>Upbeat</option><option>High energy</option><option>Bold and loud</option><option value="other">Other</option></select><input type="text" name="energy_other" placeholder="Type your own" data-other-for="energy" hidden></label><label class="sx-field"><span>Main goal of the film</span><select name="main_goal"><option value="">Choose one</option><option>Sell the product</option><option>Launch something new</option><option>Build the brand</option><option>Explain how it works</option><option>Seasonal or gift sales</option><option value="other">Other</option></select><input type="text" name="main_goal_other" placeholder="Type your own" data-other-for="main_goal" hidden></label><label class="sx-field"><span>Music</span><select name="music"><option value="">Choose one</option><option>Original song or jingle</option><option>A library music track</option><option>Light background music</option><option>No music</option><option>Not sure yet</option><option value="other">Other</option></select><input type="text" name="music_other" placeholder="Type your own" data-other-for="music" hidden></label><label class="sx-field"><span>Voiceover</span><select name="voiceover"><option value="">Choose one</option><option>Yes, a voiceover</option><option>On-screen text instead</option><option>No voiceover</option><option>Not sure yet</option><option value="other">Other</option></select><input type="text" name="voiceover_other" placeholder="Type your own" data-other-for="voiceover" hidden></label><label class="sx-field"><span>Where it will mainly run</span><select name="placement"><option value="">Choose one</option><option>Social media</option><option>Our website</option><option>Paid ads</option><option>In store or retail</option><option>Events</option><option>A mix of these</option><option value="other">Other</option></select><input type="text" name="placement_other" placeholder="Type your own" data-other-for="placement" hidden></label></div></div>
 <button type="submit" class="sx-btn sx-btn-p sx-form-btn">Send enquiry</button>
 <p class="sx-form-note" id="sxFormNote" role="status"></p>
+<p class="sx-form-note" style="margin-top:8px">Sending this starts a conversation, not a project. Nothing is booked or billed until we have talked and you have approved a written quote.</p>
 <p class="sx-form-alt">Prefer email? <a href="mailto:davidmartin-agent@muse.ai?subject=Video%20project%20enquiry">Write instead</a>.</p>
 </form>
 </div>
@@ -532,6 +539,8 @@ var f=document.getElementById('sxEnquiryForm');if(!f)return;
 var note=document.getElementById('sxFormNote');
 function done(){f.innerHTML='<p class="sx-form-done">Thanks. Your enquiry is on its way. You will hear back within one business day.</p>';}
 if(/[?&]sent=1/.test(location.search)){done();return;}
+
+document.querySelectorAll('select').forEach(function(s){var inp=s.parentElement.querySelector('input[data-other-for]');if(!inp)return;s.addEventListener('change',function(){if(s.value==='other'){inp.hidden=false;inp.focus();}else{inp.hidden=true;inp.value='';}});});
 f.addEventListener('submit',function(e){
 e.preventDefault();
 note.textContent='Sending...';
