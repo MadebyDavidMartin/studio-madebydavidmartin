@@ -207,7 +207,8 @@ main .cine::after{opacity:1;inset:0 auto;left:50%;width:100vw;transform:translat
 .kwq blockquote{margin:0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(24px,3.2vw,36px);line-height:1.28;color:var(--ink)}
 .kwq figcaption{margin-top:16px;font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
 .kwq::before{content:"";display:block;width:30px;height:3px;background:#D85A20;margin:0 auto 22px}
-.kwq-white{background:var(--band-white);box-shadow:0 0 0 100vmax var(--band-white);clip-path:inset(0 -100vmax);border-bottom:none}
+.kwq-white{background:#FFFFFF;box-shadow:0 0 0 100vmax #FFFFFF;clip-path:inset(0 -100vmax);border-bottom:none}
+@media (prefers-color-scheme:dark){.kwq-white{--ink:#15191C;--muted:#5C5F5E;--line:#E3DED3;color:#15191C;color-scheme:light}}
 </style>
 <style>
 /* Homepage contact form */
