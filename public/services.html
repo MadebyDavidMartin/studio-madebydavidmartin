@@ -215,12 +215,20 @@ body{margin:0}
 .svx .sx-kind-card blockquote{margin:0;font-family:var(--serif);font-size:21px;line-height:1.45;color:var(--ink)}
 .svx .sx-kind-card figcaption{margin-top:18px;font:500 11.5px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 .svx .sx-kind-sub{margin-top:14px;font-size:17.5px;line-height:1.6;color:var(--mut);max-width:56ch}
+.svx .sx-kind-card{position:relative;border:1px solid rgba(20,24,29,.08);box-shadow:0 14px 34px rgba(20,24,29,.10);padding:30px 28px 24px;transition:transform .25s ease}
+.svx .sx-kind-card::after{content:"\201C";position:absolute;top:0;right:16px;font:700 66px/1 var(--serif);color:rgba(216,90,32,.16)}
+.svx .sx-kind-card blockquote{font-size:22.5px}
+.svx .sx-kind-card:nth-child(3n+2)::before{background:var(--peach)}
+.svx .sx-kind-card:nth-child(3n)::before{background:#B34700}
+@media (min-width:861px){.svx .sx-kind-card:nth-child(odd){transform:rotate(-.7deg)}.svx .sx-kind-card:nth-child(even){transform:rotate(.7deg)}.svx .sx-kind-card:hover{transform:rotate(0deg) translateY(-4px)}}
+
 @media (max-width:1020px){.svx .sx-kind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.svx .sx-kind-grid{grid-template-columns:1fr}}
 
 /* ENQUIRY FORM */
 .svx .sx-form-card{max-width:1160px;margin-left:auto;margin-right:auto;margin-top:clamp(40px,5vw,56px);background:#FFFFFF;border:1px solid rgba(20,24,29,.10);box-shadow:0 24px 60px rgba(0,0,0,.35);border-radius:16px;padding:clamp(26px,3.4vw,40px)}
 .svx .sx-form-h{font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.6vw,30px);color:#14181D;margin:0 0 8px}
+.svx .sx-close .sx-form-card p{color:#14181D}
 .svx .sx-form-sub{color:#14181D;font-size:16px;line-height:1.6;max-width:60ch;margin:0 0 26px}
 .svx .sx-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
 .svx .sx-field{display:block}
@@ -231,7 +239,7 @@ body{margin:0}
 .svx .sx-field input:focus,.svx .sx-field select:focus,.svx .sx-field textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
 
 .svx .sx-form-group{grid-column:1/-1;font:600 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#14181D;margin-top:10px;padding-top:20px;border-top:1px solid rgba(20,24,29,.14)}
-.svx .sx-form-opt{background:#F2EEE6;border:1px solid rgba(20,24,29,.10);border-radius:12px;padding:20px 20px 6px;margin:4px 0 8px}
+.svx .sx-form-opt{background:#D85A20;border:1px solid rgba(20,24,29,.10);border-radius:12px;padding:22px 22px 28px;margin:26px 0 8px}
 .svx .sx-form-opt .sx-field select,.svx .sx-form-opt .sx-field input{background:#FFFFFF}
 .svx .sx-form-group{border:none;padding:0;margin:0 0 14px}
 .svx .sx-field input::placeholder,.svx .sx-field textarea::placeholder{color:rgba(20,24,29,.55)}
@@ -375,7 +383,7 @@ body{margin:0}
 </section>
 
 <!-- PROCESS -->
-<section class="sx-full sx-paper sx-sec" id="kind"><div class="sx-in"><h2>Kind Words</h2><p class="sx-kind-sub">Feedback from people who’ve seen and worked with my productions.</p><div class="sx-kind-grid"><figure class="sx-kind-card"><blockquote>“The best thing I’ve seen all year. That needs to be on our social media.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“Everyone absolutely loved it.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“Incredibly talented, great to work with, and exceptionally fast.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“I just wanted to thank you for your fantastic work on the videos!”</blockquote><figcaption>Marketing Professional · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“I love it! That’s amazing!”</blockquote><figcaption>Project Director</figcaption></figure><figure class="sx-kind-card"><blockquote>“I really like what you’ve done with the demo.”</blockquote><figcaption>Projects Director</figcaption></figure></div></div></section> <section class="sx-full sx-dark sx-sec" id="process">
+<section class="sx-full sx-paper sx-sec" id="kind" style="background:#FAEAD9"><div class="sx-in"><h2>Kind Words</h2><p class="sx-kind-sub">Feedback from people who’ve seen and worked with my productions.</p><div class="sx-kind-grid"><figure class="sx-kind-card"><blockquote>“The best thing I’ve seen all year. That needs to be on our social media.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“Everyone absolutely loved it.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“Incredibly talented, great to work with, and exceptionally fast.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“I just wanted to thank you for your fantastic work on the videos!”</blockquote><figcaption>Marketing Professional · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“I love it! That’s amazing!”</blockquote><figcaption>Project Director</figcaption></figure><figure class="sx-kind-card"><blockquote>“I really like what you’ve done with the demo.”</blockquote><figcaption>Projects Director</figcaption></figure></div></div></section> <section class="sx-full sx-dark sx-sec" id="process">
  <div class="sx-in">
   <div class="sx-sh">
    <span class="sx-idx sx-lbl">03 / Process</span>
