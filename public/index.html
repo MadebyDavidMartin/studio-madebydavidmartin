@@ -212,7 +212,14 @@ main .cine::after{opacity:1;inset:0 auto;left:50%;width:100vw;transform:translat
 </style>
 <style>
 /* Homepage contact form */
-.cform{max-width:680px;margin-top:26px}
+#contact{padding-top:clamp(64px,7vw,88px);padding-bottom:clamp(64px,7vw,88px)}
+#contact h2{color:var(--ink);margin:0 0 14px}
+#contact .lede{color:var(--muted);margin:0}
+.cform{max-width:720px;margin-top:32px}
+#contact .cform label{margin-bottom:18px}
+#contact .cform input,#contact .cform select,#contact .cform textarea{padding:13px 15px}
+#contact .cform button.btn-primary{background:#D85A20;border-color:#D85A20;color:#fff;margin-top:4px}
+#contact .cform button.btn-primary:hover{background:#B34700;border-color:#B34700}
 .cform-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
 .cform label{display:block;margin-bottom:16px}
 .cform label span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:7px}
@@ -485,11 +492,11 @@ main .cine::after{opacity:1;inset:0 auto;left:50%;width:100vw;transform:translat
   </div>
 </section>
 
-<section class="band cta-band-white"><div class="cta-in"><div><h2>Ready to direct something worth making?</h2><p>Creative direction, video, campaigns and AI-native production. Tell me what you&rsquo;re building.</p></div><a class="btn btn-primary" href="contact.html">Start a conversation &rarr;</a></div></section>
+<section class="band cta-band-white"><div class="cta-in"><div><h2>Ready to direct something worth making?</h2><p>Creative direction, video, campaigns and AI-native production. Tell me what you&rsquo;re building.</p></div></div></section>
 
 <section class="band band-white" id="contact"><div class="wrap">
-<h2>Get in touch</h2>
-<p class="lede" style="max-width:640px">Questions, ideas, or something you are thinking about making: send a note. I reply personally, usually within one business day.</p>
+<h2>Ready to direct something worth making?</h2>
+<p class="lede" style="max-width:640px">Start a conversation. Questions, ideas, or something you are thinking about making: send a note. I reply personally, usually within one business day.</p>
 <form class="cform" id="contactForm" action="https://formsubmit.co/ae996f197f31cf8808c7b269f4fae994" method="POST">
 <input type="hidden" name="_subject" value="New message from the studio homepage">
 <input type="hidden" name="_template" value="table">
