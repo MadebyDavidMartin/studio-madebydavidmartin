@@ -228,6 +228,18 @@ main .cine::after{opacity:1;inset:0 auto;left:50%;width:100vw;transform:translat
 .mk li{font-size:13.5px;border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--muted)}
 </style>
 
+<style>
+/* Demo reel hero (Nov 2026): replaces the feature box. Player column widened. */
+@media(min-width:901px){.cine-hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.demo-reel{background:#0B0B0D;border-radius:16px;padding:10px;box-shadow:0 30px 60px rgba(8,8,10,.5);outline:1px solid rgba(255,255,255,.16);outline-offset:-1px}
+.demo-reel video{display:block;width:100%;aspect-ratio:16/9;height:auto;border-radius:10px;background:#000}
+.demo-reel-cap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 6px 3px}
+.demo-reel-title{margin:0;font:500 12.5px/1.4 'Geist Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#F7F3EA}
+.demo-reel-link{font-size:13.5px;font-weight:600;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);border-radius:99px;padding:7px 13px;white-space:nowrap}
+.demo-reel-link:hover{border-color:#fff}
+@media(max-width:600px){.demo-reel-cap{flex-wrap:wrap}}
+</style>
+
 <section class="cine">
   <div class="cine-in">
     <div class="cine-hero">
@@ -237,15 +249,12 @@ main .cine::after{opacity:1;inset:0 auto;left:50%;width:100vw;transform:translat
         <div class="btns"><a class="btn btn-ghost btn-ghost-cine" href="method.html">The method</a><a class="btn btn-problems" href="work.html">Creative Possibilities</a></div>
       </div>
       <div class="cine-visual hero-latest">
-        <p class="hl-eyebrow">Recent work</p>
-        <div class="hl-card">
-          <div class="hl-top"><img class="hl-logo" src="img/seazn/SZ_lockup_A_cream_v2.svg" alt="SEAZN"><h2 class="hl-title" style="margin:0;font-size:clamp(19px,1.7vw,23px);text-align:right">SEAZN: &ldquo;Always in season.&rdquo;</h2></div>
-          <div class="hl-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/seazn/SEAZN_poster_1280x720.jpg" aria-label="SEAZN, Always in Season, a 20-second spec brand film"><source src="video/SZ_Seasons_20s_v4_web.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/SZ_Seasons_20s_v4_web.mp4">Download the MP4</a>.</video></div>
-          <div class="hl-body">
-            <div class="hl-row">
-              <p class="hl-specsline">20 seconds &middot; brand film</p>
-              <a class="hl-link" href="seazn.html">Watch all three cuts</a>
-            </div>
+        <p class="hl-eyebrow">Studio showreel</p>
+        <div class="demo-reel">
+          <video controlsList="nodownload" controls playsinline preload="none" poster="img/showreel-2026-poster.png" aria-label="Studio showreel 2026: commercials, brand worlds, product films and a short film by David Martin"><source src="video/showreel-2026.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/showreel-2026.mp4">Download the MP4</a>.</video>
+          <div class="demo-reel-cap">
+            <p class="demo-reel-title">Studio Showreel 2026 &middot; 1:38</p>
+            <a class="demo-reel-link" href="work.html">See selected work</a>
           </div>
         </div>
       </div>

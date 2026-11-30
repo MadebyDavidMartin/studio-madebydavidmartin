@@ -52,6 +52,11 @@ body{margin:0}
 .svx .sx-reel figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:14px;color:var(--nmut)}
 .svx .sx-reel figcaption a{color:#fff;text-decoration:none}
 .svx .sx-reel figcaption a:hover{color:var(--peach)}
+.svx .sx-reel-feature{margin-top:clamp(44px,5.5vw,72px)}
+.svx .sx-reel-head{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px;color:var(--peach)}
+.svx .sx-reel-feature video{box-shadow:0 32px 64px rgba(0,0,0,.45)}
+.svx .sx-hero .sx-reel-feature{animation:sxRise .9s cubic-bezier(.22,.7,.3,1) both;animation-delay:.26s}
+@media (prefers-reduced-motion: reduce){.svx .sx-hero .sx-reel-feature{animation:none}}
 .svx .sx-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--nline)}
 .svx .sx-fact{padding:24px 24px 0 0}
 .svx .sx-fact+.sx-fact{padding-left:24px;border-left:1px solid var(--nline)}
@@ -225,6 +230,11 @@ body{margin:0}
     <figcaption class="sx-lbl"><span>Now playing: SEAZN, 7 seconds</span><a href="seazn.html">View the campaign &rarr;</a></figcaption>
    </figure>
   </div>
+  <figure class="sx-reel sx-reel-feature">
+   <div class="sx-reel-head"><span class="sx-lbl">Studio showreel &middot; 2026</span><span class="sx-lbl">1:38</span></div>
+   <video controls playsinline preload="none" controlsList="nodownload" poster="img/showreel-2026-poster.png" src="video/showreel-2026.mp4" aria-label="Studio showreel 2026: commercials, brand worlds, product films and a short film"></video>
+   <figcaption class="sx-lbl"><span>Nine productions, one director</span><a href="work.html">See selected work &rarr;</a></figcaption>
+  </figure>
   <div class="sx-facts">
    <div class="sx-fact"><b>15+ years</b><span>Directing and producing video</span></div>
    <div class="sx-fact"><b>250+</b><span>Published productions</span></div>
