@@ -207,6 +207,16 @@ body{margin:0}
  .svx .sx-reel figcaption{flex-direction:column;gap:4px}
  .svx .sx-faq details p{padding-right:0}
 }
+
+/* KIND WORDS */
+.svx .sx-kind-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.svx .sx-kind-card{background:#fff;border:1px solid rgba(20,24,29,.12);border-radius:14px;padding:28px 26px 24px}
+.svx .sx-kind-card::before{content:"";display:block;width:28px;height:3px;background:var(--acc);margin-bottom:20px}
+.svx .sx-kind-card blockquote{margin:0;font-family:var(--serif);font-size:21px;line-height:1.45;color:var(--ink)}
+.svx .sx-kind-card figcaption{margin-top:18px;font:500 11.5px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.svx .sx-kind-sub{margin-top:14px;font-size:17.5px;line-height:1.6;color:var(--mut);max-width:56ch}
+@media (max-width:1020px){.svx .sx-kind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.svx .sx-kind-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body><a class="skip" href="#main">Skip to content</a><header class="site-head"><div class="head-in"><a class="mark mark-logo" href="./" aria-label="madebydavidmartin, home" target="_blank" rel="noopener"><img src="/img/logo-madebydavidmartin-portfolio.png" alt="madebydavidmartin portfolio" width="505" height="99"></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button><nav class="nav" id="site-nav" aria-label="Main"><a href="work.html" target="_blank" rel="noopener">Creative Possibilities</a><a href="method.html" target="_blank" rel="noopener">Method</a><span class="dd"><button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">Video Works<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><span class="dd-menu"><a href="seazn.html">SEAZN</a><a href="skylet.html" target="_blank" rel="noopener">SKYLET</a><a href="flamingo.html" target="_blank" rel="noopener">FlaminGo</a><a href="fizzypop.html" target="_blank" rel="noopener">Fizzy Pop</a><a href="orivex.html" target="_blank" rel="noopener">ORIVEX ARC-7</a><a href="solentei.html" target="_blank" rel="noopener">SOLENTEI 369</a><a href="occupied.html" target="_blank" rel="noopener">OCCUPIED</a></span></span><a href="djc.html" target="_blank" rel="noopener">DJC Media</a><span class="dd"><button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">David<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><span class="dd-menu"><a href="about.html" target="_blank" rel="noopener">About</a><a href="video.html" target="_blank" rel="noopener">Process</a></span></span><a href="https://jp.madebydavidmartin.com/work.html" lang="ja" target="_blank" rel="noopener">日本語</a><a class="nav-course" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener">Director&rsquo;s Chair Course</a></nav><a class="course-btn" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener"><span class="cb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span class="cb-tx"><b>Director&rsquo;s Chair</b><small>AI Enablement Course</small></span></a></div></header>
@@ -338,7 +348,7 @@ body{margin:0}
 </section>
 
 <!-- PROCESS -->
-<section class="sx-full sx-dark sx-sec" id="process">
+<section class="sx-full sx-paper sx-sec" id="kind"><div class="sx-in"><h2>Kind Words</h2><p class="sx-kind-sub">Feedback from people who’ve seen and worked with my productions.</p><div class="sx-kind-grid"><figure class="sx-kind-card"><blockquote>“The best thing I’ve seen all year. That needs to be on our social media.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“Everyone absolutely loved it.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“Incredibly talented, great to work with, and exceptionally fast.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“I just wanted to thank you for your fantastic work on the videos!”</blockquote><figcaption>Marketing Professional · Technology Company</figcaption></figure><figure class="sx-kind-card"><blockquote>“I love it! That’s amazing!”</blockquote><figcaption>Project Director</figcaption></figure><figure class="sx-kind-card"><blockquote>“I really like what you’ve done with the demo.”</blockquote><figcaption>Projects Director</figcaption></figure></div></div></section> <section class="sx-full sx-dark sx-sec" id="process">
  <div class="sx-in">
   <div class="sx-sh">
    <span class="sx-idx sx-lbl">03 / Process</span>
@@ -465,7 +475,7 @@ body{margin:0}
    </div>
   </div>
   <div class="sx-foot-cols">
-   <nav aria-label="Services page"><span class="sx-lbl">This page</span><a href="#work">Selected work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a></nav>
+   <nav aria-label="Services page"><span class="sx-lbl">This page</span><a href="#work">Selected work</a><a href="#services">Services</a><a href="#kind">Kind words</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a></nav>
    <nav aria-label="Films"><span class="sx-lbl">Films</span><a href="seazn.html">SEAZN</a><a href="skylet.html">SKYLET</a><a href="flamingo.html">flaminGO</a><a href="orivex.html">ORIVEX ARC-7</a><a href="occupied.html">OCCUPIED</a></nav>
    <nav aria-label="Studio"><span class="sx-lbl">Studio</span><a href="./">Portfolio home</a><a href="method.html">Method</a><a href="video.html">Process</a><a href="about.html">About</a><a href="https://jp.madebydavidmartin.com/work.html" lang="ja">日本語</a></nav>
   </div>
