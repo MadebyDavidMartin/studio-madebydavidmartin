@@ -468,7 +468,7 @@ html,body{overflow-x:clip}
   --blue:#C15334; --blue-deep:#9C3D22; --tint:#F8E7DC; --pop:#C15334; --pop-tint:#F8E7DC; --on-blue:#FFFFFF;
   --night:#231A10; --night-2:#33281A; --night-line:rgba(182,255,46,.25); --night-muted:#C9BBA0; --glow:#B6FF2E;
   --r:4px;
-  --band-white:#FFFDF7; --band-sun:#FBEFC6; --band-pool:#DDEEEB; --band-blush:#F8E1D5; --band-sage:#E7ECDA;
+  --band-white:#FFFFFF; --band-sun:#FBEFC6; --band-pool:#DDEEEB; --band-blush:#F8E1D5; --band-sage:#E7ECDA;
 }
 /* matte full-bleed color bands, Fizzy Pop style */
 main section.band-white{background:var(--band-white);box-shadow:0 0 0 100vmax var(--band-white);clip-path:inset(0 -100vmax)}
