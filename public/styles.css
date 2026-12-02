@@ -1,5 +1,5 @@
 /* David Martin: site styles v2 (professional, AI-first) */
-/* Palette v4 (Dec 2, 2026): Stride scheme. Clay Red #C15334, Bone White #F2E8DC, Acid Green #B6FF2E. */
+/* Palette v3 (Sept 27, 2026): ink, ivory, deep teal-green, brass. Chosen to move away from blue-on-white. */
 :root{--alt:#FFFFFF;
   --bg:#F2E8DC; --bg-2:#E9D9C3; --card:#FCF7EE;
   --ink:#15191C; --muted:#5C5F5E; --line:#DECBAF;
@@ -1191,10 +1191,10 @@ h1,h2{font-family:"Clash Display","Geist",sans-serif;letter-spacing:-.018em}
 .foot .ic{color:#F8E9BC}
 
 /* homepage green sections: pills lose the white boxes, buttons stay visible */
-#what-i-make .card-grid>div{background:transparent;border:1.5px solid #8A6D1B}
-#what-i-make .card-grid>div b{color:#8A6D1B}
-#what-i-make .card-grid.pills>div ul li{background:transparent;border-color:#8A6D1B;color:#8A6D1B}
-.band-sage .btn-line{color:#8A6D1B;border-color:#8A6D1B}
+#what-i-make .card-grid>div{background:transparent;border:1.5px solid #C15334}
+#what-i-make .card-grid>div b{color:#C15334}
+#what-i-make .card-grid.pills>div ul li{background:transparent;border-color:#C15334;color:#C15334}
+.band-sage .btn-line{color:#C15334;border-color:#C15334}
 .band-sage .btn-line:hover{background:#C15334;border-color:#C15334;color:#fff;box-shadow:none}
 
 /* about "From idea to finished work": steps as uniform boxes matching the video height */
