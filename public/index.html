@@ -133,7 +133,7 @@
 .btn-showcase-occ{display:inline-block;margin-top:16px;padding:11px 22px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;background:rgba(255,255,255,.15);color:#E8E3D9;border:1.5px solid rgba(255,255,255,.35);transition:background .15s,border-color .15s}
 .btn-showcase-occ:hover{background:rgba(255,255,255,.25);border-color:rgba(255,255,255,.6)}
 
-.showcase-box{margin:38px 0;padding:clamp(24px,3vw,40px);background:#FFFFFF;border:2px solid #E9A319;border-radius:22px;position:relative}/* Night-mode guard: this area is designed light (white). In dark mode the site palette flips text to light, which would wash out here, so the light values are pinned and text stays dark. */@media (prefers-color-scheme:dark){.showcase-box{--ink:#15191C;--muted:#5C5F5E;--line:#E3DED3;--card:#FFFDF9;--blue:#0E6B5C;--blue-deep:#0A5146;color:#15191C;color-scheme:light}}
+.showcase-box{margin:38px 0;padding:clamp(24px,3vw,40px);background:#FFFFFF;border:2px solid #E9A319;border-radius:22px;position:relative}/* Night-mode guard: this area is designed light (white). In dark mode the site palette flips text to light, which would wash out here, so the light values are pinned and text stays dark. */@media (prefers-color-scheme:dark){.showcase-box{--ink:#15191C;--muted:#5C5F5E;--line:#E3DED3;--card:#FFFDF9;--blue:#C15334;--blue-deep:#9C3D22;color:#15191C;color-scheme:light}}
 .trio-head{max-width:680px;margin-bottom:24px}
 .trio-head h3{font-size:clamp(22px,2.6vw,30px);margin:0 0 10px;letter-spacing:-.02em}
 .trio-head p{margin:0;font-size:16px;line-height:1.6;color:#5A4A3A}
@@ -150,13 +150,13 @@ main .cine::after{background:linear-gradient(90deg,rgba(8,8,10,.74),rgba(8,8,10,
 .cine-in{position:relative;z-index:1}
 @keyframes cineBgIn{from{opacity:0}to{opacity:var(--hero-photo-o,.8)}}
 @media (prefers-reduced-motion:reduce){.cine::before{animation:none;opacity:var(--hero-photo-o,.8)}}
-@media (prefers-color-scheme:dark){.cine{--ink:#2B2119;--muted:#6B5B4C;--line:#E3DED3;--card:#FFFDF9;--blue:#0E6B5C;--blue-deep:#0A5146;color:#2B2119;color-scheme:light}}
+@media (prefers-color-scheme:dark){.cine{--ink:#2B2119;--muted:#6B5B4C;--line:#E3DED3;--card:#FFFDF9;--blue:#C15334;--blue-deep:#9C3D22;color:#2B2119;color-scheme:light}}
 </style><style>
 /* ===== Page band rhythm (Oct 2026) ===== */
 @media(prefers-color-scheme:light){
 /* page accent: colored text matches banner */
 main{--blue:#C15334;--blue-deep:#9C3D22;}.cine-title em{color:#B6FF2E}.cine-sub{color:#000}
-main section.band-sage{background:#FDF8E7;box-shadow:0 0 0 100vmax #FDF8E7;clip-path:inset(0 -100vmax)}
+main section.band-sage{background:#E9D9C3;box-shadow:0 0 0 100vmax #E9D9C3;clip-path:inset(0 -100vmax)}
 main section.cta-band-white{background:#C15334;box-shadow:0 0 0 100vmax #C15334;color:#F7F3EA}
 main section.cta-band-white .cta-in h2{color:#F7F3EA}
 main section.cta-band-white .cta-in p{color:#F7F3EA}
@@ -333,14 +333,14 @@ main .cine::after{opacity:1;inset:0 auto;left:50%;width:100vw;transform:translat
 .show-grid .mini-prod p{flex:1}
 .show-grid .mini-prod .guide-link{align-self:flex-start}
 .page-pill{display:inline-block;vertical-align:middle;margin-left:14px;padding:9px 18px;border-radius:999px;background:#C15334;color:#fff;font:600 14px/1.2 var(--sans,'Geist',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap;transform:translateY(-4px)}
-.page-pill:hover{background:#B34A1A;color:#fff}
+.page-pill:hover{background:#9C3D22;color:#fff}
 .guide-link{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:999px;border:1.5px solid #C15334;color:#9C3D22;background:transparent;font:600 13.5px/1.2 var(--sans,'Geist',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap}
 .guide-link:hover{background:#C15334;color:#fff}
 @media (prefers-color-scheme:dark){.guide-link{color:#F0906C;border-color:#C15334}.guide-link:hover{background:#C15334;color:#fff}}
 @media(max-width:700px){.page-pill{margin-left:0;margin-top:10px;transform:none}}
 /* Showcase tightening (Oct 2026): boxes about 20% shorter */
 #selected-video .showcase-box{padding:clamp(18px,2.2vw,30px);margin:26px 0}
-#selected-video{background:#FFFFFF;box-shadow:0 0 0 100vmax #FFFFFF;clip-path:inset(0 -100vmax)}@media (prefers-color-scheme:dark){#selected-video{--ink:#15191C;--muted:#5C5F5E;--line:#E3DED3;--card:#FFFDF9;--blue:#0E6B5C;--blue-deep:#0A5146;color:#15191C;color-scheme:light}}
+#selected-video{background:#FFFFFF;box-shadow:0 0 0 100vmax #FFFFFF;clip-path:inset(0 -100vmax)}@media (prefers-color-scheme:dark){#selected-video{--ink:#15191C;--muted:#5C5F5E;--line:#E3DED3;--card:#FFFDF9;--blue:#C15334;--blue-deep:#9C3D22;color:#15191C;color-scheme:light}}
 #selected-video .flag-card .fc-body{padding:20px 24px 20px 0}
 #selected-video .flag-card h3{font-size:clamp(22px,2.6vw,30px)}
 .sb-occ .occ-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,2.4vw,32px)}
