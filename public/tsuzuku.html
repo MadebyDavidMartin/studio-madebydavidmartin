@@ -59,6 +59,7 @@
 .tz-foot-btns a{border-radius:999px;padding:12px 22px;font-weight:700;font-size:15px;text-decoration:none}
 .tz-foot-btns .b1{background:var(--yuzu);color:var(--sumi)}
 .tz-foot-btns .b2{border:1.5px solid rgba(246,240,223,.55);color:var(--cream)}
+footer.tz-foot .tz-foot-btns a.b1,footer.tz-foot .tz-foot-btns a.b2{color:#fff}/* CTA white on dark green: --sumi/--cream are scoped to main.tz and never reach this footer, so the var() colours fell back to the global dark link colour */
 .tz-foot-nav{display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid rgba(246,240,223,.22);padding-top:22px;margin-top:36px}
 .tz-foot-nav a{color:#BFD8C8;text-decoration:none;font-size:13.5px}
 .tz-ff{font-size:12.5px;color:#8FAF9B;margin-top:18px}
