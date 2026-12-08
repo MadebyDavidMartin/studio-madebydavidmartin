@@ -31,9 +31,11 @@
   --cl-line:rgba(242,237,227,.10); --cl-line2:rgba(242,237,227,.18);
 }
 html{scroll-behavior:smooth}
-body{background:var(--cl-ink);color:var(--cl-paper)}
+html,body{background:var(--cl-ink)!important}
+body{color:var(--cl-paper)}
 body::before{content:none}
 main.cl{display:block}
+.cl figure{margin:0}
 .cl a{color:inherit}
 .cl-eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--cl-gold2)}
 .cl-kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cl-gold2)}
@@ -140,6 +142,9 @@ main.cl{display:block}
 .cl-foot-nav a{font-size:14px;color:var(--cl-dim);text-decoration:none}
 .cl-foot-nav a:hover,.cl-foot-nav a[aria-current="page"]{color:var(--cl-gold2)}
 .cl-fine{margin-top:26px;font-size:13px;line-height:1.7;color:var(--cl-dim2);max-width:760px}
+@media (max-width:760px){
+  .cl-cover::after{background:linear-gradient(180deg,rgba(6,6,9,.30) 0%,rgba(6,6,9,0) 22%,rgba(6,6,9,.25) 48%,rgba(6,6,9,.88) 68%,rgba(6,6,9,.96) 100%)}
+}
 @media (min-width:760px){
   .cl-cover-in{padding-bottom:104px}
   .cl-stats{grid-template-columns:repeat(3,1fr)}
@@ -185,7 +190,6 @@ main.cl{display:block}
             <div class="cl-frame">
               <video id="clFilm" controls controlsList="nodownload" preload="metadata" playsinline poster="img/colossi-trailer-2026-poster.jpg?v=38" aria-label="COLOSSI, spec teaser trailer, 53 seconds: ancient stone gods wake across a Roman empire.">
                 <source src="video/colossi-trailer-2026.mp4?v=38" type="video/mp4">
-                <track kind="captions" src="video/colossi-trailer-2026.en.vtt" srclang="en" label="English" default>
                 Your browser does not support the video tag. <a href="video/colossi-trailer-2026.mp4?v=38">Download the COLOSSI trailer (MP4, 53 seconds)</a>.
               </video>
             </div>
