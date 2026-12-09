@@ -34,7 +34,7 @@ html{scroll-behavior:smooth}
 html,body{background:var(--pl-ink)!important}
 body{color:var(--pl-paper)}
 body::before{content:none}
-main.pl{display:block}
+main.pl{display:block;color:var(--pl-paper)}
 .pl figure{margin:0}
 .pl a{color:inherit}
 .pl-eyebrow{font-family:"Manrope",sans-serif;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--pl-amber)}
@@ -57,7 +57,7 @@ main.pl{display:block}
 .pl-band{padding:84px 20px;border-top:1px solid var(--pl-line);background:var(--pl-ink);box-shadow:0 0 0 100vmax var(--pl-ink);clip-path:inset(0 -100vmax);position:relative}
 .pl-band.alt{background:var(--pl-ink2);box-shadow:0 0 0 100vmax var(--pl-ink2)}
 .pl-wrap{max-width:1160px;margin:0 auto}
-.pl-band h2{font-size:clamp(36px,4.4vw,58px);margin:14px 0 18px}
+.pl-band h2{font-size:clamp(36px,4.4vw,58px);margin:14px 0 18px;color:var(--pl-paper)}
 .pl-lede{font-size:clamp(18px,2.2vw,23px);line-height:1.55;color:var(--pl-dim);max-width:820px}
 .pl-body{font-size:17px;line-height:1.65;color:var(--pl-dim);max-width:820px}
 .pl-body+.pl-body{margin-top:16px}
@@ -68,13 +68,13 @@ main.pl{display:block}
 .pl-hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline}
 .pl-hero-meta .pl-cred{font-family:"Manrope",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pl-dim)}
 .pl-hero-meta .pl-cred b{color:var(--pl-amber2);font-weight:700}
-.pl-poster{margin:30px 0 0}
+.pl figure.pl-poster{margin:30px 0 0}
 .pl-poster .pl-frame{position:relative;border:1px solid var(--pl-line2);background:#000;overflow:hidden}
 .pl-poster .pl-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
 .pl-poster .pl-frame video:focus-visible{outline:3px solid var(--pl-amber);outline-offset:2px}
 .pl-poster .pl-cap{margin-top:12px;font-family:"Manrope",sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pl-dim2)}
 .pl-poster .pl-cap b{color:var(--pl-dim);font-weight:700}
-.pl-hint{margin-top:14px;font-size:13.5px;line-height:1.6;color:var(--pl-dim2)}
+.pl p.pl-hint{margin-top:14px;font-size:13.5px;line-height:1.6;color:var(--pl-dim2)}
 .pl-hint a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--pl-amber2)}
 .pl-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--pl-line2);border:1px solid var(--pl-line2);margin-top:44px}
 .pl-stat{background:var(--pl-ink2);padding:22px 20px}
@@ -83,10 +83,10 @@ main.pl{display:block}
 .pl-stat span{display:block;margin-top:8px;font-size:13px;letter-spacing:.06em;color:var(--pl-dim)}
 /* story */
 .pl-story-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:start}
-.pl-tagline{margin-top:52px;font-family:"Manrope",sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,36px);line-height:1.2;color:var(--pl-amber)}
+.pl p.pl-tagline{margin-top:52px;font-family:"Manrope",sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,36px);line-height:1.2;color:var(--pl-amber)}
 .pl-tagline small{display:block;margin-top:10px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:.62em;color:var(--pl-dim)}
 .pl-shows{margin-top:30px;padding:0;list-style:none;display:grid;grid-template-columns:1fr;gap:12px;max-width:820px}
-.pl-shows li{position:relative;padding-left:26px;font-size:16px;line-height:1.6;color:var(--pl-dim)}
+.pl-shows li{position:relative;padding-left:26px;font-size:16px;line-height:1.6;color:var(--pl-paper)}
 .pl-shows li::before{content:"";position:absolute;left:2px;top:9px;width:10px;height:10px;background:var(--pl-amber);border-radius:2px}
 .pl-shows li b{color:var(--pl-paper)}
 .pl-poster-fig{border:1px solid var(--pl-line2);background:#000;overflow:hidden}
@@ -120,20 +120,21 @@ main.pl{display:block}
 .pl-gfx.light figcaption span{color:#5C5F5E}
 /* Night-mode guard: the light logo cell is designed light. In dark mode the site palette flips text to light, which would wash out here, so the light values are pinned and text stays dark. */
 @media (prefers-color-scheme:dark){.pl-gfx.light{--ink:#15191C;--muted:#5C5F5E;--line:#E3DED3;--card:#FFFDF9;--blue:#0E6B5C;--blue-deep:#0A5146;color:#12262A;color-scheme:light}}
-.pl-endcard{margin-top:16px;border:1px solid var(--pl-line2);background:#000;overflow:hidden}
+.pl figure.pl-endcard{margin-top:40px;border:1px solid var(--pl-line2);background:#000;overflow:hidden}
 .pl-endcard img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .pl-endcard figcaption{padding:13px 15px 15px;background:var(--pl-ink2)}
 .pl-endcard figcaption b{display:block;font-size:14px;font-weight:600;color:var(--pl-paper)}
 .pl-endcard figcaption span{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--pl-dim2)}
 /* credits */
+#credits .pl-kicker{color:var(--pl-paper)}
 .pl-credits-block{border:1px solid var(--pl-line2);background:var(--pl-ink2);padding:34px 30px;margin-top:8px}
 .pl-credits-list{margin:0;padding:0}
 .pl-credits-list>div{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid var(--pl-line)}
 .pl-credits-list>div:last-child{border-bottom:0;padding-bottom:0}
 .pl-credits-list>div:first-child{padding-top:0}
-.pl-credits-list dt{font-family:"Manrope",sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--pl-dim2)}
+.pl-credits-list dt{font-family:"Manrope",sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--pl-paper)}
 .pl-credits-list dd{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(20px,2.4vw,25px);line-height:1.4;color:var(--pl-paper)}
-.pl-disclaimer{margin-top:26px;font-size:15px;line-height:1.65;color:var(--pl-dim)}
+.pl p.pl-disclaimer{margin-top:26px;font-size:15px;line-height:1.65;color:var(--pl-dim)}
 .pl-disclaimer b{color:var(--pl-paper)}
 /* footer */
 .pl-foot{padding:84px 20px 44px;border-top:1px solid var(--pl-line);background:var(--pl-ink2);box-shadow:0 0 0 100vmax var(--pl-ink2);clip-path:inset(0 -100vmax)}
@@ -150,14 +151,14 @@ main.pl{display:block}
 .pl-foot-nav{margin-top:44px;padding-top:26px;border-top:1px solid var(--pl-line);display:flex;flex-wrap:wrap;gap:12px 24px}
 .pl-foot-nav a{font-size:14px;color:var(--pl-dim);text-decoration:none}
 .pl-foot-nav a:hover,.pl-foot-nav a[aria-current="page"]{color:var(--pl-amber2)}
-.pl-fine{margin-top:26px;font-size:13px;line-height:1.7;color:var(--pl-dim2);max-width:760px}
+.pl p.pl-fine{margin-top:26px;font-size:13px;line-height:1.7;color:var(--pl-dim2);max-width:760px}
 @media (max-width:760px){
   .pl-cover::after{background:linear-gradient(180deg,rgba(10,24,27,.32) 0%,rgba(10,24,27,0) 22%,rgba(10,24,27,.28) 48%,rgba(10,24,27,.88) 68%,rgba(10,24,27,.96) 100%)}
   .pl-cover-in{padding-bottom:40px}
   .pl-band.pl-hero{padding-top:48px}
   .pl-hero h2{margin-bottom:24px}
   .pl-hero-meta{gap:16px 22px}
-  .pl-poster{margin:44px -20px 0}
+  .pl figure.pl-poster{margin:44px -20px 0}
   .pl-poster .pl-cap{padding-left:20px;padding-right:20px}
 }
 @media (min-width:760px){
@@ -177,7 +178,7 @@ main.pl{display:block}
 </style>
 </head>
 <body>
-<header class="site-head"><div class="head-in"><a class="mark mark-logo" href="./" aria-label="madebydavidmartin, home"><img src="/img/logo-madebydavidmartin-portfolio.png" alt="madebydavidmartin portfolio" width="505" height="99"></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button><nav class="nav" id="site-nav" aria-label="Main"><a href="work.html">Creative Possibilities</a><a href="method.html">Method</a><span class="dd"><button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">Video<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><span class="dd-menu"><a href="pactline.html" aria-current="page">4:59</a><a href="colossi.html">COLOSSI</a><a href="tsuzuku.html">TSUZUKU</a><a href="seazn.html">SEAZN</a><a href="skylet.html">SKYLET</a><a href="flamingo.html">FlaminGo</a><a href="fizzypop.html">Fizzy Pop</a><a href="orivex.html">ORIVEX ARC-7</a><a href="solentei.html">SOLENTEI 369</a><a href="occupied.html">OCCUPIED</a></span></span><a href="djc.html">DJC Media</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://jp.madebydavidmartin.com/" lang="ja">日本語</a><a class="nav-course" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener">Director&rsquo;s Chair Course</a></nav><a class="course-btn" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener"><span class="cb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span class="cb-tx"><b>Director&rsquo;s Chair</b><small>AI Enablement Course</small></span></a></div></header>
+<header class="site-head"><div class="head-in"><a class="mark mark-logo" href="./" aria-label="madebydavidmartin, home"><img src="/img/logo-madebydavidmartin-portfolio.png" alt="madebydavidmartin portfolio" width="505" height="99"></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button><nav class="nav" id="site-nav" aria-label="Main"><a href="work.html">Creative Possibilities</a><a href="method.html">Method</a><span class="dd"><button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">Video<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><span class="dd-menu"><a href="pactline.html" aria-current="page">4:59</a><a href="orivex.html">ORIVEX ARC-7</a><a href="solentei.html">SOLENTEI 369</a><a href="colossi.html">COLOSSI</a><a href="occupied.html">OCCUPIED</a><a href="skylet.html">SKYLET</a><a href="seazn.html">SEAZN</a><a href="flamingo.html">FlaminGo</a><a href="tsuzuku.html">TSUZUKU</a><a href="fizzypop.html">Fizzy Pop</a></span></span><a href="djc.html">DJC Media</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://jp.madebydavidmartin.com/" lang="ja">日本語</a><a class="nav-course" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener">Director&rsquo;s Chair Course</a></nav><a class="course-btn" href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener"><span class="cb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span class="cb-tx"><b>Director&rsquo;s Chair</b><small>AI Enablement Course</small></span></a></div></header>
 
 <main class="pl">
   <section class="pl-cover" aria-labelledby="pl-title">
