@@ -121,7 +121,9 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
 @keyframes ap-spin{to{transform:rotate(360deg)}}
 .ap-vinyl.playing .ap-vinyl-disc{animation:ap-spin 3.5s linear infinite}
 .ap-vinyl:focus-visible{outline:3px solid #FFD23F;outline-offset:6px}
-.ap-song h2{font-size:clamp(26px,3.4vw,38px);margin:14px 0 12px;letter-spacing:-.01em}
+.ap-song h2{font-size:clamp(20px,2.5vw,32px);margin:14px 0 12px;letter-spacing:-.01em}
+.ap-song h2 span{display:block;white-space:nowrap}
+@media (max-width:760px){.ap-song h2 span{white-space:normal}}
 .ap-song audio{width:100%;max-width:560px;margin-top:18px;display:block}
 .ap-song-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:16px}
 .ap a.ap-song-dl{display:inline-block;background:#FFD23F;color:#0D0B1E;border:3px solid #0D0B1E;border-radius:999px;padding:16px 34px;font-size:16px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;box-shadow:6px 6px 0 #FF4FA3;transform:rotate(-1.2deg)}
@@ -320,7 +322,7 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
           <div class="ap-vinyl-hole"></div>
         </div>
         <div>
-          <h2 id="ap-song-h">The film cuts it at 74 seconds. The song does not stop there.</h2>
+          <h2 id="ap-song-h"><span>The film cuts it at 74 seconds.</span><span>The song does not stop there.</span></h2>
           <p class="ap-body">Already Playing runs a full <b>3 minutes 56 seconds</b> at 117 BPM, funk rap-pop generated in Suno, lyrics I drafted with Claude and revised myself.</p>
           <audio id="ap-song-audio" controls preload="none" src="audio/already-playing-full-song.mp3" aria-label="Already Playing, the full song, 3 minutes 56 seconds"></audio>
           <div class="ap-song-actions">
