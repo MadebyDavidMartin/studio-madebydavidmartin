@@ -87,6 +87,11 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
 @media (max-width:1300px){.ap-hero .ap-kai{right:calc(50% - 522px);bottom:374px;height:381px}}
 @media (max-width:760px){.ap-hero .ap-kai{display:none}}
 .ap figure.ap-player{margin:26px auto 0;max-width:669px;text-align:left}
+.ap-film-label{margin:44px auto 0;max-width:669px;text-align:left;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#FFD23F}
+.ap-film-label.first{margin-top:26px}
+.ap-film-label span{color:rgba(245,240,230,.65);letter-spacing:.08em}
+.ap-hero .ap-player{margin-top:14px}
+.ap-hero-log{max-width:669px;margin:16px auto 0;text-align:left}
 .ap-player .ap-frame{position:relative;border-radius:22px;padding:5px;background:linear-gradient(120deg,#FFD23F,#FF6A3D 30%,#FF4FA3 58%,#7C5CFF 100%);box-shadow:10px 10px 0 rgba(0,0,0,.55)}
 .ap-player .ap-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:17px}
 .ap-player .ap-frame video:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}
@@ -268,8 +273,9 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
 <main class="ap">
   <section class="ap-hero" aria-labelledby="ap-title">
     <div class="ap-wrap">
-      <p class="ap-hero-caption"><b>ALREADY PLAYING</b> &middot; Spec launch film &middot; 1:14</p>
+      <p class="ap-hero-caption">Two spec films &middot; One fictional music app &middot; In sync with your world</p>
       <h1 id="ap-title">11:11 SOUND CLUB</h1>
+      <p class="ap-film-label first">Film 1 &middot; Already Playing <span>&middot; Spec launch film &middot; 1:14</span></p>
       <figure class="ap-player" id="watch">
         <div class="ap-frame">
           <video controls controlsList="nodownload" playsinline preload="metadata" poster="img/already-playing/poster-v38.jpg" width="1920" height="1080" aria-label="ALREADY PLAYING, a 74 second spec launch film for 11:11 Sound Club: Kai walks through his town and every shop he enters becomes a different animation style.">
@@ -278,8 +284,17 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
           </video>
         </div>
       </figure>
-      <p class="ap-film-pill">Already Playing &middot; The launch film</p>
-      <p class="ap-logline">One song, five animation styles. A 74 second launch film for a music app in sync with your world. Now with a second film, SOUND CLUB UNIFIED, below.</p>
+      <p class="ap-logline ap-hero-log">One song, five animation styles. Kai walks through his town and every shop redraws the world.</p>
+      <p class="ap-film-label">Film 2 &middot; Sound Club Unified <span>&middot; Spec testimonial &middot; 0:44</span></p>
+      <figure class="ap-player">
+        <div class="ap-frame">
+          <video controls controlsList="nodownload" playsinline preload="metadata" poster="img/already-playing/same-second-poster.jpg" width="1920" height="1080" aria-label="SOUND CLUB UNIFIED, a 44 second photoreal spec testimonial for 11:11 Sound Club: Kai takes out an earbud in a supermarket and hears his song on the speakers at the exact same moment, then becomes his animated self.">
+            <source src="video/same-second-11-11-sound-club.mp4" type="video/mp4">
+            Your browser does not support the video tag. <a href="video/same-second-11-11-sound-club.mp4">Download the SOUND CLUB UNIFIED film (MP4, 44 seconds)</a>.
+          </video>
+        </div>
+      </figure>
+      <p class="ap-logline ap-hero-log">The real Kai tells it straight to camera. One earbud out, and his song is on the store speakers at the exact same second.</p>
       <div class="ap-chips" aria-label="Genres in the app">
         <span class="ap-chip c-sun">Funk</span>
         <span class="ap-chip c-mint">Hip-hop</span>
@@ -287,15 +302,14 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
         <span class="ap-chip c-sky">New</span>
       </div>
       <div class="ap-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="ap-spec"><b>Spec film.</b> 11:11 Sound Club, its app, artists and songs are fictional. Made with AI.</p>
+      <p class="ap-spec"><b>Spec films.</b> 11:11 Sound Club, its app, artists and songs are fictional. Made with AI.</p>
       <div class="ap-hero-meta">
-        <span><b>Spec launch film</b> &middot; Music app</span>
-        <span>Runtime <b>1:14</b></span>
+        <span><b>Two spec films</b> &middot; Music app</span>
+        <span>Runtimes <b>1:14 + 0:44</b></span>
         <span>Song <b>117 BPM</b></span>
-        <span>Looks <b>5</b></span>
+        <span>Looks <b>5 + photoreal</b></span>
       </div>
     </div>
-    <img class="ap-kai" src="img/already-playing/graphics/kai-cutout.png" alt="" aria-hidden="true" width="471" height="1000">
   </section>
 
 
@@ -324,17 +338,9 @@ main.ap{display:block;color:#F5F0E6;font-family:"Poppins",sans-serif}
 
   <section class="ap-band alt" id="same-second" aria-labelledby="ap-ss-h">
     <div class="ap-wrap">
-      <p class="ap-hero-caption"><b>SOUND CLUB UNIFIED</b> &middot; Spec testimonial &middot; 0:44</p>
+      <p class="ap-kicker k-mint">Sound Club Unified</p>
       <h2 id="ap-ss-h">The real Kai tells it straight.</h2>
-      <figure class="ap-player">
-        <div class="ap-frame">
-          <video controls controlsList="nodownload" playsinline preload="metadata" poster="img/already-playing/same-second-poster.jpg" width="1920" height="1080" aria-label="SOUND CLUB UNIFIED, a 44 second photoreal spec testimonial for 11:11 Sound Club: Kai takes out an earbud in a supermarket and hears his song on the speakers at the exact same moment, then becomes his animated self.">
-            <source src="video/same-second-11-11-sound-club.mp4" type="video/mp4">
-            Your browser does not support the video tag. <a href="video/same-second-11-11-sound-club.mp4">Download the SOUND CLUB UNIFIED film (MP4, 44 seconds)</a>.
-          </video>
-        </div>
-      </figure>
-      <p class="ap-film-pill">Sound Club Unified &middot; The testimonial</p>
+      
       <p class="ap-body">I made a second film in the same world, and this time Kai is real. Night, outside a supermarket, told straight to camera like an athlete film. He took one earbud out and his song was on the store speakers, at the exact same line. Then the real world and the animated one meet, and he becomes the Kai from ALREADY PLAYING.</p>
       <p class="ap-body">&ldquo;Same song, playing over the speakers. The exact same moment. It just felt like everything was connected. That&rsquo;s Four-One Sound Club.&rdquo;</p>
       <p class="ap-body">That is the idea under both films. 11:11 Sound Club hears the song playing around you and plays it in your ears at the same second. In sync with your world.</p>
