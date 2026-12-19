@@ -152,10 +152,11 @@ def make(p):
     D={k:dict(l=(k.replace('clip ','')+' clip' if n['k']=='clip' else k),t=n['t'],d=sorted(n['down']),u=[],m=imp(n)) for k,n in N.items()}
     extra=' This guide doesn\'t publish its prompts, so the file\'s prompt nodes are empty and ready to fill.' if fl else ''
     veon=' Veo and its last-frame input need checking in your workspace before S03 is built.' if veo else ''
+    flp='<p><b>What is missing here:</b> this guide explains how the film was made but doesn\'t publish the prompts. The workflow below shows every step, setting and connection, and you would add your own prompts.</p>' if fl else ''
     flr=' The guide also lists R2 and R5, which are look-up references and are not attached to a named shot, so they are left off the board.' if fl else ''
     lo='your own character, product or place' 
     sec=f'''<section class="fw" id="figma-weave" style='{sk}' aria-labelledby="fwh"><h2 id="fwh">The repeatable workflow, for Figma Weave</h2>
-<p class="lead">This guide produced one finished film. Here the same process is mapped as a node-based workflow: every prompt, image and clip is a node, wired in the order it runs. Someone else on a team can open it, swap a character, product or place, and make the next version without starting again.</p>
+<p class="lead">This guide produced one finished film. Here the same process is mapped as a node-based workflow: every prompt, image and clip is a node, wired in the order it runs. Someone else on a team can open it, swap a character, product or place, and make the next version without starting again.</p>{flp}
 <ul class="fwn"><li><b>{nodes}</b>nodes</li><li><b>{wires}</b>connections</li><li><b>{im}</b>images</li><li><b>{cl}</b>{"clip" if cl==1 else "clips"}</li></ul>
 <h3>The board</h3><p>Select any node to see what feeds it and what has to run again if it changes.</p>
 <div class="fwm"><div class="fwk">{'<span><i style="background:#8DB8FF"></i>Upload</span>' if up else ''}{'<span><i style="background:#FFB48C"></i>Reference</span>' if refs else ''}<span><i style="background:#FFD27A"></i>Start or end frame</span><span><i style="background:#C8A8FF"></i>Clip</span><span><i style="background:#1E7B46;border-radius:50%"></i>Has its own prompt node</span></div><div class="fws" tabindex="0" role="region" aria-label="Node map, scrolls sideways">{svg(p,N)}</div><div class="fwo" aria-live="polite"><b>{esc(key["id"])}, {esc(key["t"])}</b> has the widest reach. Change it and {imp(key)} run again.</div></div>
