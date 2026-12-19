@@ -130,7 +130,7 @@ def make(p):
     if g=='fizzypop-2026': sk=FZ
     sk+=f';--fo:{btn(g)}'
     goto='href="#figma-weave"'
-    ban=f'''<div class="fwb" style='{sk}'><div><b>This film is also a repeatable workflow</b><span>Every step is mapped as a node for Figma Weave, so a team can swap one part and rerun only what changes. {nodes} nodes, {wires} connections.</span></div><a class="go" {goto} data-fw>See the workflow</a></div>'''
+    ban=f'''<div class="fwb" style='{sk}'><div><b>Figma Weave workflow included</b><span>This guide includes a node-based plan of the production that a team can reuse and adapt. {nodes} nodes, {wires} connections.</span></div><a class="go" {goto} data-fw>View the workflow</a></div>'''
     rows=''
     if up: rows+=f'<tr><td>File</td><td>{up}</td><td>One image per node</td><td><code>file</code> goes to <code>image_1</code>, <code>image_2</code> and so on</td></tr>'
     rows+=f'<tr><td>Prompt</td><td>{im+cl}</td><td>{"The full prompt text for that step" if fl else "The full prompt text from this guide, pasted whole"}</td><td><code>prompt</code> goes to the <code>prompt</code> input of its image or video node</td></tr>'
@@ -152,19 +152,19 @@ def make(p):
     D={k:dict(l=(k.replace('clip ','')+' clip' if n['k']=='clip' else k),t=n['t'],d=sorted(n['down']),u=[],m=imp(n)) for k,n in N.items()}
     extra=' This guide doesn\'t publish its prompts, so the file\'s prompt nodes are empty and ready to fill.' if fl else ''
     veon=' Veo and its last-frame input need checking in your workspace before S03 is built.' if veo else ''
-    flp='<p><b>What is missing here:</b> this guide explains how the film was made but doesn\'t publish the prompts. The workflow below shows every step, setting and connection, and you would add your own prompts.</p>' if fl else ''
+    flp='<p><b>Please note:</b> this guide explains how the film was made but doesn\'t publish the prompts. The workflow below shows every step, setting and connection, and you would add your own prompts.</p>' if fl else ''
     flr=' The guide also lists R2 and R5, which are look-up references and are not attached to a named shot, so they are left off the board.' if fl else ''
     lo='your own character, product or place' 
-    sec=f'''<section class="fw" id="figma-weave" style='{sk}' aria-labelledby="fwh"><h2 id="fwh">The repeatable workflow, for Figma Weave</h2>
-<p class="lead">This guide produced one finished film. Here the same process is mapped as a node-based workflow: every prompt, image and clip is a node, wired in the order it runs. Someone else on a team can open it, swap a character, product or place, and make the next version without starting again.</p>{flp}
+    sec=f'''<section class="fw" id="figma-weave" style='{sk}' aria-labelledby="fwh"><h2 id="fwh">Figma Weave workflow</h2>
+<p class="lead">This section maps the production as a node-based workflow for Figma Weave. Each prompt, image and clip is a node, connected in the order it runs. A team can use it to change a character, product or location and produce a new version of the film.</p>{flp}
 <ul class="fwn"><li><b>{nodes}</b>nodes</li><li><b>{wires}</b>connections</li><li><b>{im}</b>images</li><li><b>{cl}</b>{"clip" if cl==1 else "clips"}</li></ul>
 <h3>The board</h3><p>Select any node to see what feeds it and what has to run again if it changes.</p>
 <div class="fwm"><div class="fwk">{'<span><i style="background:#8DB8FF"></i>Upload</span>' if up else ''}{'<span><i style="background:#FFB48C"></i>Reference</span>' if refs else ''}<span><i style="background:#FFD27A"></i>Start or end frame</span><span><i style="background:#C8A8FF"></i>Clip</span><span><i style="background:#1E7B46;border-radius:50%"></i>Has its own prompt node</span></div><div class="fws" tabindex="0" role="region" aria-label="Node map, scrolls sideways">{svg(p,N)}</div><div class="fwo" aria-live="polite"><b>{esc(key["id"])}, {esc(key["t"])}</b> has the widest reach. Change it and {imp(key)} run again.</div></div>
 <h3>Node settings</h3><div class="fwt"><table><tr><th>Node</th><th>How many</th><th>Set it to</th><th>How it connects</th></tr>{rows}</table></div>
 <h3>Run order</h3><ol class="st">{''.join(f"<li>{s}</li>" for s in st)}</ol>
-<h3>Make the next version</h3><p>Swap one input for {lo}, and only the steps that depend on it run again. Everything else stays as approved.</p><div class="fwt"><table><tr><th>Swap</th><th>What it is</th><th>What runs again</th></tr>{sw}</table></div>
+<h3>Creating a new version</h3><p>Replace one input with {lo}, then rerun the steps that depend on it. The remaining images and clips stay as approved.</p><div class="fwt"><table><tr><th>Input</th><th>What it is</th><th>What runs again</th></tr>{sw}</table></div>
 <details><summary>Every node and what connects to it</summary><div class="fwt"><table><tr><th>Node</th><th>Title</th><th>Inputs</th><th>Setting</th></tr>{wt}</table></div></details>
-<h3>Hand it to Claude</h3><p>The board file lists every node, {"setting" if fl else "prompt, setting"} and connection. With Figma connected to Claude, attach the file and send the request below.{extra}</p>
+<h3>Building the board with Claude</h3><p>The board file lists every node, {"setting" if fl else "prompt, setting"} and connection. With Figma connected to Claude, attach the file and send the request below.{extra}</p>
 <div class="fwa"><a class="go" href="/guides/weave/{g}-weave-board.json" download>Download the board file</a><button class="go alt" type="button" data-fwc>Copy the request</button></div><pre class="ask">{esc(ask)}</pre>
 <p class="note0">This board is mapped from the guide and hasn't been run in Weave yet; the film itself was made outside Weave. The method is proven on an earlier board: <a href="{PATH}">Flag on the Play</a>, 34 nodes, ran all its references and start frames in Weave. Image nodes use Nano Banana 2.1 because Nano Banana Pro wasn't offered in Weave when I built that board, so frames can differ slightly. Video nodes need a paid Weave plan.{veon}{flr}</p>
 </section>'''

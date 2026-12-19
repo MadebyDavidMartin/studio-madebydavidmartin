@@ -143,7 +143,7 @@ main.sl a{color:var(--sl-chrome)}
 
 <section class="sl-band sl-hero" id="film">
   <div class="wrap">
-    <p class="sl-lede">A 60-second commercial for a proof-of-concept luxury electric grand tourer. Brand, car, script, voice, score, graphics and edit, directed end to end. No cameras. No physical car. No road.</p>
+    <p class="sl-lede">A 60-second commercial for a proof-of-concept luxury electric grand tourer. Brand, car, script, voice, score, graphics and edit, directed end to end, without cameras, a physical car or a road.</p>
     <p class="sl-credit">Spec commercial &middot; SOLENTEI 369 is a concept brand and vehicle</p>
     <div class="sl-player"><video controlsList="nodownload" controls playsinline preload="none" poster="img/solentei/poster.jpg" aria-label="SOLENTEI 369: First Light, a 60-second spec commercial"><source src="video/solentei-first-light.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/solentei-first-light.mp4">Download the MP4</a>.</video></div>
     <div class="sl-stats" role="list">
@@ -164,15 +164,15 @@ main.sl a{color:var(--sl-chrome)}
     <div class="sl-body">
       <p><b>The challenge.</b> Produce a convincing luxury car commercial for an electric grand tourer that exists only as a description. The film had to hold up next to real launch work: one car, identical in every shot, on a real-feeling Pacific Northwest coast road, from blue hour to sunrise.</p>
       <p><b>The constraints.</b> Sixty seconds. A concept brand and vehicle, created from nothing: SOLENTEI and the 369. Every frame generated or assisted with AI tools. No badges, no licence plates, no motor sound, ever. The car travels in one screen direction and the sun rises on the same side of frame from the first shot to the last.</p>
-      <p><b>My role.</b> Brand, vehicle design brief, script, voice direction, score, graphics, edit. Directed end to end by one person, which is the point: the film&rsquo;s calm comes from a single coherent vision, not from a production department.</p>
-      <p><b>The result.</b> A finished 60-second commercial in fourteen shots, plus a chrome logo sting and an end card built as graphics. It plays like a real launch film because every decision, from the five locked sky phrases to the mix sitting at least 12 dB under the voice, was made the way a real launch film gets made.</p>
+      <p><b>My role.</b> Brand, vehicle design brief, script, voice direction, score, graphics, edit. I directed the whole production myself.</p>
+      <p><b>The result.</b> A finished 60-second commercial in fourteen shots, plus a chrome logo sting and an end card built as graphics. Details such as the five set sky descriptions and the mix levels under the voice follow the conventions of real launch films.</p>
     </div>
   </div>
 </section>
 
 <section class="sl-band" id="car">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">01 &middot; The car</p><h2>Write the car first.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">01 &middot; The car</p><h2>Write the car first</h2></div>
     <div class="sl-two">
       <div class="sl-body">
         <p>A believable car film starts with a believable car. Before a single image existed, the 369 had a written design brief: a long, low fastback silhouette, one continuous warm-white light bar across the nose, a deep-amber bar across the tail, flush handles, frameless windows, a panoramic glass roof.</p>
@@ -209,9 +209,9 @@ main.sl a{color:var(--sl-chrome)}
 
 <section class="sl-band alt" id="system">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">02 &middot; The consistency system</p><h2>Lock the car before it moves.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">02 &middot; The consistency system</p><h2>Keeping the car consistent</h2></div>
     <div class="sl-body">
-      <p>A car film fails the moment the car changes shape between shots. Generative video drifts, so the system was built to remove every chance for drift before any motion was generated.</p>
+      <p>Generative video tends to change a car’s shape from shot to shot, so the references were locked before any motion was generated.</p>
       <p><b>Seven master references.</b> The car from the front and the rear, the driver, the cabin, and three places: the cedar house, the cliff road, the lookout. <b>One canonical description</b> of the car, pasted word for word into every prompt and never paraphrased. <b>One approved keyframe per shot</b>, made as a still with the references attached, signed off before it was animated.</p>
       <p><b>No badges from the model.</b> Small emblems are where AI garbles detail, so the generated car carries none. The emblem lives only in the graphics, where it stays clean: the sting, the end card and the key visual. Licence plates are never named in a prompt, because naming the unwanted thing invites it. The fascias are described as clean and unbroken instead.</p>
       <p><b>Continuity rules.</b> The car always travels left to right. The sun always rises on frame right. The light bars are on in every shot from S01 to S13. The sky follows five fixed phrases, in order, so the warming progression cannot drift.</p>
@@ -232,30 +232,30 @@ main.sl a{color:var(--sl-chrome)}
 
 <section class="sl-band" id="shots">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">03 &middot; The fourteen shots</p><h2>One beat per shot.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">03 &middot; The fourteen shots</p><h2>Shot list</h2></div>
     <div class="sl-body"><p>Fourteen shots in seven beats: blue hour, departure, the road, details, her, first light, the lookout. Premium car films cut every three to five seconds even when they feel slow, so each shot was rendered short, with two angles on the important beats and a spare take if one failed.</p></div>
     <div class="sl-shots">
-      <article class="sl-shot"><img src="img/solentei/s01-light-wakes.jpg" alt="Shot 1: close three-quarter front of the car in darkness, light bar lit" loading="lazy"><div><p class="sl-tc"><b>S01 &middot; Light wakes</b><span>0:00 to 0:04</span></p><h3>The light bar wakes.</h3><p>Near-black. The front light bar illuminates from its centre outward and the glow spreads onto wet asphalt. Start and end frames were both made as stills, so the wake is a state change the model cannot improvise.</p><p class="sl-fix"><b>Fix</b>Fix: if the bar ever lit unevenly, the wake could be animated in the edit between the two stills with a centre-out mask.</p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s02-house.jpg" alt="Shot 2: the car parked by the cedar house in mist before dawn" loading="lazy"><div><p class="sl-tc"><b>S02 &middot; The house</b><span>0:04 to 0:08</span></p><h3>Stillness, then departure.</h3><p>The car small in frame on the wet gravel drive, one house window lit, mist between the cedars. The camera pulls back and rises. Nothing else moves.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s01-light-wakes.jpg" alt="Shot 1: close three-quarter front of the car in darkness, light bar lit" loading="lazy"><div><p class="sl-tc"><b>S01 &middot; Light wakes</b><span>0:00 to 0:04</span></p><h3>The light bar wakes</h3><p>Near-black. The front light bar illuminates from its centre outward and the glow spreads onto wet asphalt. Start and end frames were both made as stills, so the wake is a state change the model cannot improvise.</p><p class="sl-fix"><b>Fix</b>Fix: if the bar ever lit unevenly, the wake could be animated in the edit between the two stills with a centre-out mask.</p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s02-house.jpg" alt="Shot 2: the car parked by the cedar house in mist before dawn" loading="lazy"><div><p class="sl-tc"><b>S02 &middot; The house</b><span>0:04 to 0:08</span></p><h3>Stillness, then departure</h3><p>The car small in frame on the wet gravel drive, one house window lit, mist between the cedars. The camera pulls back and rises. Nothing else moves.</p><p class="sl-fix"><b>Fix</b></p></div></article>
       <article class="sl-shot"><img src="img/solentei/s03-hands.jpg" alt="Shot 3: her hands resting on the wool-wrapped steering wheel, screen glowing amber" loading="lazy"><div><p class="sl-tc"><b>S03 &middot; Hands on the wheel</b><span>0:08 to 0:11</span></p><h3>Her hands rest. The screen glows.</h3><p>A slow push in on hands that stay still. Omni Flash is weak on articulated motion, so the shot list leans on what it does well: light, mist, reflections, a car gliding. Hands rest; they do not perform.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s04-wheel-gravel.jpg" alt="Shot 4: the aero wheel low on the wet road as the car rolls out" loading="lazy"><div><p class="sl-tc"><b>S04 &middot; Rolling out</b><span>0:11 to 0:16</span></p><h3>The wheel starts turning.</h3><p>Wheel height, locked camera. The closed aero-disc turns over wet ground and carries the car out of frame, left to right, the direction it keeps for the whole film.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s05-road-above.jpg" alt="Shot 5: aerial view of the car small on the cliff road above the inlet at dusk" loading="lazy"><div><p class="sl-tc"><b>S05 &middot; The road from above</b><span>0:16 to 0:21</span></p><h3>Small car, large coast.</h3><p>An aerial drift. The car is a single bright point, its light bar the only lit thing on the cliff road. The power super sits in the corner: tri-motor all-wheel drive, silent, effortless power.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s06-chase-rear.jpg" alt="Shot 6: the rear of the car on the coast road at dusk, amber bar lit" loading="lazy"><div><p class="sl-tc"><b>S06 &middot; Chase from behind</b><span>0:21 to 0:24</span></p><h3>Follow the amber bar.</h3><p>Low behind the car as the road curves into mist. The camera matches the car&rsquo;s speed exactly, and the prompt states the road and its lane markings stay exactly as shown. A moving car must stay in its own lane.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s07-paint.jpg" alt="Shot 7: macro of fir reflections sliding over the graphite paint" loading="lazy"><div><p class="sl-tc"><b>S07 &middot; Paint reflections</b><span>0:24 to 0:26</span></p><h3>Firs slide over graphite.</h3><p>Macro. Reflections of fir trees and sky move across the curved flank and the bronze flake catches points of light. The aerodynamics super runs here: 0.19 Cd.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s08-wheel-motion.jpg" alt="Shot 8: close on the closed aero wheel turning, road blurring beneath" loading="lazy"><div><p class="sl-tc"><b>S08 &middot; Wheel in motion</b><span>0:26 to 0:29</span></p><h3>The wheel keeps its shape.</h3><p>Camera locked to the car, road streaking below. One move only, and slow. Anything faster breaks wheels and reflections in generation, so speed is added in the edit, never asked of the model.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s09-glass-roof.jpg" alt="Shot 9: rain beads on the panoramic glass roof, fir tops above" loading="lazy"><div><p class="sl-tc"><b>S09 &middot; Through the glass roof</b><span>0:29 to 0:32</span></p><h3>Rain on glass, firs passing.</h3><p>Looking straight up through the panoramic roof. Rain beads tremble, fir tops slide past. The interior super runs here: hand-finished wool and ash.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s10-mirror.jpg" alt="Shot 10: her eyes reflected in the rear-view mirror" loading="lazy"><div><p class="sl-tc"><b>S10 &middot; Eyes in the mirror</b><span>0:32 to 0:35</span></p><h3>Her eyes, once.</h3><p>In the mirror her eyes glance up and settle back on the road. She blinks once. In the edit this shot is cut before the source clip&rsquo;s later frames, where her eyes close and the moment reads wrong.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s11-window.jpg" alt="Shot 11: the driver in profile as the window lowers, the inlet beyond" loading="lazy"><div><p class="sl-tc"><b>S11 &middot; The window drops</b><span>0:35 to 0:40</span></p><h3>Let the world in.</h3><p>Her window lowers a few centimetres and the sound of the world blooms: waves, birds, firs. Start and end frames pin the window&rsquo;s two states. This is the loudest ambient moment in the film before the sunrise swell.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s12-sunrise.jpg" alt="Shot 12: sunrise breaking over the inlet and the snow-capped ridge" loading="lazy"><div><p class="sl-tc"><b>S12 &middot; The sun clears the ridge</b><span>0:40 to 0:43</span></p><h3>First light.</h3><p>No car. The sun&rsquo;s edge clears the ridge across the inlet and gold spills over the mist and the water. The orchestra arrives with it.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s13-first-light.jpg" alt="Shot 13: the hero tracking shot, gold light raking along the car on a bend" loading="lazy"><div><p class="sl-tc"><b>S13 &middot; First light on the car</b><span>0:43 to 0:48</span></p><h3>The hero shot.</h3><p>Low tracking camera as the car rounds the bend, gold light sweeping the flank and the bronze flake igniting. The range super runs here: up to 690 km. This frame also became the key visual and the poster.</p><p class="sl-fix"><b>Fix</b></p></div></article>
-      <article class="sl-shot"><img src="img/solentei/s14-lookout.jpg" alt="Shot 14: the driver standing by the parked car at the lookout, coffee in hand, facing sunrise" loading="lazy"><div><p class="sl-tc"><b>S14 &middot; The lookout</b><span>0:48 to 0:54</span></p><h3>Arriving, not arriving fast.</h3><p>The car parked at the pull-out. She stands a few steps back from the stone wall, steel cup in hand, back to camera, watching the sun over the water. Then black, and the end card.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s04-wheel-gravel.jpg" alt="Shot 4: the aero wheel low on the wet road as the car rolls out" loading="lazy"><div><p class="sl-tc"><b>S04 &middot; Rolling out</b><span>0:11 to 0:16</span></p><h3>The wheel starts turning</h3><p>Wheel height, locked camera. The closed aero-disc turns over wet ground and carries the car out of frame, left to right, the direction it keeps for the whole film.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s05-road-above.jpg" alt="Shot 5: aerial view of the car small on the cliff road above the inlet at dusk" loading="lazy"><div><p class="sl-tc"><b>S05 &middot; The road from above</b><span>0:16 to 0:21</span></p><h3>Aerial view of the road</h3><p>An aerial drift. The car is a single bright point, its light bar the only lit thing on the cliff road. The power super sits in the corner: tri-motor all-wheel drive, silent, effortless power.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s06-chase-rear.jpg" alt="Shot 6: the rear of the car on the coast road at dusk, amber bar lit" loading="lazy"><div><p class="sl-tc"><b>S06 &middot; Chase from behind</b><span>0:21 to 0:24</span></p><h3>Follow the amber bar</h3><p>Low behind the car as the road curves into mist. The camera matches the car&rsquo;s speed exactly, and the prompt states the road and its lane markings stay exactly as shown. A moving car must stay in its own lane.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s07-paint.jpg" alt="Shot 7: macro of fir reflections sliding over the graphite paint" loading="lazy"><div><p class="sl-tc"><b>S07 &middot; Paint reflections</b><span>0:24 to 0:26</span></p><h3>Firs slide over graphite</h3><p>Macro. Reflections of fir trees and sky move across the curved flank and the bronze flake catches points of light. The aerodynamics super runs here: 0.19 Cd.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s08-wheel-motion.jpg" alt="Shot 8: close on the closed aero wheel turning, road blurring beneath" loading="lazy"><div><p class="sl-tc"><b>S08 &middot; Wheel in motion</b><span>0:26 to 0:29</span></p><h3>The wheel keeps its shape</h3><p>Camera locked to the car, road streaking below. One move only, and slow. Anything faster breaks wheels and reflections in generation, so speed is added in the edit, never asked of the model.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s09-glass-roof.jpg" alt="Shot 9: rain beads on the panoramic glass roof, fir tops above" loading="lazy"><div><p class="sl-tc"><b>S09 &middot; Through the glass roof</b><span>0:29 to 0:32</span></p><h3>Rain on glass, firs passing</h3><p>Looking straight up through the panoramic roof. Rain beads tremble, fir tops slide past. The interior super runs here: hand-finished wool and ash.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s10-mirror.jpg" alt="Shot 10: her eyes reflected in the rear-view mirror" loading="lazy"><div><p class="sl-tc"><b>S10 &middot; Eyes in the mirror</b><span>0:32 to 0:35</span></p><h3>In the mirror</h3><p>In the mirror her eyes glance up and settle back on the road. She blinks once. In the edit this shot is cut before the source clip&rsquo;s later frames, where her eyes close and the moment reads wrong.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s11-window.jpg" alt="Shot 11: the driver in profile as the window lowers, the inlet beyond" loading="lazy"><div><p class="sl-tc"><b>S11 &middot; The window drops</b><span>0:35 to 0:40</span></p><h3>Let the world in</h3><p>Her window lowers a few centimetres and the sound of the world blooms: waves, birds, firs. Start and end frames pin the window&rsquo;s two states. This is the loudest ambient moment in the film before the sunrise swell.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s12-sunrise.jpg" alt="Shot 12: sunrise breaking over the inlet and the snow-capped ridge" loading="lazy"><div><p class="sl-tc"><b>S12 &middot; The sun clears the ridge</b><span>0:40 to 0:43</span></p><h3>First light</h3><p>No car. The sun&rsquo;s edge clears the ridge across the inlet and gold spills over the mist and the water. The orchestra arrives with it.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s13-first-light.jpg" alt="Shot 13: the hero tracking shot, gold light raking along the car on a bend" loading="lazy"><div><p class="sl-tc"><b>S13 &middot; First light on the car</b><span>0:43 to 0:48</span></p><h3>The hero shot</h3><p>Low tracking camera as the car rounds the bend, gold light sweeping the flank and the bronze flake igniting. The range super runs here: up to 690 km. This frame also became the key visual and the poster.</p><p class="sl-fix"><b>Fix</b></p></div></article>
+      <article class="sl-shot"><img src="img/solentei/s14-lookout.jpg" alt="Shot 14: the driver standing by the parked car at the lookout, coffee in hand, facing sunrise" loading="lazy"><div><p class="sl-tc"><b>S14 &middot; The lookout</b><span>0:48 to 0:54</span></p><h3>At the lookout</h3><p>The car parked at the pull-out. She stands a few steps back from the stone wall, steel cup in hand, back to camera, watching the sun over the water. Then black, and the end card.</p><p class="sl-fix"><b>Fix</b></p></div></article>
     </div>
   </div>
 </section>
 
 <section class="sl-band alt" id="light">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">04 &middot; The light</p><h2>The sky warms in order.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">04 &middot; The light</p><h2>Colour and light</h2></div>
     <div class="sl-body">
       <p>The film&rsquo;s whole structure is a sunrise. Five sky phrases were locked as text and pasted into the prompts in sequence, so shot four can never look warmer than shot twelve. Keyframes were generated in story order for the same reason.</p>
     </div>
@@ -271,9 +271,9 @@ main.sl a{color:var(--sl-chrome)}
 
 <section class="sl-band" id="script">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">05 &middot; The script</p><h2>Eight lines. Nothing to prove.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">05 &middot; The script</p><h2>Narration script</h2></div>
     <div class="sl-body">
-      <p>The voice went through three complete rewrites across the film&rsquo;s three versions. The first script said too little. The second listed the car&rsquo;s qualities: power, silence, materials, range. My final script dropped every specific claim and kept the register: abstract, unhurried, certain. The supers carry the specifications now. The voice carries the feeling.</p>
+      <p>The voice went through three complete rewrites across the film&rsquo;s three versions. The first script said too little. The second listed the car&rsquo;s qualities: power, silence, materials, range. My final script dropped every specific claim and kept the register: abstract, unhurried, certain. The on-screen text gives the specifications, and the voice sets the tone.</p>
       <p>Recorded as one Speechify master file in a single pass, because whole-script reads sound more natural, then split on the silences with at least a second of clean air after each line. Voice: Sophie, low, warm, close to the microphone, an elegant luxury read with no sales energy.</p>
     </div>
     <div class="sl-lines">
@@ -291,18 +291,18 @@ main.sl a{color:var(--sl-chrome)}
 
 <section class="sl-band alt" id="mix">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">06 &middot; The mix</p><h2>The car never makes a sound.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">06 &middot; The mix</p><h2>Sound design</h2></div>
     <div class="sl-body">
       <p>There is no motor noise anywhere in the film. The sound world is real recordings only: forest air, a water drip, gravel under tyres, wind at height, rain ticks on glass, a raven, distant surf, a dawn chorus. Synthetic nature sounds failed on earlier films, reading as static and noise, so every effect here is a real recording, laid in as a quiet ambient bed well below the music.</p>
       <p><b>The score carries the sunrise.</b> An orchestral Suno Pro take, felt piano under soaring strings and horns, built so the full orchestra enters exactly on the cut to the hero shot at sunrise. It ducks under every voice line, and every line was checked in the final mix: music and effects held at least 12.5&nbsp;dB under the voice. Final master: 60.0 seconds, &minus;16&nbsp;LUFS integrated, true peak &minus;1.9&nbsp;dB.</p>
-      <p><b>The one designed sound.</b> The light-bar tone in S01, a soft bell-like chime built in code, is the only synthetic sound in the film. An electric car waking up gets one tone, not an engine.</p>
+      <p><b>The one designed sound.</b> The light-bar tone in S01, a soft bell-like chime built in code, is the only synthetic sound in the film. It stands in for an engine start.</p>
     </div>
   </div>
 </section>
 
 <section class="sl-band" id="graphics">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">07 &middot; The graphics</p><h2>Chrome, built as code.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">07 &middot; The graphics</p><h2>On-screen graphics</h2></div>
     <div class="sl-body">
       <p>Every graphic was designed in HTML and rendered as vector type, then composited: the opening sting, four supers, two lines of fine print and the end card. The emblem is used exactly as David supplied it, a chrome render cut out to transparency, never redrawn. Flat single-colour traces of the emblem exist for small sizes and engraving only.</p>
       <p>The film opens on a 3-second sting added in the final version: a light streak, the chrome emblem settling with a sweep, SOLENTEI under it, out to black before the car appears. It closes on the full lockup, timed to the voice: emblem, name, 369, hairline, tagline.</p>
@@ -327,11 +327,11 @@ main.sl a{color:var(--sl-chrome)}
 
 <section class="sl-band alt" id="pipeline">
   <div class="wrap">
-    <div class="sl-head"><p class="sl-kicker">08 &middot; The pipeline</p><h2>Directed by a person. Built with AI.</h2></div>
+    <div class="sl-head"><p class="sl-kicker">08 &middot; The pipeline</p><h2>Production tools</h2></div>
     <div class="sl-body">
       <p>Stills were made in Nano Banana Pro, which reads a photographer&rsquo;s description and holds identity across attached references. Motion was made in Omni Flash 1.1, given the finished still and a prompt that describes movement only: what moves, how slowly, what the camera does, what stays still. Each model was used for what it does best.</p>
       <p>Three versions reached the screen. Version 1 proved the edit. Version 2 answered my notes: more voice, quieter effects, a score that soars. Version 3 is my own rewrite of the voice, a new opening sting and a tightened mix. Each round followed the same loop: watch, note, fix, re-render, keep every version.</p>
-      <p>The tools generated the material. Every decision about what stayed, what moved and what got cut was made by a director.</p>
+      <p>AI tools generated the material, and I made every decision on selection, pacing and the final edit.</p>
       <p style="font-size:14.5px;color:var(--sl-dim2)">Spec commercial. SOLENTEI 369 is a concept brand created for this production. Concept, direction and production by me, made with AI.</p>
     </div>
     <div class="sl-bio" style="margin-top:44px">
@@ -340,9 +340,9 @@ main.sl a{color:var(--sl-chrome)}
         <p class="sl-kicker" style="margin-bottom:8px">Director</p>
         <h2 style="font-size:clamp(30px,4vw,44px);margin:0 0 12px">David Martin</h2>
         <p>Creative Director &middot; North Vancouver, BC</p>
-        <p>I directed SOLENTEI 369: First Light from brief to final render: the brand, the car, every shot, every line of narration and every graphic. A luxury commercial is still storytelling. It just needs the restraint to leave most of it unsaid.</p>
+        <p>I directed SOLENTEI 369: First Light from brief to final render: the brand, the car, every shot, every line of narration and every graphic. </p>
         <p>I have spent 15+ years across video, content, brand, technology and business. In 2006 I founded DJC Media, an independent studio where I direct every discipline in-house, with a quarter billion views directed.</p>
-        <p>AI is my production crew. The idea, the standards and the final cut stay with me.</p>
+        <p>I use AI tools in production and make the creative decisions, set the standard and approve the final cut myself.</p>
       </div>
     </div>
   </div>
@@ -352,7 +352,7 @@ main.sl a{color:var(--sl-chrome)}
 <footer class="sl-foot">
   <div class="wrap">
     <img class="sl-lockup" src="img/solentei/closing-title.png" alt="SOLENTEI 369. Beyond the noise." loading="lazy">
-    <h2>Thanks for visiting.</h2>
+    <h2>Thanks for visiting</h2>
     <p>If something here is useful to you or your team, I would be glad to hear about it.</p>
     <div class="sl-btns"><a class="sl-btn p" href="mailto:david.angus.martin@gmail.com">Email me</a><a class="sl-btn g" href="https://www.linkedin.com/in/david-martin-7a246522" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
     <nav class="sl-foot-nav" aria-label="Footer"><a href="./">Home</a><a href="work.html">Work</a><a href="method.html">Method</a><a href="video.html">Video</a><a href="pactline.html">Pactline</a><a href="orivex.html">ORIVEX</a><a href="solentei.html" aria-current="page">SOLENTEI 369</a><a href="colossi.html">COLOSSI</a><a href="occupied.html">OCCUPIED</a><a href="skylet.html">SKYLET</a><a href="seazn.html">SEAZN</a><a href="flamingo.html">flaminGO</a><a href="already-playing.html">11:11 Sound Club</a><a href="tsuzuku.html">TSUZUKU</a><a href="fizzypop.html">Fizzy Pop!</a><a href="djc.html">DJC</a><a href="about.html">About</a><a href="https://jp.madebydavidmartin.com/solentei.html" lang="ja">日本語</a><a href="https://madebydavidmartin.com/course/" target="_blank" rel="noopener">Director&rsquo;s Chair course</a></nav>
