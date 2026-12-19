@@ -353,6 +353,13 @@ img,video{max-width:100%}
 .lb-audio{background:#fff;border-radius:16px;padding:22px 24px}
 .lb-audio p{margin:0 0 8px;font-size:16px}
 .lb-audio audio{width:100%;margin-bottom:18px}
+#raw-to-final{scroll-margin-top:0}
+.rf-intro{margin-bottom:26px}
+.rf-vid{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#1d0d0a}
+.rf-list{list-style:none;margin:30px 0 24px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 34px}
+.rf-list li{border-top:2px solid currentColor;padding-top:14px}
+.rf-list h3{font-size:19px;line-height:1.3;margin:0 0 8px}
+.rf-list p{font-size:16px;line-height:1.5;margin:0 0 6px}
 .lb-fine{font-size:15px;color:var(--muted);margin:0}
 @media(max-width:860px){.lb-two{grid-template-columns:1fr}}
 @media(max-width:560px){.lb-grid{grid-template-columns:1fr}}
@@ -439,6 +446,7 @@ img,video{max-width:100%}
         <p>I worked one shot at a time: a still I was happy with first, then a short clip. Sixteen shots across two eras, with the same counter, the same jar and the same framing, so the past and the present line up.</p>
         <p>The bottle cap is the hinge. It leaves the bottle once, lands in the jar, and waits fifty years for a dime.</p>
         <p>The concept came from trying Muse Video 2 with Muse. That test inspired this film, and I built it in a morning.</p>
+        <p><a href="#raw-to-final">See how I corrected five of the shots</a></p>
         <p class="lb-tools">Stills: Nano Banana Pro. Clips: Omni Flash in Google Flow. Narration: Speechify. Piano and jingle: Suno. Planning, titles, sound and edit: Claude. Direction and every final call: me.</p>
               </div>
       <div class="lb-audio">
@@ -450,6 +458,28 @@ img,video{max-width:100%}
       </div>
     </div>
     <p class="lb-fine">Fizzy Pop! is a fictional brand. This is self-initiated spec work, and the people in it are AI-generated.</p>
+  </div>
+</section>
+
+<section class="fx-sec" id="raw-to-final">
+  <div class="wrap">
+    <div class="fx-head">
+      <p class="fx-kicker">Editing breakdown &middot; The Last Bottle</p>
+      <h2>Raw to final: five shot corrections</h2>
+    </div>
+    <div class="fx-body rf-intro">
+      <p>This 57-second video shows how I review and correct AI-generated footage. It covers five shots from The Last Bottle that had a problem in the raw take. For each one, you see the problem, the correction and the version used in the film.</p>
+      <p>The video ends with the finished sequence. I use the simplest correction that works: a trim first, then a tighter crop, then a new take.</p>
+    </div>
+    <video class="rf-vid" controlsList="nodownload" controls playsinline preload="none" poster="/img/fizzypop/last-bottle/poster-raw-to-final.jpg" width="1920" height="1080" aria-label="Raw to final, a 57-second breakdown of five shot corrections in The Last Bottle"><source src="/video/fizzy-pop-last-bottle-raw-to-final.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="/video/fizzy-pop-last-bottle-raw-to-final.mp4">Download the MP4</a>.</video>
+    <ol class="rf-list">
+      <li><h3>The man puts down the dime</h3><p><b>Problem:</b> His hand pulls the coin back.</p><p><b>Trimmed:</b> The shot now cuts while his finger is still on the coin.</p></li>
+      <li><h3>The shopkeeper speaks</h3><p><b>Problem:</b> A dark figure enters on the left.</p><p><b>Reframed:</b> A tighter crop removes the figure and keeps the same performance.</p></li>
+      <li><h3>The last bottle in the cooler</h3><p><b>Problem:</b> Smoke appears on the shelf.</p><p><b>Retaken:</b> The new take shows a clean, empty shelf.</p></li>
+      <li><h3>The bottle slides across</h3><p><b>Problem:</b> The sleeve is the wrong plaid.</p><p><b>Retaken:</b> The new sleeve is closer to the shopkeeper&rsquo;s shirt.</p></li>
+      <li><h3>Opening the bottle</h3><p><b>Problem:</b> The opener sits at an angle that wouldn&rsquo;t work.</p><p><b>Retaken:</b> The new take shows a grip that would open a bottle.</p></li>
+    </ol>
+    <p class="lb-fine">Shots generated in Google Flow. Directed by me, with the edit built in Claude. See the <a href="/guides/fizzypop-last-bottle-production-guide">full production guide</a> for the prompts and workflow.</p>
   </div>
 </section>
 
