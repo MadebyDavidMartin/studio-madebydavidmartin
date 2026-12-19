@@ -1,0 +1,767 @@
+{
+ "project": "TSUZUKU, Four Seasons",
+ "purpose": "Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.",
+ "status": "Mapped from the guide. Not yet run in Weave.",
+ "counts": {
+  "nodes": 48,
+  "connections": 50
+ },
+ "run_order": [
+  [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  [
+   "R4",
+   "S1 start"
+  ],
+  [
+   "S2 start",
+   "S3 start",
+   "S4 start",
+   "S5 start",
+   "S7 start",
+   "S8 start",
+   "S9 start"
+  ],
+  [
+   "S6 start"
+  ],
+  [
+   "S6 end"
+  ],
+  [
+   "clip S1",
+   "clip S2",
+   "clip S3",
+   "clip S4",
+   "clip S5",
+   "clip S6",
+   "clip S7",
+   "clip S8",
+   "clip S9"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "U1",
+   "type": "file",
+   "title": "Battery, first version",
+   "upload": "TSZ_R4_battery (original)"
+  },
+  {
+   "id": "U2",
+   "type": "file",
+   "title": "TSUZUKU logo",
+   "upload": "TSZ_logo_v2_light.png"
+  },
+  {
+   "id": "R1 prompt",
+   "type": "prompt",
+   "title": "R1 prompt: The capybara (character reference)",
+   "text": "Full-body photo of an adult capybara with warm reddish-brown coarse fur, a big blunt square muzzle, small round ears and calm, half-closed dark eyes, wearing a small hand-knitted oatmeal-beige cardigan with three wooden buttons, sitting upright on its haunches like a calm, dignified grandfather, on a flat plum-purple zabuton floor cushion on pale green tatami mats, against a plain cream sliding-door wall. Three-quarter front view at seated eye height, the whole animal and cushion in frame with space around it. Content, peaceful expression. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "R1",
+   "type": "image",
+   "title": "R1: The capybara (character reference)",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_R1_capybara.png"
+  },
+  {
+   "id": "R2 prompt",
+   "type": "prompt",
+   "title": "R2 prompt: Living room plate, spring (empty)",
+   "text": "An empty traditional Japanese living room in a family home in spring: pale green tatami mats, a low dark-wood chabudai table in the centre with a flat plum-purple zabuton cushion on the floor behind it, cream fusuma sliding doors along the left wall, a wide glass sliding door on the right opening onto a small garden with one cherry tree in full pink bloom. Camera at seated eye height, facing the table from the front, the garden door on frame right. Soft daylight from the garden. Tidy, warm and lived-in. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "R2",
+   "type": "image",
+   "title": "R2: Living room plate, spring (empty)",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_R2_room_spring.png"
+  },
+  {
+   "id": "R3 prompt",
+   "type": "prompt",
+   "title": "R3 prompt: Toy train (prop reference)",
+   "text": "Product photo of a small toy train on a seamless warm-white background: a rounded, friendly cream-white toy locomotive with a matcha-green stripe along its side and a little rounded chimney, pulling two matching cream and green carriages, smooth glossy plastic with no markings, on a short curved piece of simple light-grey plastic toy track. Three-quarter front view. The whole train is about as long as a person's forearm. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "R3",
+   "type": "image",
+   "title": "R3: Toy train (prop reference)",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_R3_train.png"
+  },
+  {
+   "id": "R4 prompt",
+   "type": "prompt",
+   "title": "R4 prompt: TSUZUKU AA battery v3 (edit your original R4)",
+   "text": "Edit this image. Only change: replace all the printing on the cream band with the second attached logo exactly as supplied: the green word TSUZUKU with the tilted red square stamp holding a white kanji at its right end, centred on the cream band and following the curve of the battery. The attached logo is the only text on the battery. Nothing else changes."
+  },
+  {
+   "id": "R4",
+   "type": "image",
+   "title": "R4: TSUZUKU AA battery v3 (edit your original R4)",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_R4_battery_v3.png"
+  },
+  {
+   "id": "S1 start prompt",
+   "type": "prompt",
+   "title": "S1 start prompt: Spring, wide",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the capybara photo is the capybara, the room photo is the setting, and the toy train photo is the toy train and its track. Wide shot from the front at seated eye height: the capybara, wearing its oatmeal-beige knitted cardigan, sits upright on the plum-purple cushion behind the low table, calm and still, eyes half closed, content. Seated on the cushion, the capybara's head rises a little above the top of the low table; it is about the size of a medium dog. The oval of light-grey toy track is laid on the tatami around the low table, and the toy train sits on the front stretch of the track, left of centre, heading to frame right. The glass door on frame right shows the cherry tree in full pink bloom. Keep the upper left of the frame calm and uncluttered. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "S1 start",
+   "type": "image",
+   "title": "S1 start: Spring, wide",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S1_start.png"
+  },
+  {
+   "id": "S2 start prompt",
+   "type": "prompt",
+   "title": "S2 start prompt: Train passes the lens",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the room photo is the setting with the capybara, and the toy train photo is the toy train. Low close shot at tatami level, the camera resting on the floor right beside the toy track in front of the low table: the toy train is in the left third of the frame, sharp and detailed, heading toward frame right along the track close to the lens. Behind it, softly out of focus, the capybara in its cardigan sits on its cushion behind the low table, calm. Shallow depth of field, soft spring daylight from frame right. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "S2 start",
+   "type": "image",
+   "title": "S2 start: Train passes the lens",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S2_start.png"
+  },
+  {
+   "id": "S3 start prompt",
+   "type": "prompt",
+   "title": "S3 start prompt: Summer",
+   "text": "Edit this image. Only change: it is now midsummer. The glass door on frame right is slid open, and the garden outside is lush deep green in bright summer sunshine, the cherry tree in full green leaf. A small glass wind chime with a plain pale-blue paper strip hangs at the top of the open doorway. The capybara's body is bare reddish-brown fur, and it wears a small folded white cotton towel on top of its head, with the same calm half-closed eyes and the same size. The toy train sits on the straight front stretch of the track, left of centre, fully visible in front of the low table, heading to frame right. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S3 start",
+   "type": "image",
+   "title": "S3 start: Summer",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S3_start.png"
+  },
+  {
+   "id": "S4 start prompt",
+   "type": "prompt",
+   "title": "S4 start prompt: Autumn",
+   "text": "Edit this image. Only change: it is now late autumn in warm golden late-afternoon light. The cherry tree outside has orange and red leaves, and a few red leaves lie on the tatami just inside the closed glass door. A small round ceramic plate with three orange persimmons sits on the low table. The capybara wears its cardigan, calm, same size. The toy train sits on the straight front stretch of the track, left of centre, fully visible in front of the low table, heading to frame right. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S4 start",
+   "type": "image",
+   "title": "S4 start: Autumn",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S4_start.png"
+  },
+  {
+   "id": "S5 start prompt",
+   "type": "prompt",
+   "title": "S5 start prompt: Winter, kotatsu",
+   "text": "Edit this image. Only change: it is now deep winter. The garden outside is covered in soft white snow and snow is falling, the cherry tree bare with snow along its branches. The low table has become a kotatsu: a thick quilted rust-orange blanket spreads from under the tabletop onto the tatami on every side, with the tabletop resting on top. The capybara sits under the kotatsu with the blanket up to its chest, in its cardigan, eyes half closed, perfectly content, with one small round mandarin orange balanced on top of its head. The oval toy track still runs around the kotatsu on the tatami just outside the edge of the blanket, with the toy train on the front stretch. Cool, soft blue-white daylight from the garden. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S5 start",
+   "type": "image",
+   "title": "S5 start: Winter, kotatsu",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S5_start.png"
+  },
+  {
+   "id": "S6 start prompt",
+   "type": "prompt",
+   "title": "S6 start prompt: The deadpan look",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the winter room photo is the setting and the capybara photo is the capybara. Medium close-up from the front at the height of the kotatsu tabletop: the capybara under the kotatsu, rust-orange blanket up to its chest, in its oatmeal-beige cardigan, a small mandarin orange balanced on top of its head, looking straight ahead with calm half-closed eyes. The edge of the light-grey toy track runs across the bottom of the frame in front of the kotatsu, with the toy train entering at the bottom left. Snow falls softly through the glass door behind, out of focus. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "S6 start",
+   "type": "image",
+   "title": "S6 start: The deadpan look",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S6_start.png"
+  },
+  {
+   "id": "S6 end prompt",
+   "type": "prompt",
+   "title": "S6 end prompt: The deadpan look, end frame",
+   "text": "Edit this image. Only change: the stretch of light-grey toy track across the bottom of the frame is now empty, plain track with nothing on it. The capybara has turned its head down and toward frame right, looking at the bottom right corner of the frame with a flat, deadpan, unimpressed stare; the mandarin orange stays balanced on top of its head. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S6 end",
+   "type": "image",
+   "title": "S6 end: The deadpan look, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S6_end.png"
+  },
+  {
+   "id": "S7 start prompt",
+   "type": "prompt",
+   "title": "S7 start prompt: Battery hero",
+   "text": "Use the attached image as the exact product reference and do not redesign anything in it: it is the battery. The single AA battery stands upright on a smooth cream surface, positioned on the right third of the frame, against a soft gradient background that fades from cream to a gentle matcha green. A soft glowing green rim light outlines its edges and a few tiny soft points of warm light float in the air around it. Slightly low angle, the battery looks proud and heroic. The left two thirds stay clean and soft. Style: a Japanese national TV commercial product shot, photorealistic like real studio film footage, shot on a cinema camera with a 100mm macro lens, soft clean high-key studio light, gentle contrast, crisp detail, smooth metallic reflections. The attached logo is the only text in the image. Full-frame 16:9 image."
+  },
+  {
+   "id": "S7 start",
+   "type": "image",
+   "title": "S7 start: Battery hero",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S7_start.png"
+  },
+  {
+   "id": "S8 start prompt",
+   "type": "prompt",
+   "title": "S8 start prompt: Spring again",
+   "text": "Edit this image. Only change: the glass door on frame right is slid open and a light breeze carries pink cherry petals into the room; about a dozen petals float in the air and a few lie on the tatami. One single petal rests on the tip of the capybara's nose. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S8 start",
+   "type": "image",
+   "title": "S8 start: Spring again",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S8_start.png"
+  },
+  {
+   "id": "S9 start prompt",
+   "type": "prompt",
+   "title": "S9 start prompt: Packshot",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the product photo is the battery, and the room photo is the setting with the capybara. Close packshot at tabletop height: four of the AA batteries stand upright in a neat row on the near right corner of the low table, sharp, all logos facing the camera exactly as in the product photo. Behind them, softly out of focus, the capybara in its cardigan sits on its cushion, calm, and the room and the blooming cherry tree are a soft blur. The left half of the frame is soft, clean, out-of-focus room. Bright soft spring daylight from frame right. Style: a Japanese national TV commercial, photorealistic live action like real film footage, shot on a cinema camera with a 35mm lens, bright, soft, airy high-key daylight, gentle clean contrast, natural soft colours with a slightly warm, fresh grade, crisp detail, realistic fur and fabric textures, correct anatomy. No readable text anywhere. Full-frame 16:9 image."
+  },
+  {
+   "id": "S9 start",
+   "type": "image",
+   "title": "S9 start: Packshot",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "TSZ_S9_start.png"
+  },
+  {
+   "id": "clip S1 prompt",
+   "type": "prompt",
+   "title": "clip S1 prompt: Spring, wide",
+   "text": "The toy train glides slowly in a straight line along the front stretch of the oval track from frame left to frame right, staying in front of the low table. The capybara sits completely still on its cushion, calm and content, and blinks once, slowly. A few pink cherry petals drift past the glass door outside. The camera pushes in very slowly. The capybara keeps its exact face, fur, clothing and size, stays the same size next to the low table, with four short legs. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and stays fully visible on the straight front stretch of the track, sliding slowly in a straight line. Audio: quiet room tone, a bush warbler singing outside, the soft whir and click of the toy train; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S1",
+   "type": "video",
+   "title": "clip S1: Spring, wide",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S1.mp4"
+  },
+  {
+   "id": "clip S2 prompt",
+   "type": "prompt",
+   "title": "clip S2 prompt: Train passes the lens",
+   "text": "The toy train rolls slowly along the track from frame left to frame right, passing close to the lens, its wheels turning, the carriages following smoothly. The capybara stays softly out of focus in the background, sitting still. The camera stays low and drifts slightly to the right with the train. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and stays fully visible on the straight front stretch of the track, sliding slowly in a straight line. The capybara keeps its exact look and size. Audio: close, crisp whir of a small toy motor and plastic track clicks, quiet room tone; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S2",
+   "type": "video",
+   "title": "clip S2: Train passes the lens",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S2.mp4"
+  },
+  {
+   "id": "clip S3 prompt",
+   "type": "prompt",
+   "title": "clip S3 prompt: Summer",
+   "text": "The glass wind chime sways gently in a warm breeze. The toy train slides slowly in a straight line along the front stretch of the track from frame left to frame right, staying in front of the low table the whole time. The capybara sits completely still, eyes half closed, the folded towel resting on its head. Leaves outside shimmer in the sunlight. The camera pushes in very slowly. The capybara keeps its exact face, fur, clothing and size, stays the same size next to the low table, with four short legs. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and stays fully visible on the straight front stretch of the track, sliding slowly in a straight line. Audio: loud summer cicadas outside, a delicate glass wind chime ringing, the soft whir of the toy train; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S3",
+   "type": "video",
+   "title": "clip S3: Summer",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S3.mp4"
+  },
+  {
+   "id": "clip S4 prompt",
+   "type": "prompt",
+   "title": "clip S4 prompt: Autumn",
+   "text": "The toy train slides slowly in a straight line along the front stretch of the track from frame left to frame right, staying in front of the low table the whole time. A red leaf drifts down outside the glass door. The capybara sits completely still on its cushion, calm, and blinks once, slowly. The camera pushes in very slowly. The capybara keeps its exact face, fur, clothing and size, stays the same size next to the low table, with four short legs. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and stays fully visible on the straight front stretch of the track, sliding slowly in a straight line. Audio: autumn insects chirping softly outside, a gentle breeze, the soft whir of the toy train; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S4",
+   "type": "video",
+   "title": "clip S4: Autumn",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S4.mp4"
+  },
+  {
+   "id": "clip S5 prompt",
+   "type": "prompt",
+   "title": "clip S5 prompt: Winter, kotatsu",
+   "text": "Snow falls softly outside the glass door. The toy train glides slowly along the front stretch of the track from frame left to frame right, past the edge of the kotatsu blanket. The capybara sits perfectly still under the kotatsu, the mandarin orange balanced on its head, and blinks once, slowly. The camera pushes in very slowly. The capybara keeps its exact face, fur, clothing and size, stays the same size next to the low table, with four short legs. The mandarin orange stays balanced on its head. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and stays fully visible on the straight front stretch of the track, sliding slowly in a straight line. Audio: hushed winter room tone, a very soft hiss of falling snow, the soft whir of the toy train; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S5",
+   "type": "video",
+   "title": "clip S5: Winter, kotatsu",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S5.mp4"
+  },
+  {
+   "id": "clip S6 prompt",
+   "type": "prompt",
+   "title": "clip S6 prompt: The deadpan look",
+   "text": "The toy train rolls slowly in a straight line across the bottom of the frame from frame left to frame right and out of the frame on the right edge. The capybara slowly turns its head down and toward frame right to watch it go, with a flat, deadpan, unimpressed stare, and holds that stare at the empty track. The mandarin orange stays balanced on its head throughout. The camera holds perfectly still. The capybara keeps its exact face, fur, clothing and size, stays the same size next to the low table, with four short legs. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and slides in a straight line until it leaves the frame. Audio: hushed winter room tone, the soft whir and click of the toy train, an old wall clock ticking; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S6",
+   "type": "video",
+   "title": "clip S6: The deadpan look",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S6.mp4"
+  },
+  {
+   "id": "clip S7 prompt",
+   "type": "prompt",
+   "title": "clip S7 prompt: Battery hero",
+   "text": "The camera orbits very slowly around the battery by about twenty degrees, and a soft band of light sweeps across its metallic green jacket from left to right. The tiny points of warm light drift gently upward. The battery stands perfectly still and upright, keeping its exact shape, colours and logo throughout. Audio: a soft, airy shimmer; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S7",
+   "type": "video",
+   "title": "clip S7: Battery hero",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S7.mp4"
+  },
+  {
+   "id": "clip S8 prompt",
+   "type": "prompt",
+   "title": "clip S8 prompt: Spring again",
+   "text": "Pink cherry petals drift slowly into the room on a light breeze. The capybara sits still on its cushion, wiggles its nose once and the petal on its nose trembles. The toy train glides slowly along the front stretch of the track from frame left to frame right. The camera pushes in very slowly. The capybara keeps its exact face, fur, clothing and size, stays the same size next to the low table, with four short legs. The toy train is one solid toy with the locomotive and both carriages always connected, keeps its exact shape and colours, and stays fully visible on the straight front stretch of the track, sliding slowly in a straight line. Audio: quiet room tone, a bush warbler singing outside, a gentle breeze, the soft whir of the toy train; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S8",
+   "type": "video",
+   "title": "clip S8: Spring again",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S8.mp4"
+  },
+  {
+   "id": "clip S9 prompt",
+   "type": "prompt",
+   "title": "clip S9 prompt: Packshot",
+   "text": "The camera pushes in very slowly toward the four batteries. In the soft background the capybara blinks once, slowly, and a pink petal drifts past outside. The batteries stand perfectly still, keeping their exact shape, colours and logos. The capybara keeps its exact look and size. Audio: quiet room tone, a bush warbler far away; no one speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S9",
+   "type": "video",
+   "title": "clip S9: Packshot",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "TSZ_S9.mp4"
+  }
+ ],
+ "connections": [
+  {
+   "from": "R1 prompt",
+   "output": "prompt",
+   "to": "R1",
+   "input": "prompt"
+  },
+  {
+   "from": "R2 prompt",
+   "output": "prompt",
+   "to": "R2",
+   "input": "prompt"
+  },
+  {
+   "from": "R3 prompt",
+   "output": "prompt",
+   "to": "R3",
+   "input": "prompt"
+  },
+  {
+   "from": "R4 prompt",
+   "output": "prompt",
+   "to": "R4",
+   "input": "prompt"
+  },
+  {
+   "from": "U1",
+   "output": "file",
+   "to": "R4",
+   "input": "image_1"
+  },
+  {
+   "from": "U2",
+   "output": "file",
+   "to": "R4",
+   "input": "image_2"
+  },
+  {
+   "from": "S1 start prompt",
+   "output": "prompt",
+   "to": "S1 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S1 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S1 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S1 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S2 start prompt",
+   "output": "prompt",
+   "to": "S2 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "S2 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S2 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S3 start prompt",
+   "output": "prompt",
+   "to": "S3 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "S3 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S4 start prompt",
+   "output": "prompt",
+   "to": "S4 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "S4 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S5 start prompt",
+   "output": "prompt",
+   "to": "S5 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "S5 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S6 start prompt",
+   "output": "prompt",
+   "to": "S6 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S5 start",
+   "output": "result",
+   "to": "S6 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S6 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S6 end prompt",
+   "output": "prompt",
+   "to": "S6 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S6 start",
+   "output": "result",
+   "to": "S6 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S7 start prompt",
+   "output": "prompt",
+   "to": "S7 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S7 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S8 start prompt",
+   "output": "prompt",
+   "to": "S8 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "S8 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S9 start prompt",
+   "output": "prompt",
+   "to": "S9 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S9 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "S9 start",
+   "input": "image_2"
+  },
+  {
+   "from": "clip S1 prompt",
+   "output": "prompt",
+   "to": "clip S1",
+   "input": "prompt"
+  },
+  {
+   "from": "S1 start",
+   "output": "result",
+   "to": "clip S1",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S2 prompt",
+   "output": "prompt",
+   "to": "clip S2",
+   "input": "prompt"
+  },
+  {
+   "from": "S2 start",
+   "output": "result",
+   "to": "clip S2",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S3 prompt",
+   "output": "prompt",
+   "to": "clip S3",
+   "input": "prompt"
+  },
+  {
+   "from": "S3 start",
+   "output": "result",
+   "to": "clip S3",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S4 prompt",
+   "output": "prompt",
+   "to": "clip S4",
+   "input": "prompt"
+  },
+  {
+   "from": "S4 start",
+   "output": "result",
+   "to": "clip S4",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S5 prompt",
+   "output": "prompt",
+   "to": "clip S5",
+   "input": "prompt"
+  },
+  {
+   "from": "S5 start",
+   "output": "result",
+   "to": "clip S5",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S6 prompt",
+   "output": "prompt",
+   "to": "clip S6",
+   "input": "prompt"
+  },
+  {
+   "from": "S6 start",
+   "output": "result",
+   "to": "clip S6",
+   "input": "first_frame"
+  },
+  {
+   "from": "S6 end",
+   "output": "result",
+   "to": "clip S6",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S7 prompt",
+   "output": "prompt",
+   "to": "clip S7",
+   "input": "prompt"
+  },
+  {
+   "from": "S7 start",
+   "output": "result",
+   "to": "clip S7",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S8 prompt",
+   "output": "prompt",
+   "to": "clip S8",
+   "input": "prompt"
+  },
+  {
+   "from": "S8 start",
+   "output": "result",
+   "to": "clip S8",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S9 prompt",
+   "output": "prompt",
+   "to": "clip S9",
+   "input": "prompt"
+  },
+  {
+   "from": "S9 start",
+   "output": "result",
+   "to": "clip S9",
+   "input": "first_frame"
+  }
+ ]
+}

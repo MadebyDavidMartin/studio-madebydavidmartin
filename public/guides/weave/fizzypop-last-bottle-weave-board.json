@@ -1,0 +1,1440 @@
+{
+ "project": "Fizzy Pop, The Last Bottle",
+ "purpose": "Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.",
+ "status": "Mapped from the guide. Not yet run in Weave.",
+ "counts": {
+  "nodes": 85,
+  "connections": 107
+ },
+ "run_order": [
+  [
+   "R1",
+   "R3"
+  ],
+  [
+   "R2",
+   "R4",
+   "S01 start",
+   "S02 start",
+   "S03 start",
+   "S05 start",
+   "S06 start",
+   "S07 start",
+   "S08 start",
+   "S09 start"
+  ],
+  [
+   "S04 start",
+   "S05 end",
+   "S09 end",
+   "S11 start",
+   "S12 start",
+   "S13 start",
+   "S15 start"
+  ],
+  [
+   "S10 start"
+  ],
+  [
+   "S14 start"
+  ],
+  [
+   "S14 end"
+  ],
+  [
+   "S16 start"
+  ],
+  [
+   "clip S01",
+   "clip S02",
+   "clip S03",
+   "clip S04",
+   "clip S05",
+   "clip S06",
+   "clip S07",
+   "clip S08",
+   "clip S09",
+   "clip S10",
+   "clip S11",
+   "clip S12",
+   "clip S13",
+   "clip S14",
+   "clip S15",
+   "clip S16"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "U1",
+   "type": "file",
+   "title": "1976 store, source",
+   "upload": "FPLB_U6_store_1976_source.jpg"
+  },
+  {
+   "id": "U2",
+   "type": "file",
+   "title": "Present store, source",
+   "upload": "FPLB_U7_store_present_source.jpg"
+  },
+  {
+   "id": "U3",
+   "type": "file",
+   "title": "Capped bottle, photo",
+   "upload": "FPLB_U5_bottle_capped.jpg"
+  },
+  {
+   "id": "U4",
+   "type": "file",
+   "title": "The boy, photo",
+   "upload": "FPLB_U1_boy.jpg"
+  },
+  {
+   "id": "U5",
+   "type": "file",
+   "title": "Shopkeeper, photo",
+   "upload": "FPLB_U3_shopkeeper.jpg"
+  },
+  {
+   "id": "U6",
+   "type": "file",
+   "title": "The man, photo",
+   "upload": "FPLB_U2_man.jpg"
+  },
+  {
+   "id": "U7",
+   "type": "file",
+   "title": "Granddaughter, photo",
+   "upload": "FPLB_U4_granddaughter.jpg"
+  },
+  {
+   "id": "R1 prompt",
+   "type": "prompt",
+   "title": "R1 prompt: Store, 1976, clean plate",
+   "text": "Use the attached photo as the exact reference for this room and keep its layout: front windows on the left, long wooden counter across the middle, shelves behind it, drinks cooler on the right. Make a clean full-height 16:9 view of the same empty general store in 1976 at closing time, extending the tin ceiling and the plank floor. The long counter has a thick dark walnut top, worn smooth, with one small pale crescent-shaped nick in its front edge near the middle. On the counter, from left to right: a brass mechanical till, a small empty clear glass jar with no lid, a stack of plain brown paper, a black rotary phone. The middle of the counter is clear. The drinks cooler is a 1970s upright with cream enamel around the glass doors, chrome handles and a warm yellowish tube light; its shelves are nearly empty. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "R1",
+   "type": "image",
+   "title": "R1: Store, 1976, clean plate",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_R1_store_1976.png"
+  },
+  {
+   "id": "R2 prompt",
+   "type": "prompt",
+   "title": "R2 prompt: Store, present day, the same counter",
+   "text": "The first attached photo is the store in 1976. The second attached photo shows how the same room is decorated today. Make the same room from exactly the same camera position as the first photo, in the present day. Keep the long counter exactly as it is in the first photo: the same thick dark walnut top, the same panels, the same small pale crescent-shaped nick in the front edge, now fifty years older and freshly oiled. Keep the small clear glass jar in the same place beside the till; it now holds one faded red metal bottle cap. Take the decoration from the second photo: white walls, white shelves with plain cream goods, black window frames, black pendant lamps, a slim modern till screen, a white-framed glass-door cooler on the right. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "R2",
+   "type": "image",
+   "title": "R2: Store, present day, the same counter",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_R2_store_present.png"
+  },
+  {
+   "id": "R3 prompt",
+   "type": "prompt",
+   "title": "R3 prompt: Bottle, open",
+   "text": "Edit this image. Only change: the bottle is open. The top of the neck is a clean, smooth, rounded clear glass lip, with a little fine white fizz on the surface of the soda inside the neck. Everything else stays exactly the same, including the label, the lettering, the colour of the soda and the white background. Nothing else changes."
+  },
+  {
+   "id": "R3",
+   "type": "image",
+   "title": "R3: Bottle, open",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_R3_bottle_open.png"
+  },
+  {
+   "id": "R4 prompt",
+   "type": "prompt",
+   "title": "R4 prompt: Cooler, 1976, one bottle left",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store and its cooler, the second photo is the bottle. Straight-on medium close view through the open glass door of the cream enamel 1970s drinks cooler. The middle wire shelf is completely bare except for a single capped bottle, exactly as in the bottle photo, standing alone in the centre with its label facing the camera and light frost on the glass. The shelves above and below are bare wire. Warm yellowish tube light inside the cooler, amber store light on the enamel. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "R4",
+   "type": "image",
+   "title": "R4: Cooler, 1976, one bottle left",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_R4_cooler_1976.png"
+  },
+  {
+   "id": "S01 start prompt",
+   "type": "prompt",
+   "title": "S01 start prompt: Closing time",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store, the second is the boy, the third is the shopkeeper. Wide shot of the whole store from the same camera position as the store photo. The boy, about fourteen, dark wavy hair, freckles, plain rust-red t-shirt and blue jeans, stands on the left side of the counter, small in the frame, head bowed over a few coins. The shopkeeper, elderly, white hair, round wire glasses, plaid shirt and canvas apron, stands behind the counter on the right, hands resting on the wood, waiting kindly. Long bars of golden light cross the floor. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S01 start",
+   "type": "image",
+   "title": "S01 start: Closing time",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S01_start.png"
+  },
+  {
+   "id": "S02 start prompt",
+   "type": "prompt",
+   "title": "S02 start prompt: Four coins",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store counter, the second is the boy. Close-up at counter height on the dark walnut counter top. Four small worn silver coins with smooth, plain faces lie in a short row with a clear gap at the end of the row. The boy's right hand, young and slim, rests one fingertip on the last coin. His rust-red t-shirt is a soft blur behind. The low sun rakes across the wood grain. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S02 start",
+   "type": "image",
+   "title": "S02 start: Four coins",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S02_start.png"
+  },
+  {
+   "id": "S03 start prompt",
+   "type": "prompt",
+   "title": "S03 start prompt: A dime short",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store, the second is the boy. Medium close-up of the boy alone at the counter, exactly as in the boy photo, on the left third of the frame, turned three-quarters toward the right, his whole face and mouth clearly visible. He looks down at the counter, cheeks slightly flushed, lips closed, embarrassed but honest. Front windows glow softly behind him. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S03 start",
+   "type": "image",
+   "title": "S03 start: A dime short",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S03_start.png"
+  },
+  {
+   "id": "S04 start prompt",
+   "type": "prompt",
+   "title": "S04 start prompt: The last one",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the cooler with the single bottle, the second is the shopkeeper. The same straight-on view of the open cooler. The shopkeeper's hand, elderly, with a rolled plaid cuff, has come in from the right and is gently closed around the lower part of the bottle, below the label, so the label stays fully visible. The rest of the shelf is bare. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "S04 start",
+   "type": "image",
+   "title": "S04 start: The last one",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S04_start.png"
+  },
+  {
+   "id": "S05 start prompt",
+   "type": "prompt",
+   "title": "S05 start prompt: The slide",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store counter, the second is the bottle. Low side view at counter height along the dark walnut top, with the small pale crescent nick visible in the front edge. The capped bottle, exactly as in the bottle photo, stands right of centre with its label facing the camera and beads of condensation on the glass. The shopkeeper stands at the right edge, only his rolled plaid sleeve and canvas apron in frame, and his hand holds the base of the bottle. On the left, four small plain silver coins lie in a row on the wood. Behind them, soft and out of focus, a boy in a rust-red t-shirt. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "S05 start",
+   "type": "image",
+   "title": "S05 start: The slide",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S05_start.png"
+  },
+  {
+   "id": "S05 end prompt",
+   "type": "prompt",
+   "title": "S05 end prompt: The slide, end frame",
+   "text": "Edit this image. Only change: the bottle has moved along the counter to the left and now stands just beside the four coins, with the elderly hand resting open on the wood behind it. The bottle is the same size and the label still faces the camera. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S05 end",
+   "type": "image",
+   "title": "S05 end: The slide, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S05_end.png"
+  },
+  {
+   "id": "S06 start prompt",
+   "type": "prompt",
+   "title": "S06 start prompt: \"Pay me when you're famous.\"",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store, the second is the shopkeeper. Medium close-up of the shopkeeper alone behind the counter, exactly as in the shopkeeper photo, on the right third of the frame, turned three-quarters toward the left, his whole face and mouth clearly visible. He leans forward a little on his hands, eyes bright behind his round glasses, lips closed, holding back a smile. The brass till and the small empty glass jar are softly out of focus beside him. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S06 start",
+   "type": "image",
+   "title": "S06 start: \"Pay me when you're famous.\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S06_start.png"
+  },
+  {
+   "id": "S07 start prompt",
+   "type": "prompt",
+   "title": "S07 start prompt: The opener",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store, the second is the shopkeeper, the third is the bottle. Close-up at counter height of the capped bottle standing upright on the dark walnut counter, in the centre of the frame, its label facing the camera. The whole bottle is visible, with clear space above the red cap. The shopkeeper stands behind the counter on the left, only his forearms and hands in frame, his sleeves the same muted brown, cream and navy plaid as in the shopkeeper photo, rolled to the elbow. One hand wraps firmly around the lower body of the bottle, below the label, holding it steady on the counter. The other hand holds a simple flat steel bottle opener by its handle, at the same height as the cap. The opener is almost level, its handle pointing left toward him and its open loop resting flat over the top of the red cap, with the inner lip hooked under the near edge of the cap, exactly the way a person really opens a glass bottle. His wrist is straight and relaxed. The opener and the cap are in sharp focus and clearly touching. Fine condensation on the glass, golden window light glowing through the red soda. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "S07 start",
+   "type": "image",
+   "title": "S07 start: The opener",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S07_start.png"
+  },
+  {
+   "id": "S08 start prompt",
+   "type": "prompt",
+   "title": "S08 start prompt: First sip",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store, the second is the boy, the third is the open bottle. Medium close-up of the boy at the counter, on the left third of the frame, turned three-quarters toward the right. He has just lowered the open bottle from his mouth and holds it at chest height by its lower half, below the label, the bare glass lip clearly visible at the top. His face is lit up with surprised, shy happiness, lips closed in a growing smile. Low sun glows through the red soda. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "S08 start",
+   "type": "image",
+   "title": "S08 start: First sip",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S08_start.png"
+  },
+  {
+   "id": "S09 start prompt",
+   "type": "prompt",
+   "title": "S09 start prompt: He keeps the cap",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store, the second photo shows the red metal bottle cap. Close-up at counter height of the small empty clear glass jar standing in the centre of the frame on the dark walnut counter, the side of the brass till at the right edge. The fingertips of an elderly man's hand hold one red metal bottle cap just above the open mouth of the jar. Behind, far out of focus, the front windows glow gold. The left half of the background is open and empty. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, warm low late-afternoon sunlight from the front windows, amber and walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S09 start",
+   "type": "image",
+   "title": "S09 start: He keeps the cap",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S09_start.png"
+  },
+  {
+   "id": "S09 end prompt",
+   "type": "prompt",
+   "title": "S09 end prompt: He keeps the cap, end frame",
+   "text": "Edit this image. Only change: the hand is gone and the one red metal bottle cap lies at the bottom of the glass jar, leaning against the glass. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S09 end",
+   "type": "image",
+   "title": "S09 end: He keeps the cap, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S09_end.png"
+  },
+  {
+   "id": "S10 start prompt",
+   "type": "prompt",
+   "title": "S10 start prompt: Fifty years",
+   "text": "The first attached photo is the exact composition to keep: the glass jar with one red cap, in the same place, at the same size, on the same dark walnut counter, seen from the same camera position. The second photo is the same store in the present day, and the third photo is the man. Make the first photo again fifty years later. The jar is the same jar, its glass slightly cloudy, and the red cap inside is faded and dull. The brass till at the right edge is replaced by the edge of a slim black till screen. Behind, far out of focus, the front windows show clear morning daylight and white walls, and on the left the soft blurred figure of a grey-haired man in a navy sweater stands inside the store near the door. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S10 start",
+   "type": "image",
+   "title": "S10 start: Fifty years",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S10_start.png"
+  },
+  {
+   "id": "S11 start prompt",
+   "type": "prompt",
+   "title": "S11 start prompt: The dime",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store counter today, the second is the man. Close-up at counter height on the dark walnut top, the small pale crescent nick visible in the front edge. A man's hand, about sixty-five, with a navy sweater cuff, has come in from the left, and his fingertip rests on one small worn silver coin with a smooth, plain face, lying flat and alone on the clear wood. Soft daylight on the grain. Behind the counter, out of focus, a canvas apron and a green cardigan. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S11 start",
+   "type": "image",
+   "title": "S11 start: The dime",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S11_start.png"
+  },
+  {
+   "id": "S12 start prompt",
+   "type": "prompt",
+   "title": "S12 start prompt: \"Told him I'd be back.\"",
+   "text": "The first attached photo is the exact composition to keep: the same framing, the same head size and position, the same three-quarter turn toward the right. The second photo is the same store in the present day, and the third photo is the man. Make the first photo again fifty years later: replace the boy with the man, exactly as in the man photo, alone at the counter with his whole face and mouth clearly visible, lips closed, eyes warm and a little nervous. The room behind him is the present-day store, soft daylight in the front windows. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S12 start",
+   "type": "image",
+   "title": "S12 start: \"Told him I'd be back.\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S12_start.png"
+  },
+  {
+   "id": "S13 start prompt",
+   "type": "prompt",
+   "title": "S13 start prompt: She understands",
+   "text": "The first attached photo is the exact composition to keep: the same framing, the same head size and position, the same three-quarter turn toward the left, with the small glass jar softly out of focus beside the till. The second photo is the same store in the present day, and the third photo is the granddaughter. Make the first photo again fifty years later: replace the shopkeeper with the granddaughter, exactly as in the granddaughter photo, alone behind the counter, lips closed, politely puzzled, looking down at the counter. The till is a slim black screen, and the jar holds one faded red bottle cap. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S13 start",
+   "type": "image",
+   "title": "S13 start: She understands",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S13_start.png"
+  },
+  {
+   "id": "S14 start prompt",
+   "type": "prompt",
+   "title": "S14 start prompt: Paid",
+   "text": "The first attached photo is the exact composition to keep: the same glass jar with the faded red cap, in the same place and at the same size, from the same camera position. The second photo is the granddaughter. Make the same image with these changes: the background is only soft daylight, and the fingertips of the granddaughter's hand, with a green cardigan cuff, hold one small plain silver coin just above the open mouth of the jar. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted. Full-frame 16:9 image."
+  },
+  {
+   "id": "S14 start",
+   "type": "image",
+   "title": "S14 start: Paid",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S14_start.png"
+  },
+  {
+   "id": "S14 end prompt",
+   "type": "prompt",
+   "title": "S14 end prompt: Paid, end frame",
+   "text": "Edit this image. Only change: the hand is gone and the one small silver coin lies at the bottom of the glass jar, leaning against the faded red bottle cap. Everything else stays exactly the same. Nothing else changes."
+  },
+  {
+   "id": "S14 end",
+   "type": "image",
+   "title": "S14 end: Paid, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S14_end.png"
+  },
+  {
+   "id": "S15 start prompt",
+   "type": "prompt",
+   "title": "S15 start prompt: The slide, again",
+   "text": "The first attached photo is the exact composition to keep: the same low side view along the same dark walnut counter, the same crescent nick, the same capped bottle in the same place with its label facing the camera. The second photo is the same store in the present day, and the third photo is the man. Make the first photo again fifty years later. The hand on the base of the bottle is now a woman's hand, in her late thirties, with a green cardigan cuff. The wood on the left is clear. The person softly out of focus in the background is now the man from the third photo, exactly as he looks there: about sixty-five, grey wavy hair, lined face, plain navy sweater, standing in the same place where the boy stood. Clear daylight and white walls. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "S15 start",
+   "type": "image",
+   "title": "S15 start: The slide, again",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S15_start.png"
+  },
+  {
+   "id": "S16 start prompt",
+   "type": "prompt",
+   "title": "S16 start prompt: Final hold",
+   "text": "Use the attached images as exact references and do not redesign anything in them: the first photo is the store today, the second is the bottle, the third shows the glass jar with the cap and coin. Hero close-up on the dark walnut counter in clear morning daylight. The capped bottle, exactly as in the bottle photo, stands in the right third of the frame, tall, label facing the camera, covered in fine beads of condensation, the red soda glowing. Just behind it, slightly out of focus, stands the small glass jar with the faded red cap and the silver coin. The left half of the frame is calm, softly blurred white wall and daylight. Style: a premium national television brand film, photorealistic live action like real film footage, large-format cinema camera with a 50mm lens, clear soft morning daylight from the front windows, white walls and dark walnut tones, gentle contrast, shallow depth of field, natural skin texture, correct anatomy with two arms and five fingers on each hand. Every jar, box, sign and paper is plain and unprinted; the only lettering in the frame is the red script on the cream bottle label, crisp and exactly as in the bottle photo. Full-frame 16:9 image."
+  },
+  {
+   "id": "S16 start",
+   "type": "image",
+   "title": "S16 start: Final hold",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FPLB_S16_start.png"
+  },
+  {
+   "id": "clip S01 prompt",
+   "type": "prompt",
+   "title": "clip S01 prompt: Closing time",
+   "text": "The camera makes a very slow push in toward the counter. The boy stays still, head bowed, and moves one coin with a fingertip. The shopkeeper watches him, breathing gently. Dust drifts in the golden light and the ceiling fan turns slowly. Both people keep their exact faces, hair, clothes and positions throughout, each with two arms and two hands. Audio: quiet store room tone, a slow wall clock tick, a soft ceiling fan; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S01",
+   "type": "video",
+   "title": "clip S01: Closing time",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S01.mp4"
+  },
+  {
+   "id": "clip S02 prompt",
+   "type": "prompt",
+   "title": "clip S02 prompt: Four coins",
+   "text": "The fingertip slowly slides the last coin a short way into line with the others, stops, and lifts away a little. The hand then stays still over the empty gap. The camera is locked. The four coins keep their exact size, shape and number, and the hand keeps five fingers. Audio: one small coin scraping softly on wood, a slow clock tick; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S02",
+   "type": "video",
+   "title": "clip S02: Four coins",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S02.mp4"
+  },
+  {
+   "id": "clip S03 prompt",
+   "type": "prompt",
+   "title": "clip S03 prompt: A dime short",
+   "text": "The boy looks down for a moment, then raises his eyes to someone just off the right side of the frame and says quietly and honestly, his lips moving in time with his words: \"I'm a dime short. I'll be back.\" Then he closes his mouth and starts to look down again. The camera is locked. The boy keeps his exact face, freckles, hair, t-shirt and build throughout. Audio: quiet store room tone and a slow clock tick; the boy says only those words, in a soft natural voice of about fourteen; no other voices; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S03",
+   "type": "video",
+   "title": "clip S03: A dime short",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S03.mp4"
+  },
+  {
+   "id": "clip S04 prompt",
+   "type": "prompt",
+   "title": "clip S04 prompt: The last one",
+   "text": "The elderly hand slowly lifts the bottle straight up a little and draws it toward the camera and out to the right, leaving the shelf completely bare. The air inside the cooler stays clear. The camera is locked. The bottle keeps its exact shape, red soda, cream label and red lettering throughout, with its red cap on. The hand keeps five fingers. Audio: a low cooler hum, a soft clink of glass on wire; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S04",
+   "type": "video",
+   "title": "clip S04: The last one",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S04.mp4"
+  },
+  {
+   "id": "clip S05 prompt",
+   "type": "prompt",
+   "title": "clip S05 prompt: The slide",
+   "text": "The elderly hand slides the standing bottle slowly and smoothly along the counter from right to left until it stops beside the coins, then the hand opens and lets go. The camera is locked. The bottle stays upright with its label facing the camera. The bottle keeps its exact shape, red soda, cream label and red lettering throughout, with its red cap on, and the four coins stay still. Audio: glass sliding on wood, then stopping; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S05",
+   "type": "video",
+   "title": "clip S05: The slide",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S05.mp4"
+  },
+  {
+   "id": "clip S06 prompt",
+   "type": "prompt",
+   "title": "clip S06 prompt: \"Pay me when you're famous.\"",
+   "text": "The shopkeeper looks at someone just off the left side of the frame, waits a beat, then says warmly and drily, as if it were a serious business arrangement, his lips moving in time with his words: \"Pay me when you're famous.\" He closes his mouth, holds the look, and a small smile arrives last. The camera makes a barely visible push in. He keeps his exact face, glasses, white hair, plaid shirt and apron throughout. Audio: quiet store room tone and a slow clock tick; the shopkeeper says only those words, in a low, gentle, slightly gravelly voice; no other voices; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S06",
+   "type": "video",
+   "title": "clip S06: \"Pay me when you're famous.\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S06.mp4"
+  },
+  {
+   "id": "clip S07 prompt",
+   "type": "prompt",
+   "title": "clip S07 prompt: The opener",
+   "text": "The shopkeeper opens the bottle in one easy, practised movement. For the first second both hands hold still. Then the hand on the opener lifts the handle smoothly upward by a few inches, the loop tips the edge of the cap up, and the cap comes off with a light pop and drops onto the counter beside the bottle, where it settles. The hand with the opener then lowers and rests on the counter. The other hand holds the bottle steady the whole time, and the bottle stays upright in the same place. A little pale foam rises gently inside the neck and stays inside the bottle. The air around the bottle stays clear. The camera is locked. The bottle keeps its exact shape, red soda, cream label and red lettering throughout. Both hands keep five fingers and their natural size. Audio: quiet store room tone, one small metallic pop, a soft short fizz, a light tap of the cap on wood; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S07",
+   "type": "video",
+   "title": "clip S07: The opener",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S07.mp4"
+  },
+  {
+   "id": "clip S08 prompt",
+   "type": "prompt",
+   "title": "clip S08 prompt: First sip",
+   "text": "The boy looks at the bottle, then up at someone just off the right side of the frame, and his shy smile grows into a real one. Fine bubbles rise in the red soda. The camera makes a very slow push in. The boy keeps his exact face, freckles, hair and t-shirt throughout. The bottle keeps its exact shape, red soda, cream label and red lettering throughout, with a bare open glass lip. Audio: a soft fizz, quiet store room tone; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S08",
+   "type": "video",
+   "title": "clip S08: First sip",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S08.mp4"
+  },
+  {
+   "id": "clip S09 prompt",
+   "type": "prompt",
+   "title": "clip S09 prompt: He keeps the cap",
+   "text": "The fingertips let go of the red bottle cap. It drops into the glass jar, bounces once and settles against the glass. The hand moves up out of the frame. The jar stays perfectly still in the centre. The camera is locked. Audio: one clear, bright clink of a metal cap in a glass jar, a slow clock tick; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S09",
+   "type": "video",
+   "title": "clip S09: He keeps the cap",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S09.mp4"
+  },
+  {
+   "id": "clip S10 prompt",
+   "type": "prompt",
+   "title": "clip S10 prompt: Fifty years",
+   "text": "The jar and the faded red cap stay perfectly still and sharp in the centre. Behind them, far out of focus, the blurred man in the navy sweater walks slowly toward the counter and stops. The daylight is steady. The camera is locked. Audio: a small shop door bell, slow footsteps on a wooden floor, birds outside; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S10",
+   "type": "video",
+   "title": "clip S10: Fifty years",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S10.mp4"
+  },
+  {
+   "id": "clip S11 prompt",
+   "type": "prompt",
+   "title": "clip S11 prompt: The dime",
+   "text": "The man's fingertip presses down on the coin and slowly slides it forward across the wood, toward the woman in the apron behind the counter, about the width of his hand. The slide is one steady, deliberate movement that takes about three seconds. Then it stops, and his fingertip stays resting on top of the coin, holding it there, until the end. The coin moves only while his finger moves it. The camera is locked. The coin keeps its exact size and shape, and the hand keeps five fingers. Audio: one small coin sliding slowly on wood, then stopping, quiet daytime store room tone; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S11",
+   "type": "video",
+   "title": "clip S11: The dime",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S11.mp4"
+  },
+  {
+   "id": "clip S12 prompt",
+   "type": "prompt",
+   "title": "clip S12 prompt: \"Told him I'd be back.\"",
+   "text": "The man looks down for a moment, then raises his eyes to someone just off the right side of the frame and says quietly, almost to himself, his lips moving in time with his words: \"Told him I'd be back.\" He closes his mouth and a small, slightly embarrassed smile follows. The camera is locked. He keeps his exact face, grey wavy hair and navy sweater throughout. Audio: quiet daytime store room tone; the man says only those words, in a warm, low, unhurried voice; no other voices; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S12",
+   "type": "video",
+   "title": "clip S12: \"Told him I'd be back.\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S12.mp4"
+  },
+  {
+   "id": "clip S13 prompt",
+   "type": "prompt",
+   "title": "clip S13 prompt: She understands",
+   "text": "The granddaughter looks down at the counter. Her eyes move slowly to the glass jar beside her and rest there. She goes very still. Then she lifts her eyes to someone just off the left side of the frame, and her face softens into a slow smile, her eyes a little bright. Her lips stay closed the whole time. The camera makes a barely visible push in. She keeps her exact face, ponytail, green cardigan and apron throughout. Audio: quiet daytime store room tone, one soft breath in; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S13",
+   "type": "video",
+   "title": "clip S13: She understands",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S13.mp4"
+  },
+  {
+   "id": "clip S14 prompt",
+   "type": "prompt",
+   "title": "clip S14 prompt: Paid",
+   "text": "The fingertips let go of the small silver coin. It drops into the glass jar, touches the faded red cap and settles beside it. The hand moves up out of the frame. The jar stays perfectly still in the centre. The camera is locked. Audio: one clear, bright clink of a coin in a glass jar; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S14",
+   "type": "video",
+   "title": "clip S14: Paid",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S14.mp4"
+  },
+  {
+   "id": "clip S15 prompt",
+   "type": "prompt",
+   "title": "clip S15 prompt: The slide, again",
+   "text": "The woman's hand gives the standing bottle one short, gentle push forward on the counter toward the man, only about the width of her hand, then stops. The movement is small and unhurried. The bottle stays practically the same size in the frame from start to finish. Her elbow stays softly bent, her arm keeps its natural length, and her hand stays around the base of the bottle the whole time. The man stands still and silent, softly out of focus, his lips closed in a quiet smile for the whole shot. The camera is locked. The bottle stays upright with its label facing the camera. The hand keeps five fingers. The bottle keeps its exact shape, red soda, cream label and red lettering throughout, with its red cap on. Audio: only glass sliding on wood, then stopping, and quiet daytime store room tone; both people are silent from start to finish; nobody speaks; no voices; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S15",
+   "type": "video",
+   "title": "clip S15: The slide, again",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S15.mp4"
+  },
+  {
+   "id": "clip S16 prompt",
+   "type": "prompt",
+   "title": "clip S16 prompt: Final hold",
+   "text": "The bottle stands perfectly still. One bead of condensation slowly runs down the glass beside the label. Fine bubbles rise in the red soda. The daylight shifts very gently. The camera makes a barely visible push in. The bottle keeps its exact shape, red soda, cream label and red lettering throughout, with its red cap on. Audio: a very soft fizz, birds outside; nobody speaks; no music. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S16",
+   "type": "video",
+   "title": "clip S16: Final hold",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FPLB_S16.mp4"
+  }
+ ],
+ "connections": [
+  {
+   "from": "R1 prompt",
+   "output": "prompt",
+   "to": "R1",
+   "input": "prompt"
+  },
+  {
+   "from": "U1",
+   "output": "file",
+   "to": "R1",
+   "input": "image_1"
+  },
+  {
+   "from": "R2 prompt",
+   "output": "prompt",
+   "to": "R2",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "R2",
+   "input": "image_1"
+  },
+  {
+   "from": "U2",
+   "output": "file",
+   "to": "R2",
+   "input": "image_2"
+  },
+  {
+   "from": "R3 prompt",
+   "output": "prompt",
+   "to": "R3",
+   "input": "prompt"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "R3",
+   "input": "image_1"
+  },
+  {
+   "from": "R4 prompt",
+   "output": "prompt",
+   "to": "R4",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "R4",
+   "input": "image_1"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "R4",
+   "input": "image_2"
+  },
+  {
+   "from": "S01 start prompt",
+   "output": "prompt",
+   "to": "S01 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U4",
+   "output": "file",
+   "to": "S01 start",
+   "input": "image_2"
+  },
+  {
+   "from": "U5",
+   "output": "file",
+   "to": "S01 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S02 start prompt",
+   "output": "prompt",
+   "to": "S02 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U4",
+   "output": "file",
+   "to": "S02 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S03 start prompt",
+   "output": "prompt",
+   "to": "S03 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U4",
+   "output": "file",
+   "to": "S03 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S04 start prompt",
+   "output": "prompt",
+   "to": "S04 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U5",
+   "output": "file",
+   "to": "S04 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S05 start prompt",
+   "output": "prompt",
+   "to": "S05 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "S05 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S05 end prompt",
+   "output": "prompt",
+   "to": "S05 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "S05 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S06 start prompt",
+   "output": "prompt",
+   "to": "S06 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U5",
+   "output": "file",
+   "to": "S06 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S07 start prompt",
+   "output": "prompt",
+   "to": "S07 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U5",
+   "output": "file",
+   "to": "S07 start",
+   "input": "image_2"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "S07 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S08 start prompt",
+   "output": "prompt",
+   "to": "S08 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U4",
+   "output": "file",
+   "to": "S08 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S09 start prompt",
+   "output": "prompt",
+   "to": "S09 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S09 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "S09 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S09 end prompt",
+   "output": "prompt",
+   "to": "S09 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S09 start",
+   "output": "result",
+   "to": "S09 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S10 start prompt",
+   "output": "prompt",
+   "to": "S10 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S09 end",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_2"
+  },
+  {
+   "from": "U6",
+   "output": "file",
+   "to": "S10 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S11 start prompt",
+   "output": "prompt",
+   "to": "S11 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S11 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U6",
+   "output": "file",
+   "to": "S11 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S12 start prompt",
+   "output": "prompt",
+   "to": "S12 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "S12 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S12 start",
+   "input": "image_2"
+  },
+  {
+   "from": "U6",
+   "output": "file",
+   "to": "S12 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S13 start prompt",
+   "output": "prompt",
+   "to": "S13 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S06 start",
+   "output": "result",
+   "to": "S13 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S13 start",
+   "input": "image_2"
+  },
+  {
+   "from": "U7",
+   "output": "file",
+   "to": "S13 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S14 start prompt",
+   "output": "prompt",
+   "to": "S14 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S10 start",
+   "output": "result",
+   "to": "S14 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U7",
+   "output": "file",
+   "to": "S14 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S14 end prompt",
+   "output": "prompt",
+   "to": "S14 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S14 start",
+   "output": "result",
+   "to": "S14 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S15 start prompt",
+   "output": "prompt",
+   "to": "S15 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "S15 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S15 start",
+   "input": "image_2"
+  },
+  {
+   "from": "U6",
+   "output": "file",
+   "to": "S15 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S16 start prompt",
+   "output": "prompt",
+   "to": "S16 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S16 start",
+   "input": "image_1"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "S16 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S14 end",
+   "output": "result",
+   "to": "S16 start",
+   "input": "image_3"
+  },
+  {
+   "from": "clip S01 prompt",
+   "output": "prompt",
+   "to": "clip S01",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start",
+   "output": "result",
+   "to": "clip S01",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S02 prompt",
+   "output": "prompt",
+   "to": "clip S02",
+   "input": "prompt"
+  },
+  {
+   "from": "S02 start",
+   "output": "result",
+   "to": "clip S02",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S03 prompt",
+   "output": "prompt",
+   "to": "clip S03",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "clip S03",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S04 prompt",
+   "output": "prompt",
+   "to": "clip S04",
+   "input": "prompt"
+  },
+  {
+   "from": "S04 start",
+   "output": "result",
+   "to": "clip S04",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S05 prompt",
+   "output": "prompt",
+   "to": "clip S05",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "clip S05",
+   "input": "first_frame"
+  },
+  {
+   "from": "S05 end",
+   "output": "result",
+   "to": "clip S05",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S06 prompt",
+   "output": "prompt",
+   "to": "clip S06",
+   "input": "prompt"
+  },
+  {
+   "from": "S06 start",
+   "output": "result",
+   "to": "clip S06",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S07 prompt",
+   "output": "prompt",
+   "to": "clip S07",
+   "input": "prompt"
+  },
+  {
+   "from": "S07 start",
+   "output": "result",
+   "to": "clip S07",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S08 prompt",
+   "output": "prompt",
+   "to": "clip S08",
+   "input": "prompt"
+  },
+  {
+   "from": "S08 start",
+   "output": "result",
+   "to": "clip S08",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S09 prompt",
+   "output": "prompt",
+   "to": "clip S09",
+   "input": "prompt"
+  },
+  {
+   "from": "S09 start",
+   "output": "result",
+   "to": "clip S09",
+   "input": "first_frame"
+  },
+  {
+   "from": "S09 end",
+   "output": "result",
+   "to": "clip S09",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S10 prompt",
+   "output": "prompt",
+   "to": "clip S10",
+   "input": "prompt"
+  },
+  {
+   "from": "S10 start",
+   "output": "result",
+   "to": "clip S10",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S11 prompt",
+   "output": "prompt",
+   "to": "clip S11",
+   "input": "prompt"
+  },
+  {
+   "from": "S11 start",
+   "output": "result",
+   "to": "clip S11",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S12 prompt",
+   "output": "prompt",
+   "to": "clip S12",
+   "input": "prompt"
+  },
+  {
+   "from": "S12 start",
+   "output": "result",
+   "to": "clip S12",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S13 prompt",
+   "output": "prompt",
+   "to": "clip S13",
+   "input": "prompt"
+  },
+  {
+   "from": "S13 start",
+   "output": "result",
+   "to": "clip S13",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S14 prompt",
+   "output": "prompt",
+   "to": "clip S14",
+   "input": "prompt"
+  },
+  {
+   "from": "S14 start",
+   "output": "result",
+   "to": "clip S14",
+   "input": "first_frame"
+  },
+  {
+   "from": "S14 end",
+   "output": "result",
+   "to": "clip S14",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S15 prompt",
+   "output": "prompt",
+   "to": "clip S15",
+   "input": "prompt"
+  },
+  {
+   "from": "S15 start",
+   "output": "result",
+   "to": "clip S15",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S16 prompt",
+   "output": "prompt",
+   "to": "clip S16",
+   "input": "prompt"
+  },
+  {
+   "from": "S16 start",
+   "output": "result",
+   "to": "clip S16",
+   "input": "first_frame"
+  }
+ ]
+}

@@ -1,0 +1,788 @@
+{
+ "project": "Fizzy Pop 2026",
+ "purpose": "Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.",
+ "status": "Mapped from the guide. Not yet run in Weave.",
+ "counts": {
+  "nodes": 47,
+  "connections": 56
+ },
+ "run_order": [
+  [
+   "R3",
+   "S07 start"
+  ],
+  [
+   "R1",
+   "R2"
+  ],
+  [
+   "R2b",
+   "S02 start",
+   "S03 start",
+   "S06 start",
+   "S08 start",
+   "S10 start"
+  ],
+  [
+   "S01 start",
+   "S04 start",
+   "S05 start"
+  ],
+  [
+   "clip S01",
+   "clip S02",
+   "clip S03",
+   "clip S04",
+   "clip S05",
+   "clip S06",
+   "clip S07",
+   "clip S08",
+   "clip S10"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "U1",
+   "type": "file",
+   "title": "Logo, white",
+   "upload": "FP26_logo_white.png"
+  },
+  {
+   "id": "U2",
+   "type": "file",
+   "title": "Can mockup",
+   "upload": "FP26_can_mockup.png"
+  },
+  {
+   "id": "U3",
+   "type": "file",
+   "title": "Juno, face crop",
+   "upload": "FP26_juno_face_only.jpg"
+  },
+  {
+   "id": "R1 prompt",
+   "type": "prompt",
+   "title": "R1 prompt: The can",
+   "text": "Product photo of a slim, tall 355 mL aluminium can, about three times as tall as it is wide, like a modern sleek seltzer can, standing upright on a plain milk-white seamless background. The can has a smooth matte cherry-red finish and a brushed silver top and bottom. The white lowercase wordmark \"fizzy pop\", with a small white cherry as the dot on the i, runs vertically up the can exactly as in the attached logo and mockup, with \"CHERRY COLA\" in small white spaced capitals beside it, and a thin acid-lime band near the bottom with \"355 mL\" in small dark letters. Fine cold condensation droplets. Hard direct flash with a crisp shadow. Front view, centred, the whole can in frame. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "R1",
+   "type": "image",
+   "title": "R1: The can",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_R1.png"
+  },
+  {
+   "id": "R2 prompt",
+   "type": "prompt",
+   "title": "R2 prompt: Juno, 2026",
+   "text": "Head-and-shoulders portrait of Juno, the same young woman as in the attached face reference: early twenties, warm brown skin, light freckles, big natural curly hair pulled up in a high puff held with a glossy cherry-red claw clip, small silver hoop earrings, minimal dewy makeup. She wears an oversized boxy cream tee. Her hands are out of the frame and she holds nothing. Relaxed, confident half-smile, looking straight into the lens. Modern phone portrait with a slightly wide lens, late-afternoon light, a softly blurred present-day city street behind her. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. No drink cans or bottles anywhere in the scene. No text, signs, captions or watermarks anywhere."
+  },
+  {
+   "id": "R2",
+   "type": "image",
+   "title": "R2: Juno, 2026",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_R2.png"
+  },
+  {
+   "id": "R2b prompt",
+   "type": "prompt",
+   "title": "R2b prompt: Juno full body",
+   "text": "Full-body photo of Juno, the same woman as in the attached portrait: oversized boxy cream tee loosely tucked into wide-leg light-wash baggy jeans, chunky white retro sneakers, a small black crossbody phone bag, a cherry-red claw clip in her high curly puff, small silver hoops. She stands relaxed on a sunny city sidewalk holding the attached fizzy pop can at chest height. Relaxed modern streetwear, loose fit. Late-afternoon light. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "R2b",
+   "type": "image",
+   "title": "R2b: Juno full body",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_R2b.png"
+  },
+  {
+   "id": "R3 prompt",
+   "type": "prompt",
+   "title": "R3 prompt: Maple Street, 2026",
+   "text": "A present-day 2026 city street corner, photographed today: rows of brick townhouses painted mint, peach and butter yellow with crisp new black window frames and modern glass front doors, stoops with sleek planters of grasses and herbs, warm LED string lights zig-zagging across the street, a painted green protected bike lane with a row of modern dock-style city bikes and two electric scooters, slim modern LED street lamps, a corner cafe with large clean glass windows and a red-and-white striped awning with blank fabric, a bright abstract mural of soft shapes on a side wall, a few parked modern compact electric cars, a red fire hydrant, clean wide sidewalks. Crisp, sharp, contemporary photo, late-afternoon light, an empty, quiet street. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. No drink cans or bottles anywhere in the scene. No text, signs, captions or watermarks anywhere."
+  },
+  {
+   "id": "R3",
+   "type": "image",
+   "title": "R3: Maple Street, 2026",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_R3.png"
+  },
+  {
+   "id": "S01 start prompt",
+   "type": "prompt",
+   "title": "S01 start prompt: The hook",
+   "text": "Juno sits on the stoop of a brick townhouse on a hot, hazy afternoon, chin resting in one hand, deadpan bored expression, looking straight into the lens as if the viewer just walked up. Her phone rests loosely in her other hand. The fizzy pop can sits on the step beside her, beaded with condensation, the only strongly saturated colour. The street behind her looks washed out, pale and slightly hazy. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S01 start",
+   "type": "image",
+   "title": "S01 start: The hook",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S01_start.png"
+  },
+  {
+   "id": "S02 start prompt",
+   "type": "prompt",
+   "title": "S02 start prompt: Cold can",
+   "text": "Extreme close-up of the fizzy pop can standing on a warm stone step, cold condensation beading on the matte cherry-red surface, a faint wisp of cold vapour curling off the top. The washed-out street is softly blurred behind. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S02 start",
+   "type": "image",
+   "title": "S02 start: Cold can",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S02_start.png"
+  },
+  {
+   "id": "S03 start prompt",
+   "type": "prompt",
+   "title": "S03 start prompt: Fresh open",
+   "text": "Side-on macro of the top of the fizzy pop can, just opened, the tab standing up. A small, thin, translucent wisp of cold mist curls up from the opening, delicate and barely there, and a few tiny sparkling droplets catch the sunlight just above the rim. The silver lid, the tab and the top of the cherry-red can are clearly visible and in sharp focus. Background softly blurred warm street tones. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S03 start",
+   "type": "image",
+   "title": "S03 start: Fresh open",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S03_start.png"
+  },
+  {
+   "id": "S04 start prompt",
+   "type": "prompt",
+   "title": "S04 start prompt: 0.5x selfie (the drop)",
+   "text": "0.5x ultra-wide selfie angle from slightly below, phone held at arm's length: Juno in the centre with her two friends leaning in on either side, all three laughing and holding fizzy pop cans up near their shoulders. Friend one: tall, short buzz cut, olive overshirt over a white tee. Friend two: short black bob, wire-rim tinted glasses, cherry-red cardigan. Bright saturated colour, string lights and blue sky above them, the townhouses curving at the edges of the wide lens. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S04 start",
+   "type": "image",
+   "title": "S04 start: 0.5x selfie (the drop)",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S04_start.png"
+  },
+  {
+   "id": "S05 start prompt",
+   "type": "prompt",
+   "title": "S05 start prompt: Block party",
+   "text": "Wide shot of the 2026 Maple Street block party in full colour: Juno and her two friends (the tall friend with a buzz cut and olive overshirt, the friend with a black bob and cherry-red cardigan) stand together in the middle of the street holding fizzy pop cans and laughing. A few neighbours chat on the stoops. Warm string lights overhead, a small portable speaker on a stoop, soap bubbles drifting through the air, the hydrant spraying a soft sparkling arc of water at the side. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S05 start",
+   "type": "image",
+   "title": "S05 start: Block party",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S05_start.png"
+  },
+  {
+   "id": "S06 start prompt",
+   "type": "prompt",
+   "title": "S06 start prompt: Hard-flash pour",
+   "text": "Studio product shot with hard direct flash: a hand at the top edge of the frame tilts the fizzy pop can to pour cherry cola into a tall clear glass holding one large clear ice cube, on a glossy cherry-red acrylic block, against an acid-lime seamless backdrop. A single fresh cherry rests on the acrylic beside the glass. Crisp hard shadows, bright glossy highlights. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S06 start",
+   "type": "image",
+   "title": "S06 start: Hard-flash pour",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S06_start.png"
+  },
+  {
+   "id": "S07 start prompt",
+   "type": "prompt",
+   "title": "S07 start prompt: Fizz macro",
+   "text": "Extreme macro inside a glass of cherry cola: streams of tiny bubbles rising past the edge of a large clear ice cube, backlit with a warm cherry-red glow and crisp flash highlights on the bubbles. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. No drink cans or bottles anywhere in the scene. No text, signs, captions or watermarks anywhere."
+  },
+  {
+   "id": "S07 start",
+   "type": "image",
+   "title": "S07 start: Fizz macro",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S07_start.png"
+  },
+  {
+   "id": "S08 start prompt",
+   "type": "prompt",
+   "title": "S08 start prompt: Juno, after a sip",
+   "text": "Close-up of Juno on the bright street at golden hour, holding the fizzy pop can just below her chin after a sip, laughing with her eyes closed. Warm string-light bokeh behind her. Shot like a candid phone video by a friend standing close. Her face is clean and dry. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S08 start",
+   "type": "image",
+   "title": "S08 start: Juno, after a sip",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S08_start.png"
+  },
+  {
+   "id": "S10 start prompt",
+   "type": "prompt",
+   "title": "S10 start prompt: Packshot",
+   "text": "Hero packshot with hard direct flash: exactly one fizzy pop can standing on a glossy cherry-red acrylic cube beside exactly one short clear glass of cherry cola with one large ice cube and a cherry on top, against an acid-lime seamless backdrop. Crisp shadow, cold condensation on the can. The background behind them is completely plain. The can is the slim 2026 fizzy pop can from the attached FP26_R1_can reference: a tall, narrow, sleek can about three times as tall as it is wide, clearly slimmer than a standard soda can, with the white wordmark running vertically up its side and a thin acid-lime band near the base. It is true to real-life size, about 16 cm tall: roughly the length of a hand, a little shorter than one stone step, small next to a person. 2026 social-first commercial look: crisp modern phone-camera realism mixed with premium ad polish, slightly wide lens, natural skin texture, clean contemporary digital sharpness, true-to-life colour with punchy cherry red and soft milk-white tones, clean late-afternoon sunlight, everything clearly present-day 2026. The only text in the frame is the fizzy pop wordmark printed on the can. No signs, no captions, no watermarks."
+  },
+  {
+   "id": "S10 start",
+   "type": "image",
+   "title": "S10 start: Packshot",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "FP26_S10_start.png"
+  },
+  {
+   "id": "clip S01 prompt",
+   "type": "prompt",
+   "title": "clip S01 prompt: The hook",
+   "text": "One continuous, unbroken shot, no cuts. Slow handheld push toward Juno. She slowly raises one eyebrow, lets out a small sigh and glances down at the can beside her. Heat shimmer drifts over the street. She stays seated in the same pose, her hair stays in the same high puff with the cherry-red claw clip, and the can stays still on the step."
+  },
+  {
+   "id": "clip S01",
+   "type": "video",
+   "title": "clip S01: The hook",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S01.mp4"
+  },
+  {
+   "id": "clip S02 prompt",
+   "type": "prompt",
+   "title": "clip S02 prompt: Cold can",
+   "text": "One continuous, unbroken shot, no cuts. Slow smooth camera move rising from the side of the can up and over to look down at the sealed top, in one motion. Cold vapour curls gently off the top. Condensation droplets slide slowly down. The can keeps its exact shape and stays still."
+  },
+  {
+   "id": "clip S02",
+   "type": "video",
+   "title": "clip S02: Cold can",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S02.mp4"
+  },
+  {
+   "id": "clip S03 prompt",
+   "type": "prompt",
+   "title": "clip S03 prompt: Fresh open",
+   "text": "One continuous, unbroken shot, no cuts. A thin, delicate wisp of cold mist rises gently from the opening and fades away within a second, then a second small wisp follows. A few tiny droplets sparkle in the sunlight. The lid, the tab and the can stay fully visible, sharp, perfectly still and keep their exact shape. Very slight slow push-in."
+  },
+  {
+   "id": "clip S03",
+   "type": "video",
+   "title": "clip S03: Fresh open",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S03.mp4"
+  },
+  {
+   "id": "clip S04 prompt",
+   "type": "prompt",
+   "title": "clip S04 prompt: 0.5x selfie (the drop)",
+   "text": "One continuous, unbroken shot, no cuts. Handheld selfie video at arm's length with a light natural wobble. The three friends lean in a little closer and laugh together, cans held steady near their shoulders. Their bodies stay close together and mostly still; only small head and smile movements. String lights sway gently above."
+  },
+  {
+   "id": "clip S04",
+   "type": "video",
+   "title": "clip S04: 0.5x selfie (the drop)",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S04.mp4"
+  },
+  {
+   "id": "clip S05 prompt",
+   "type": "prompt",
+   "title": "clip S05 prompt: Block party",
+   "text": "One continuous, unbroken shot, no cuts. Slow, smooth gimbal arc around the three friends as they stand together, talk and laugh, cans in hand. Everyone keeps their feet planted; movements are small and natural. Neighbours stay seated or standing at the edges, chatting quietly. Bubbles drift and the hydrant spray sparkles."
+  },
+  {
+   "id": "clip S05",
+   "type": "video",
+   "title": "clip S05: Block party",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S05.mp4"
+  },
+  {
+   "id": "clip S06 prompt",
+   "type": "prompt",
+   "title": "clip S06 prompt: Hard-flash pour",
+   "text": "One continuous, unbroken shot, no cuts. The cola keeps pouring in a smooth stream, the foam rises and fizzes inside the glass, bubbles climb around the large ice cube. The glass stays in place and keeps its exact shape. Very slow slight orbit of the camera."
+  },
+  {
+   "id": "clip S06",
+   "type": "video",
+   "title": "clip S06: Hard-flash pour",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S06.mp4"
+  },
+  {
+   "id": "clip S07 prompt",
+   "type": "prompt",
+   "title": "clip S07 prompt: Fizz macro",
+   "text": "One continuous, unbroken shot, no cuts. The camera rises slowly up through the bubbles toward the surface. Bubbles stream upward steadily. The ice cube keeps its shape."
+  },
+  {
+   "id": "clip S07",
+   "type": "video",
+   "title": "clip S07: Fizz macro",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S07.mp4"
+  },
+  {
+   "id": "clip S08 prompt",
+   "type": "prompt",
+   "title": "clip S08 prompt: Juno, after a sip",
+   "text": "One continuous, unbroken shot, no cuts. Juno lowers the can slightly, laughs, opens her eyes and looks just past the camera with a big grin. Small natural movement and a slight handheld drift. Her hair stays in the same high puff with the cherry-red claw clip, her face stays clean and dry, and the can keeps its exact shape."
+  },
+  {
+   "id": "clip S08",
+   "type": "video",
+   "title": "clip S08: Juno, after a sip",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S08.mp4"
+  },
+  {
+   "id": "clip S10 prompt",
+   "type": "prompt",
+   "title": "clip S10 prompt: Packshot",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in. A single condensation droplet runs down the can and bubbles rise in the glass. The can and the glass stay exactly in place and keep their shapes; the backdrop stays plain."
+  },
+  {
+   "id": "clip S10",
+   "type": "video",
+   "title": "clip S10: Packshot",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "FP26_S10.mp4"
+  }
+ ],
+ "connections": [
+  {
+   "from": "R1 prompt",
+   "output": "prompt",
+   "to": "R1",
+   "input": "prompt"
+  },
+  {
+   "from": "U1",
+   "output": "file",
+   "to": "R1",
+   "input": "image_1"
+  },
+  {
+   "from": "U2",
+   "output": "file",
+   "to": "R1",
+   "input": "image_2"
+  },
+  {
+   "from": "R2 prompt",
+   "output": "prompt",
+   "to": "R2",
+   "input": "prompt"
+  },
+  {
+   "from": "U3",
+   "output": "file",
+   "to": "R2",
+   "input": "image_1"
+  },
+  {
+   "from": "R2b prompt",
+   "output": "prompt",
+   "to": "R2b",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "R2b",
+   "input": "image_1"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "R2b",
+   "input": "image_2"
+  },
+  {
+   "from": "R3 prompt",
+   "output": "prompt",
+   "to": "R3",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start prompt",
+   "output": "prompt",
+   "to": "S01 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2b",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S02 start prompt",
+   "output": "prompt",
+   "to": "S02 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S03 start prompt",
+   "output": "prompt",
+   "to": "S03 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S04 start prompt",
+   "output": "prompt",
+   "to": "S04 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2b",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S05 start prompt",
+   "output": "prompt",
+   "to": "S05 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2b",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S06 start prompt",
+   "output": "prompt",
+   "to": "S06 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S07 start prompt",
+   "output": "prompt",
+   "to": "S07 start",
+   "input": "prompt"
+  },
+  {
+   "from": "S08 start prompt",
+   "output": "prompt",
+   "to": "S08 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S10 start prompt",
+   "output": "prompt",
+   "to": "S10 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_1"
+  },
+  {
+   "from": "clip S01 prompt",
+   "output": "prompt",
+   "to": "clip S01",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start",
+   "output": "result",
+   "to": "clip S01",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S02 prompt",
+   "output": "prompt",
+   "to": "clip S02",
+   "input": "prompt"
+  },
+  {
+   "from": "S02 start",
+   "output": "result",
+   "to": "clip S02",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S03 prompt",
+   "output": "prompt",
+   "to": "clip S03",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "clip S03",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S04 prompt",
+   "output": "prompt",
+   "to": "clip S04",
+   "input": "prompt"
+  },
+  {
+   "from": "S04 start",
+   "output": "result",
+   "to": "clip S04",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S05 prompt",
+   "output": "prompt",
+   "to": "clip S05",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "clip S05",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S06 prompt",
+   "output": "prompt",
+   "to": "clip S06",
+   "input": "prompt"
+  },
+  {
+   "from": "S06 start",
+   "output": "result",
+   "to": "clip S06",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S07 prompt",
+   "output": "prompt",
+   "to": "clip S07",
+   "input": "prompt"
+  },
+  {
+   "from": "S07 start",
+   "output": "result",
+   "to": "clip S07",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S08 prompt",
+   "output": "prompt",
+   "to": "clip S08",
+   "input": "prompt"
+  },
+  {
+   "from": "S08 start",
+   "output": "result",
+   "to": "clip S08",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S10 prompt",
+   "output": "prompt",
+   "to": "clip S10",
+   "input": "prompt"
+  },
+  {
+   "from": "S10 start",
+   "output": "result",
+   "to": "clip S10",
+   "input": "first_frame"
+  }
+ ]
+}

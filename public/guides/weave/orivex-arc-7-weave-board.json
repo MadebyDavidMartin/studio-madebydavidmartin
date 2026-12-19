@@ -1,0 +1,708 @@
+{
+ "project": "ORIVEX ARC-7",
+ "purpose": "Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.",
+ "status": "Mapped from the guide. Not yet run in Weave.",
+ "counts": {
+  "nodes": 42,
+  "connections": 49
+ },
+ "run_order": [
+  [
+   "R1",
+   "R2",
+   "R3",
+   "R4"
+  ],
+  [
+   "S01 start",
+   "S02 start",
+   "S03 start",
+   "S04 start",
+   "S05 start",
+   "S06 start",
+   "S07 start",
+   "S08 start"
+  ],
+  [
+   "S03 end"
+  ],
+  [
+   "clip S01",
+   "clip S02",
+   "clip S03",
+   "clip S04",
+   "clip S05",
+   "clip S06",
+   "clip S07",
+   "clip S08"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "R1 prompt",
+   "type": "prompt",
+   "title": "R1 prompt: ARC-7 hero (character reference)",
+   "text": "Studio product photograph of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. The arm stands in a raised, ready pose, seen in a three-quarter view from slightly below, the entire arm and its base fully in frame and centred, on a seamless light grey studio backdrop with a soft floor shadow. Even softbox lighting reveals every panel seam and joint. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "R1",
+   "type": "image",
+   "title": "R1: ARC-7 hero (character reference)",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "R1_arc7_hero.png"
+  },
+  {
+   "id": "R2 prompt",
+   "type": "prompt",
+   "title": "R2 prompt: ARC-7 wrist detail",
+   "text": "Close-up product photograph of the wrist section of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. The frame is filled by the brushed titanium wrist, the hexagonal quick-change tool flange and one glowing amber light ring, seamless light grey backdrop, shallow depth of field. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "R2",
+   "type": "image",
+   "title": "R2: ARC-7 wrist detail",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "R2_arc7_wrist.png"
+  },
+  {
+   "id": "R3 prompt",
+   "type": "prompt",
+   "title": "R3 prompt: Lab environment plate",
+   "text": "Wide establishing interior photograph of a pristine minimalist robotics lab: seamless matte white walls and ceiling with recessed linear LED light strips, a pale grey polished epoxy floor, a black honed-granite precision workbench at the centre of the room, a frosted glass partition in the background, cool 5600K daylight-balanced lighting, soft shadows, a faint clean haze in the air, sterile and quiet. The black granite workbench is empty and centred, camera at chest height, symmetrical one-point perspective with generous negative space. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "R3",
+   "type": "image",
+   "title": "R3: Lab environment plate",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "R3_lab_plate.png"
+  },
+  {
+   "id": "R4 prompt",
+   "type": "prompt",
+   "title": "R4 prompt: Hero object: lattice sphere",
+   "text": "Studio product photograph of a palm-sized sphere made of an intricate titanium gyroid lattice, satin bead-blasted finish with polished edges, a small polished gold core visible at its centre, resting on a black honed-granite surface, seamless light grey backdrop, soft overhead light with one crisp specular highlight running across the lattice. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "R4",
+   "type": "image",
+   "title": "R4: Hero object: lattice sphere",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "R4_lattice_sphere.png"
+  },
+  {
+   "id": "S01 start prompt",
+   "type": "prompt",
+   "title": "S01 start prompt: Power-up",
+   "text": "Wide, symmetrical shot of a pristine minimalist robotics lab: seamless matte white walls and ceiling with recessed linear LED light strips, a pale grey polished epoxy floor, a black honed-granite precision workbench at the centre of the room, a frosted glass partition in the background, cool 5600K daylight-balanced lighting, soft shadows, a faint clean haze in the air, sterile and quiet. The room is in near darkness, lit only by faint blue-grey ambient light. the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. It stands folded in a compact rest pose on the granite workbench as a dark silhouette, its amber rings unlit. Low camera at workbench height. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S01 start",
+   "type": "image",
+   "title": "S01 start: Power-up",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S01_start.png"
+  },
+  {
+   "id": "S02 start prompt",
+   "type": "prompt",
+   "title": "S02 start prompt: Reveal",
+   "text": "Three-quarter low-angle hero shot of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. The arm stands in a raised, ready pose, exactly matching the reference image, on the black granite workbench in a pristine minimalist robotics lab: seamless matte white walls and ceiling with recessed linear LED light strips, a pale grey polished epoxy floor, a black honed-granite precision workbench at the centre of the room, a frosted glass partition in the background, cool 5600K daylight-balanced lighting, soft shadows, a faint clean haze in the air, sterile and quiet. The entire arm and its base are fully in frame with space around them. Amber rings glowing, clean bright background with a soft gradient, a rim light tracing the edges of the white shell. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S02 start",
+   "type": "image",
+   "title": "S02 start: Reveal",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S02_start.png"
+  },
+  {
+   "id": "S03 start prompt",
+   "type": "prompt",
+   "title": "S03 start prompt: Tool change",
+   "text": "Extreme close-up macro, side view, of the wrist and hexagonal quick-change flange of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. The empty flange hovers about five centimetres directly above a single slim cylindrical laser end-effector that stands upright in a machined graphite cradle on the black granite workbench. Only one tool in frame. Amber ring glowing, very shallow depth of field, the white lab softly blurred behind. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S03 start",
+   "type": "image",
+   "title": "S03 start: Tool change",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S03_start.png"
+  },
+  {
+   "id": "S03 end prompt",
+   "type": "prompt",
+   "title": "S03 end prompt: Tool change, end frame",
+   "text": "Edit this image. Keep the exact same camera angle, framing, lighting, background, robotic wrist and laser tool. Only change: the laser end-effector is now attached to the bottom of the hexagonal flange and has been lifted about five centimetres straight up, out of the graphite cradle. The cradle is now empty. Two small amber indicator lights glow on the flange. Nothing else changes. No text, no logos."
+  },
+  {
+   "id": "S03 end",
+   "type": "image",
+   "title": "S03 end: Tool change, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S03_end.png"
+  },
+  {
+   "id": "S04 start prompt",
+   "type": "prompt",
+   "title": "S04 start prompt: Laser etch",
+   "text": "Extreme macro of a slim laser end-effector mounted on the wrist of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. It hovers a few millimetres above a polished titanium disc clamped on the black granite workbench. A hair-thin bright laser point touches the metal, delicate glowing etched lines form a precise geometric lattice pattern, tiny bright sparks and faint wisps of smoke lit by cool light, very shallow depth of field. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S04 start",
+   "type": "image",
+   "title": "S04 start: Laser etch",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S04_start.png"
+  },
+  {
+   "id": "S05 start prompt",
+   "type": "prompt",
+   "title": "S05 start prompt: Micro placement",
+   "text": "Macro close-up of a slender precision micro-gripper mounted on the wrist of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. It holds a tiny polished gold core between two fine tweezer fingers, about to place it into the centre of a palm-sized sphere made of an intricate titanium gyroid lattice, satin bead-blasted finish with polished edges, a small polished gold core visible at its centre, which is partly assembled and sits on the black granite workbench. Amber ring glowing at the edge of frame, razor-thin focus on the gold core. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S05 start",
+   "type": "image",
+   "title": "S05 start: Micro placement",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S05_start.png"
+  },
+  {
+   "id": "S06 start prompt",
+   "type": "prompt",
+   "title": "S06 start prompt: Inline inspection",
+   "text": "Medium shot of the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. It holds a compact scanning head angled down at a palm-sized sphere made of an intricate titanium gyroid lattice, satin bead-blasted finish with polished edges, a small polished gold core visible at its centre, which sits on the granite workbench. A thin bright blue-white laser scan line fans across the sphere and a faint projected grid pattern falls on the granite. Behind it is a pristine minimalist robotics lab: seamless matte white walls and ceiling with recessed linear LED light strips, a pale grey polished epoxy floor, a black honed-granite precision workbench at the centre of the room, a frosted glass partition in the background, cool 5600K daylight-balanced lighting, soft shadows, a faint clean haze in the air, sterile and quiet. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S06 start",
+   "type": "image",
+   "title": "S06 start: Inline inspection",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S06_start.png"
+  },
+  {
+   "id": "S07 start prompt",
+   "type": "prompt",
+   "title": "S07 start prompt: Finished part",
+   "text": "Product hero shot of a palm-sized sphere made of an intricate titanium gyroid lattice, satin bead-blasted finish with polished edges, a small polished gold core visible at its centre, resting on a small rotating black display plinth on the granite workbench. the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. It is in soft focus in the background, retracting upward, amber rings glowing. A crisp highlight glints across the titanium lattice, dramatic clean side light, background falling from dark to white. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S07 start",
+   "type": "image",
+   "title": "S07 start: Finished part",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S07_start.png"
+  },
+  {
+   "id": "S08 start prompt",
+   "type": "prompt",
+   "title": "S08 start prompt: Outro",
+   "text": "Wide symmetrical shot of the full a pristine minimalist robotics lab: seamless matte white walls and ceiling with recessed linear LED light strips, a pale grey polished epoxy floor, a black honed-granite precision workbench at the centre of the room, a frosted glass partition in the background, cool 5600K daylight-balanced lighting, soft shadows, a faint clean haze in the air, sterile and quiet. the ORIVEX ARC-7, a seven-axis industrial precision robotic arm with a slender, architectural silhouette: matte ceramic-white composite shell panels, satin graphite joint housings, a brushed titanium wrist ending in a hexagonal quick-change tool flange, a thin glowing amber light ring around every joint, mounted on a low round graphite pedestal base. Precise machined panel seams and small hex fasteners, no visible cables. It stands in a calm rest pose at the centre of the granite workbench, with a palm-sized sphere made of an intricate titanium gyroid lattice, satin bead-blasted finish with polished edges, a small polished gold core visible at its centre on a small black plinth beside it. Generous empty space in the upper third of the frame. The room lights are slightly dimmed so the amber rings stand out. Photorealistic high-end commercial product cinematography, shot on ARRI Alexa 35, 50mm prime lens at f/2.8, crisp micro detail, high dynamic range, neutral grade with cool whites and warm amber accents, subtle lens falloff. 16:9 frame. No text, no logos, no watermarks, no people."
+  },
+  {
+   "id": "S08 start",
+   "type": "image",
+   "title": "S08 start: Outro",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "S08_start.png"
+  },
+  {
+   "id": "clip S01 prompt",
+   "type": "prompt",
+   "title": "clip S01 prompt: Power-up",
+   "text": "Static camera with a very slow push-in. The ceiling LED strips switch on one row at a time from the back of the room to the front, flooding the lab with clean white light. As the light reaches the workbench, the amber light rings on the robotic arm ignite one joint at a time, from the base up to the wrist. The arm itself does not move. Audio: deep electrical hum, sequential relay clicks, a soft rising power-up tone. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S01",
+   "type": "video",
+   "title": "clip S01: Power-up",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S01.mp4"
+  },
+  {
+   "id": "clip S02 prompt",
+   "type": "prompt",
+   "title": "clip S02 prompt: Reveal",
+   "text": "Slow, smooth cinematic dolly: the camera glides about 20 degrees around the robotic arm from left to right at a constant speed, keeping the whole arm in frame. The arm holds its pose completely still. Its body, base and joints do not move and keep exactly the same shape for the whole shot. Only the wrist turns slowly about a quarter turn, then stops. Soft reflections slide across the rigid white shell as the camera moves. Audio: one quiet smooth servo whir, soft room tone. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S02",
+   "type": "video",
+   "title": "clip S02: Reveal",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S02.mp4"
+  },
+  {
+   "id": "clip S03 prompt",
+   "type": "prompt",
+   "title": "clip S03 prompt: Tool change",
+   "text": "Locked-off macro shot. The camera does not move. The robotic wrist moves slowly straight down until its flange meets the top of the laser tool, pauses for a moment, then lifts the tool straight up out of the cradle. One vertical movement down and one back up, with no rotation and no tilting. The wrist, the flange and the laser tool are rigid machined metal and keep exactly the same shape and size for the whole shot. Two small amber indicator lights blink on at the moment of contact. Audio: smooth servo whine, one solid metallic clunk at contact, a short electronic chirp. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S03",
+   "type": "video",
+   "title": "clip S03: Tool change",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S03.mp4"
+  },
+  {
+   "id": "clip S04 prompt",
+   "type": "prompt",
+   "title": "clip S04 prompt: Laser etch",
+   "text": "Slow lateral slider move across the workpiece. The laser traces the geometric pattern across the titanium with fast, perfectly smooth movements, leaving glowing lines that cool from white-hot to amber to grey. Fine sparks and thin smoke curl upward. Audio: high-frequency laser hiss, soft crackle, faint fume-extractor airflow. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S04",
+   "type": "video",
+   "title": "clip S04: Laser etch",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S04.mp4"
+  },
+  {
+   "id": "clip S05 prompt",
+   "type": "prompt",
+   "title": "clip S05 prompt: Micro placement",
+   "text": "Very slow push-in. The micro-gripper descends with deliberate precision and places the gold core into the centre of the lattice, pauses for a beat, then the tweezer fingers open and the gripper withdraws straight up. Absolutely steady, no wobble. Audio: delicate servo ticks, a tiny metallic seating click. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S05",
+   "type": "video",
+   "title": "clip S05: Micro placement",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S05.mp4"
+  },
+  {
+   "id": "clip S06 prompt",
+   "type": "prompt",
+   "title": "clip S06 prompt: Inline inspection",
+   "text": "Slow orbit to the right. The arm moves the scanning head in a smooth arc around the sphere while the laser line sweeps continuously across the lattice surface, light rippling over its geometry. Audio: soft scanning sweep tone, gentle servo hum. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S06",
+   "type": "video",
+   "title": "clip S06: Inline inspection",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S06.mp4"
+  },
+  {
+   "id": "clip S07 prompt",
+   "type": "prompt",
+   "title": "clip S07 prompt: Finished part",
+   "text": "Slow push-in toward the sphere as the plinth rotates smoothly. Glints of light travel across the lattice and the gold core catches the light. In the background the robotic arm finishes retracting and settles into a still ready pose. Audio: soft low whoosh, faint motor hum. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S07",
+   "type": "video",
+   "title": "clip S07: Finished part",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S07.mp4"
+  },
+  {
+   "id": "clip S08 prompt",
+   "type": "prompt",
+   "title": "clip S08 prompt: Outro",
+   "text": "Locked-off camera with a very slow pull-back. The ceiling lights dim gently to about half brightness, leaving the amber light rings glowing on the still robotic arm. Nothing else moves. Audio: room tone slowly fading out, a single soft low tone. No music, no voices, no dialogue."
+  },
+  {
+   "id": "clip S08",
+   "type": "video",
+   "title": "clip S08: Outro",
+   "settings": {
+    "model": "Veo 3.1, Image to Video",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "S08.mp4"
+  }
+ ],
+ "connections": [
+  {
+   "from": "R1 prompt",
+   "output": "prompt",
+   "to": "R1",
+   "input": "prompt"
+  },
+  {
+   "from": "R2 prompt",
+   "output": "prompt",
+   "to": "R2",
+   "input": "prompt"
+  },
+  {
+   "from": "R3 prompt",
+   "output": "prompt",
+   "to": "R3",
+   "input": "prompt"
+  },
+  {
+   "from": "R4 prompt",
+   "output": "prompt",
+   "to": "R4",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start prompt",
+   "output": "prompt",
+   "to": "S01 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S02 start prompt",
+   "output": "prompt",
+   "to": "S02 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S03 start prompt",
+   "output": "prompt",
+   "to": "S03 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S03 end prompt",
+   "output": "prompt",
+   "to": "S03 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "S03 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S04 start prompt",
+   "output": "prompt",
+   "to": "S04 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S05 start prompt",
+   "output": "prompt",
+   "to": "S05 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S06 start prompt",
+   "output": "prompt",
+   "to": "S06 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S07 start prompt",
+   "output": "prompt",
+   "to": "S07 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S08 start prompt",
+   "output": "prompt",
+   "to": "S08 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_3"
+  },
+  {
+   "from": "clip S01 prompt",
+   "output": "prompt",
+   "to": "clip S01",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start",
+   "output": "result",
+   "to": "clip S01",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S02 prompt",
+   "output": "prompt",
+   "to": "clip S02",
+   "input": "prompt"
+  },
+  {
+   "from": "S02 start",
+   "output": "result",
+   "to": "clip S02",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S03 prompt",
+   "output": "prompt",
+   "to": "clip S03",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "clip S03",
+   "input": "first_frame"
+  },
+  {
+   "from": "S03 end",
+   "output": "result",
+   "to": "clip S03",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S04 prompt",
+   "output": "prompt",
+   "to": "clip S04",
+   "input": "prompt"
+  },
+  {
+   "from": "S04 start",
+   "output": "result",
+   "to": "clip S04",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S05 prompt",
+   "output": "prompt",
+   "to": "clip S05",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "clip S05",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S06 prompt",
+   "output": "prompt",
+   "to": "clip S06",
+   "input": "prompt"
+  },
+  {
+   "from": "S06 start",
+   "output": "result",
+   "to": "clip S06",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S07 prompt",
+   "output": "prompt",
+   "to": "clip S07",
+   "input": "prompt"
+  },
+  {
+   "from": "S07 start",
+   "output": "result",
+   "to": "clip S07",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S08 prompt",
+   "output": "prompt",
+   "to": "clip S08",
+   "input": "prompt"
+  },
+  {
+   "from": "S08 start",
+   "output": "result",
+   "to": "clip S08",
+   "input": "first_frame"
+  }
+ ]
+}

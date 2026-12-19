@@ -1,0 +1,1413 @@
+{
+ "project": "SOLENTEI First Light",
+ "purpose": "Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.",
+ "status": "Mapped from the guide. Not yet run in Weave.",
+ "counts": {
+  "nodes": 86,
+  "connections": 98
+ },
+ "run_order": [
+  [
+   "R1",
+   "R3",
+   "R5",
+   "R6",
+   "R7"
+  ],
+  [
+   "R2",
+   "R4",
+   "S01 start",
+   "S02 start",
+   "S04 start",
+   "S05 start",
+   "S07 start",
+   "S08 start",
+   "S12 start",
+   "S13 start",
+   "S14 start",
+   "V1 start",
+   "V2 start",
+   "V3 start"
+  ],
+  [
+   "S01 end",
+   "S03 start",
+   "S06 start",
+   "S09 start",
+   "S10 start",
+   "S11 start"
+  ],
+  [
+   "S11 end"
+  ],
+  [
+   "clip S01",
+   "clip S02",
+   "clip S03",
+   "clip S04",
+   "clip S05",
+   "clip S06",
+   "clip S07",
+   "clip S08",
+   "clip S09",
+   "clip S10",
+   "clip S11",
+   "clip S12",
+   "clip S13",
+   "clip S14",
+   "clip V1",
+   "clip V2",
+   "clip V3"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "R1 prompt",
+   "type": "prompt",
+   "title": "R1 prompt: The car, hero view",
+   "text": "SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Three-quarter front view from a low camera at headlight height, the car parked on a dark wet asphalt road at deep blue pre-dawn, the warm-white front light bar glowing, soft mist in a cedar forest behind, the whole car in frame with space around it. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R1",
+   "type": "image",
+   "title": "R1: The car, hero view",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R1_hero.png"
+  },
+  {
+   "id": "R2 prompt",
+   "type": "prompt",
+   "title": "R2 prompt: The car, rear view",
+   "text": "Exactly the car shown in the attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Three-quarter rear view from a low camera, the deep-amber rear light bar glowing, parked on a dark wet asphalt road at deep blue pre-dawn, soft mist in a cedar forest behind, the whole car in frame. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R2",
+   "type": "image",
+   "title": "R2: The car, rear view",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R2_rear.png"
+  },
+  {
+   "id": "R3 prompt",
+   "type": "prompt",
+   "title": "R3 prompt: The driver",
+   "text": "Portrait of a woman in her early forties, calm and focused, dark hair tied back in a low knot, minimal makeup, wearing a charcoal wool coat over a cream knit sweater, a thin gold ring on her right hand, seated, looking calmly slightly off camera, soft cool pre-dawn window light from the left, plain dark background. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R3",
+   "type": "image",
+   "title": "R3: The driver",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R3_driver.png"
+  },
+  {
+   "id": "R4 prompt",
+   "type": "prompt",
+   "title": "R4 prompt: The cabin",
+   "text": "Interior view from the rear seat looking forward over the front seats: the cabin of SOLENTEI 369: a slim steering wheel wrapped in warm stone-grey wool, stone-grey wool seats and door panels, a pale ash wood band across the dashboard, one slim floating screen showing only a soft blank amber glow, a clean dashboard with almost no buttons. Through the windscreen a dark forest at deep blue pre-dawn. No person in the car. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R4",
+   "type": "image",
+   "title": "R4: The cabin",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R4_interior.png"
+  },
+  {
+   "id": "R5 prompt",
+   "type": "prompt",
+   "title": "R5 prompt: The cedar house",
+   "text": "A modern cedar-clad house with tall dark windows set among tall western red cedars and ferns, one window glowing faintly warm, a wet gravel driveway in front, low mist between the trees, deep blue pre-dawn, the sky still dark navy. No vehicles, no people. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R5",
+   "type": "image",
+   "title": "R5: The cedar house",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R5_house.png"
+  },
+  {
+   "id": "R6 prompt",
+   "type": "prompt",
+   "title": "R6 prompt: The cliff road",
+   "text": "A two-lane coastal mountain highway cut into grey granite cliffs high above a long fjord-like ocean inlet, dark wet asphalt with pale worn lane markings, a low weathered concrete barrier on the ocean side, Douglas fir and cedar forest on the slopes, mist lying on the water, snow-capped peaks across the inlet, late blue hour. Seen from a high aerial view. No vehicles, no people. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R6",
+   "type": "image",
+   "title": "R6: The cliff road",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R6_road.png"
+  },
+  {
+   "id": "R7 prompt",
+   "type": "prompt",
+   "title": "R7 prompt: The lookout",
+   "text": "A small gravel pull-out beside a coastal mountain highway, edged by a low dry-stone wall, a long view over a misty fjord-like ocean inlet to a snow-capped ridge on the right, just after sunrise, warm gold light on the water, clear pale sky. No vehicles, no people. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "R7",
+   "type": "image",
+   "title": "R7: The lookout",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_R7_lookout.png"
+  },
+  {
+   "id": "S01 start prompt",
+   "type": "prompt",
+   "title": "S01 start prompt: Light wakes",
+   "text": "Exactly the car shown in the attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Close three-quarter front view from a low camera, the nose filling the right half of the frame, the car almost lost in darkness, its front light bar switched off, only faint navy skylight tracing the edge of the bonnet, mist drifting in a cedar forest behind, deep blue pre-dawn, the sky still dark navy, no sun visible. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S01 start",
+   "type": "image",
+   "title": "S01 start: Light wakes",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S01_start.png"
+  },
+  {
+   "id": "S01 end prompt",
+   "type": "prompt",
+   "title": "S01 end prompt: Light wakes, end frame",
+   "text": "Edit this image. Only change: the ultra-thin front light bar is now glowing warm white across its full width, casting a soft warm glow on the wet road in front of the car. Nothing else changes."
+  },
+  {
+   "id": "S01 end",
+   "type": "image",
+   "title": "S01 end: Light wakes, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S01_end.png"
+  },
+  {
+   "id": "S02 start prompt",
+   "type": "prompt",
+   "title": "S02 start prompt: The house",
+   "text": "Exactly the car shown in the first attached reference, parked on the wet gravel driveway of the house shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Wide shot from across the driveway, the car small in the left third of the frame facing right, its warm-white front light bar glowing, the cedar-clad house and tall cedars behind, one house window glowing faintly warm, low mist between the trees, deep blue pre-dawn, the sky still dark navy, no sun visible. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S02 start",
+   "type": "image",
+   "title": "S02 start: The house",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S02_start.png"
+  },
+  {
+   "id": "S03 start prompt",
+   "type": "prompt",
+   "title": "S03 start prompt: Hands on the wheel",
+   "text": "Inside the car shown in the first attached reference: the cabin of SOLENTEI 369: a slim steering wheel wrapped in warm stone-grey wool, stone-grey wool seats and door panels, a pale ash wood band across the dashboard, one slim floating screen showing only a soft blank amber glow, a clean dashboard with almost no buttons. Close shot from the passenger side at shoulder height: the driver's two hands resting lightly on the wool-wrapped steering wheel at nine and three o'clock, a thin gold ring on her right hand, the charcoal wool coat sleeves and cream knit cuffs visible, the slim floating screen glowing soft blank amber beside the wheel, her face out of frame. Through the windscreen, soft and out of focus, the dark trunks of tall cedars at deep blue pre-dawn, the sky still dark navy, the air outside perfectly clear and calm. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S03 start",
+   "type": "image",
+   "title": "S03 start: Hands on the wheel",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S03_start.png"
+  },
+  {
+   "id": "S04 start prompt",
+   "type": "prompt",
+   "title": "S04 start prompt: Rolling out",
+   "text": "Exactly the car shown in the first attached reference, on the wet gravel driveway of the house shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Low camera at wheel height beside the front wheel, the closed aero-disc wheel large in the left of frame, wet gravel in sharp focus in the foreground, the cedar trunks soft behind, warm-white light bar glow spilling onto the gravel, deep blue pre-dawn, the sky still dark navy, no sun visible. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S04 start",
+   "type": "image",
+   "title": "S04 start: Rolling out",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S04_start.png"
+  },
+  {
+   "id": "S05 start prompt",
+   "type": "prompt",
+   "title": "S05 start prompt: The road from above",
+   "text": "Exactly the car shown in the first attached reference, driving on the road shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. High aerial view, the car very small on the cliffside highway, travelling left to right, its warm-white light bar the only bright point in the scene, granite cliffs dropping to the misty inlet below, fir forest on the slopes, snow-capped peaks across the water, late blue hour, slate-blue sky with the faintest pale band low on the eastern horizon on the right. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S05 start",
+   "type": "image",
+   "title": "S05 start: The road from above",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S05_start.png"
+  },
+  {
+   "id": "S06 start prompt",
+   "type": "prompt",
+   "title": "S06 start prompt: Chase from behind",
+   "text": "Exactly the car shown in the first attached reference, on the road shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Low camera behind the car at bumper height, three-quarter rear, the deep-amber rear light bar glowing, the wet road curving ahead to the right along the cliff into mist, the concrete barrier and the inlet on the left far below, late blue hour, slate-blue sky with the faintest pale band low on the eastern horizon. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S06 start",
+   "type": "image",
+   "title": "S06 start: Chase from behind",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S06_start.png"
+  },
+  {
+   "id": "S07 start prompt",
+   "type": "prompt",
+   "title": "S07 start prompt: Paint reflections",
+   "text": "Exactly the paint and surfaces of the car shown in the attached reference. Extreme close-up macro of the car's flank: deep liquid graphite paint with a fine warm bronze flake, a soft reflection of dark fir trees and a slate-blue sky lying in the curved surface, a sliver of frameless window edge at the top of frame, very shallow depth of field, late blue hour. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S07 start",
+   "type": "image",
+   "title": "S07 start: Paint reflections",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S07_start.png"
+  },
+  {
+   "id": "S08 start prompt",
+   "type": "prompt",
+   "title": "S08 start prompt: Wheel in motion",
+   "text": "Exactly the wheel design of the car shown in the first attached reference. Low camera locked to the side of the moving car, close on the front closed aero-disc wheel in satin graphite with its small bronze centre dot, the lower edge of the graphite door, the wet dark road surface below, late blue hour, slate-blue light. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S08 start",
+   "type": "image",
+   "title": "S08 start: Wheel in motion",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S08_start.png"
+  },
+  {
+   "id": "S09 start prompt",
+   "type": "prompt",
+   "title": "S09 start prompt: Through the glass roof",
+   "text": "Inside the car shown in the attached reference, looking straight up through the dark tinted panoramic glass roof: small clear raindrops beaded on the outer glass, the tops of tall fir trees and a slate-blue sky above, late blue hour, the edge of the stone-grey wool headliner framing the glass. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S09 start",
+   "type": "image",
+   "title": "S09 start: Through the glass roof",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S09_start.png"
+  },
+  {
+   "id": "S10 start prompt",
+   "type": "prompt",
+   "title": "S10 start prompt: Eyes in the mirror",
+   "text": "Inside the car shown in the second attached reference. Close shot of the slim frameless rear-view mirror; in the mirror, the reflection of the calm eyes and brow of the woman shown in the first attached reference, a woman in her early forties, calm and focused, dark hair tied back in a low knot, minimal makeup, wearing a charcoal wool coat over a cream knit sweater, a thin gold ring on her right hand, looking ahead at the road, soft cool light on her face, the windscreen beyond soft and out of focus with the eastern horizon turning soft rose, pale blue sky above. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S10 start",
+   "type": "image",
+   "title": "S10 start: Eyes in the mirror",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S10_start.png"
+  },
+  {
+   "id": "S11 start prompt",
+   "type": "prompt",
+   "title": "S11 start prompt: The window drops",
+   "text": "Inside the car shown in the first attached reference, from the passenger seat looking across at the driver's side window: the closed frameless window, the shoulder of a woman in her early forties, calm and focused, dark hair tied back in a low knot, minimal makeup, wearing a charcoal wool coat over a cream knit sweater, a thin gold ring on her right hand in the charcoal wool coat in soft focus in the foreground, beyond the glass the misty inlet, the fir forest and the far snow-capped peaks, the eastern horizon turning soft rose, pale blue sky above. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S11 start",
+   "type": "image",
+   "title": "S11 start: The window drops",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S11_start.png"
+  },
+  {
+   "id": "S11 end prompt",
+   "type": "prompt",
+   "title": "S11 end prompt: The window drops, end frame",
+   "text": "Edit this image. Only change: the frameless window is lowered by about five centimetres, a thin open gap along its top edge with brighter, cleaner air and light coming through. Nothing else changes."
+  },
+  {
+   "id": "S11 end",
+   "type": "image",
+   "title": "S11 end: The window drops, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S11_end.png"
+  },
+  {
+   "id": "S12 start prompt",
+   "type": "prompt",
+   "title": "S12 start prompt: The sun clears the ridge",
+   "text": "The inlet and peaks shown in the attached reference, seen from the cliffside road at eye level: across the misty fjord-like inlet the dark ridge on the right with the sun's edge just clearing it, a soft lens flare, low golden light spreading across the mist and the water, fir silhouettes in the foreground on the left, sunrise, rose-gold sky. No vehicles, no people. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S12 start",
+   "type": "image",
+   "title": "S12 start: The sun clears the ridge",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S12_start.png"
+  },
+  {
+   "id": "S13 start prompt",
+   "type": "prompt",
+   "title": "S13 start prompt: First light on the car",
+   "text": "Exactly the car shown in the first attached reference, on the road shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Low tracking camera at car height, three-quarter front view as the car rounds a gentle bend travelling left to right, low golden sunlight from the right raking along the whole flank so the bronze flake in the graphite paint glows, long soft highlights on the bodywork, the misty inlet and gold-lit water beyond, sunrise: the sun's edge just clearing the ridge on the right, rose-gold sky. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S13 start",
+   "type": "image",
+   "title": "S13 start: First light on the car",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S13_start.png"
+  },
+  {
+   "id": "S14 start prompt",
+   "type": "prompt",
+   "title": "S14 start prompt: The lookout",
+   "text": "Exactly the car shown in the first attached reference, parked on the gravel pull-out shown in the third attached reference, facing right towards the sunrise. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Beside the car, the woman shown in the second attached reference, a woman in her early forties, calm and focused, dark hair tied back in a low knot, minimal makeup, wearing a charcoal wool coat over a cream knit sweater, a thin gold ring on her right hand, stands a few steps back from the low dry-stone wall with her back to camera, holding a small steel coffee cup with a thin wisp of steam, calmly watching the sun over the water. Wide shot from behind and slightly to the left, both small in the frame, the misty inlet and gold-lit water filling the view, just after sunrise: the low sun above the ridge on the right, warm gold light on the water, clear pale sky. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame 16:9 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "S14 start",
+   "type": "image",
+   "title": "S14 start: The lookout",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "AUR_S14_start.png"
+  },
+  {
+   "id": "V1 start prompt",
+   "type": "prompt",
+   "title": "V1 start prompt: Top-down road",
+   "text": "Exactly the car shown in the first attached reference, on the road shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Straight-down aerial view, the winding cliffside road running up the frame, the car very small near the bottom with its nose pointing up the road, its warm-white front light bar at the top end of the car the brightest point, granite and fir forest on one side, misty water on the other, late blue hour, slate-blue light. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame vertical 9:16 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "V1 start",
+   "type": "image",
+   "title": "V1 start: Top-down road",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "9:16",
+    "thinking": "High"
+   },
+   "save_as": "AUR_V1_start.png"
+  },
+  {
+   "id": "V2 start prompt",
+   "type": "prompt",
+   "title": "V2 start prompt: Wheel",
+   "text": "Exactly the wheel design of the car shown in the first attached reference. Low camera locked to the side of the moving car, the closed aero-disc wheel in satin graphite with its small bronze centre dot filling the lower half of the frame, the graphite door with fir reflections above it, the wet dark road surface below, late blue hour, slate-blue light. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame vertical 9:16 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "V2 start",
+   "type": "image",
+   "title": "V2 start: Wheel",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "9:16",
+    "thinking": "High"
+   },
+   "save_as": "AUR_V2_start.png"
+  },
+  {
+   "id": "V3 start prompt",
+   "type": "prompt",
+   "title": "V3 start prompt: First light",
+   "text": "Exactly the car shown in the first attached reference, on the road shown in the second attached reference. SOLENTEI 369, a sleek four-door electric grand tourer with a long, low fastback silhouette and smooth sculpted surfaces: a clean nose with one continuous ultra-thin warm-white light bar across its full width, a matching ultra-thin deep-amber light bar across the full width of the tail, flush door handles, frameless windows, a dark tinted panoramic glass roof, deep liquid graphite paint with a fine warm bronze flake that glows in low sun, large closed aero-disc wheels in satin graphite each with a small bronze centre dot, clean unbroken body-colour front and rear fascias, no badges. Low camera, three-quarter front view, the car in the lower half of the frame in its own lane, coming towards camera along the road, low golden sunlight from the right raking along the bodywork so the bronze flake glows, the sun's edge clearing the ridge in the upper right with a soft flare, rose-gold sky filling the upper half. Photorealistic high-end automotive commercial cinematography, large-format cinema camera with anamorphic lenses, natural light only, shallow depth of field, soft highlight bloom, muted Pacific Northwest palette of slate, navy and deep fir green with warm bronze accents, clean image. Full-frame vertical 9:16 image. No text, no logos, no watermarks."
+  },
+  {
+   "id": "V3 start",
+   "type": "image",
+   "title": "V3 start: First light",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "9:16",
+    "thinking": "High"
+   },
+   "save_as": "AUR_V3_start.png"
+  },
+  {
+   "id": "clip S01 prompt",
+   "type": "prompt",
+   "title": "clip S01 prompt: Light wakes",
+   "text": "The ultra-thin front light bar slowly illuminates from its centre outward to both ends, warm white, the glow gently spreading onto the wet road. The camera is locked off with a barely perceptible push in. Far behind the car, mist hangs still among the cedars. The car keeps its exact shape, wheels and light bars throughout. Audio: still forest air, a single water drip. The car is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S01",
+   "type": "video",
+   "title": "clip S01: Light wakes",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S01.mp4"
+  },
+  {
+   "id": "clip S02 prompt",
+   "type": "prompt",
+   "title": "clip S02 prompt: The house",
+   "text": "The camera slowly pulls back and rises slightly, revealing more of the tall cedars and the mist. The car stays parked and still with its front light bar glowing. Mist drifts gently between the trees. The car keeps its exact shape, wheels and light bars throughout. Audio: quiet forest air, a slow water drip from the cedars. The car is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S02",
+   "type": "video",
+   "title": "clip S02: The house",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S02.mp4"
+  },
+  {
+   "id": "clip S03 prompt",
+   "type": "prompt",
+   "title": "clip S03 prompt: Hands on the wheel",
+   "text": "Very slow push in towards the hands and the glowing screen. The hands stay still and relaxed on the wheel, fingers unmoving. The amber screen glow breathes very softly. Outside the windscreen the dark cedar trunks stay soft and still, the air clear and calm. Audio: quiet cabin hush, one soft calm exhale from the driver. The driver and the car are silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S03",
+   "type": "video",
+   "title": "clip S03: Hands on the wheel",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S03.mp4"
+  },
+  {
+   "id": "clip S04 prompt",
+   "type": "prompt",
+   "title": "clip S04 prompt: Rolling out",
+   "text": "The car begins to roll forward slowly, moving left to right, the closed aero wheel turning gently over the wet gravel and carrying the car out of frame to the right. The camera stays locked at wheel height. The car keeps its exact shape, wheels and light bars throughout. Audio: slow crunch of tyres on wet gravel, a water drip. The car is silent with no engine sound. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S04",
+   "type": "video",
+   "title": "clip S04: Rolling out",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S04.mp4"
+  },
+  {
+   "id": "clip S05 prompt",
+   "type": "prompt",
+   "title": "clip S05 prompt: The road from above",
+   "text": "The aerial camera drifts slowly forward and sideways, following the car from high above. The car drives smoothly at a calm, steady speed along the curving road, left to right. Mist moves slowly over the water. The car keeps its exact shape, wheels and light bars throughout. Audio: high wind, distant surf far below. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S05",
+   "type": "video",
+   "title": "clip S05: The road from above",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S05.mp4"
+  },
+  {
+   "id": "clip S06 prompt",
+   "type": "prompt",
+   "title": "clip S06 prompt: Chase from behind",
+   "text": "The camera follows the car smoothly at the same calm speed, gliding low behind it as the road curves gently. The car drives steadily forward in its own lane, following the curve. The road and its lane markings stay exactly as shown. Far ahead, mist hangs over the road. The car keeps its exact shape, wheels and light bars throughout. Audio: soft tyre hiss on wet asphalt, wind. The car is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S06",
+   "type": "video",
+   "title": "clip S06: Chase from behind",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S06.mp4"
+  },
+  {
+   "id": "clip S07 prompt",
+   "type": "prompt",
+   "title": "clip S07 prompt: Paint reflections",
+   "text": "The reflections of fir trees and sky slide slowly across the curved graphite paint from right to left as the car glides forward. The camera stays locked to the car body. The bronze flake catches tiny points of light. The paint surface keeps its exact shape. Audio: soft wind passing over glass and bodywork. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S07",
+   "type": "video",
+   "title": "clip S07: Paint reflections",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S07.mp4"
+  },
+  {
+   "id": "clip S08 prompt",
+   "type": "prompt",
+   "title": "clip S08 prompt: Wheel in motion",
+   "text": "The closed aero wheel turns steadily while the road surface streaks past in motion blur below. The camera rides locked to the car. The wheel keeps its exact round shape and smooth face. Audio: steady tyre hiss on wet asphalt, light wind. No engine sound. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S08",
+   "type": "video",
+   "title": "clip S08: Wheel in motion",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S08.mp4"
+  },
+  {
+   "id": "clip S09 prompt",
+   "type": "prompt",
+   "title": "clip S09 prompt: Through the glass roof",
+   "text": "The fir tops slide slowly across the glass roof as the car moves forward. The raindrops tremble slightly and a few stream gently backwards. The camera is locked looking up. Audio: soft rain ticks on glass, a single distant raven call. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S09",
+   "type": "video",
+   "title": "clip S09: Through the glass roof",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S09.mp4"
+  },
+  {
+   "id": "clip S10 prompt",
+   "type": "prompt",
+   "title": "clip S10 prompt: Eyes in the mirror",
+   "text": "The camera is locked off. In the mirror her eyes glance up briefly to the mirror and then calmly back to the road; she blinks once. Soft light shifts gently across her face. Her face keeps its exact features. Audio: quiet cabin hush. The driver is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S10",
+   "type": "video",
+   "title": "clip S10: Eyes in the mirror",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S10.mp4"
+  },
+  {
+   "id": "clip S11 prompt",
+   "type": "prompt",
+   "title": "clip S11 prompt: The window drops",
+   "text": "The frameless side window lowers slowly by a few centimetres. Fresh air comes in and a loose strand of her hair stirs very slightly. The camera is locked off. The landscape slides slowly past outside. The window and car interior keep their exact shape. Audio: the sound of the outside world growing as the window opens, waves below, birds, wind through firs. The driver is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S11",
+   "type": "video",
+   "title": "clip S11: The window drops",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S11.mp4"
+  },
+  {
+   "id": "clip S12 prompt",
+   "type": "prompt",
+   "title": "clip S12 prompt: The sun clears the ridge",
+   "text": "The sun rises slowly over the ridge, golden light spreading across the mist and the water, the lens flare blooming gently. The camera drifts very slowly to the right. Mist moves slowly. Audio: dawn birdsong building, gentle surf far below, light wind. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S12",
+   "type": "video",
+   "title": "clip S12: The sun clears the ridge",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S12.mp4"
+  },
+  {
+   "id": "clip S13 prompt",
+   "type": "prompt",
+   "title": "clip S13 prompt: First light on the car",
+   "text": "The camera tracks smoothly alongside and slightly ahead of the car as it rounds the bend in its own lane at a calm, steady speed, the road and its lane markings unchanged, golden light sweeping along the bodywork and the bronze flake shimmering. The car keeps its exact shape, wheels and light bars throughout. Audio: soft tyre hiss on asphalt, birdsong, light wind. The car is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S13",
+   "type": "video",
+   "title": "clip S13: First light on the car",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S13.mp4"
+  },
+  {
+   "id": "clip S14 prompt",
+   "type": "prompt",
+   "title": "clip S14 prompt: The lookout",
+   "text": "The camera pushes in very slowly. The woman stands still and relaxed, watching the view; steam drifts gently from the cup. Mist moves slowly on the water and the light warms. The car stays parked and still. The car keeps its exact shape, wheels and light bars throughout. Audio: wind, gentle surf far below, dawn birdsong. The woman is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip S14",
+   "type": "video",
+   "title": "clip S14: The lookout",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 8,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "AUR_S14.mp4"
+  },
+  {
+   "id": "clip V1 prompt",
+   "type": "prompt",
+   "title": "clip V1 prompt: Top-down road",
+   "text": "The camera looks straight down and drifts slowly upward along the road. The car drives forward, nose first, its warm-white front light bar leading, moving calmly up the frame towards the top of the image along the curves. The car keeps its exact shape, wheels and light bars throughout. Audio: high wind, distant surf. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip V1",
+   "type": "video",
+   "title": "clip V1: Top-down road",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "9:16"
+   },
+   "save_as": "AUR_V1.mp4"
+  },
+  {
+   "id": "clip V2 prompt",
+   "type": "prompt",
+   "title": "clip V2 prompt: Wheel",
+   "text": "The closed aero wheel turns steadily while the road streaks past in motion blur and fir reflections slide across the door. The camera rides locked to the car. The wheel keeps its exact round shape and smooth face. Audio: tyre hiss on wet asphalt, wind. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip V2",
+   "type": "video",
+   "title": "clip V2: Wheel",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "9:16"
+   },
+   "save_as": "AUR_V2.mp4"
+  },
+  {
+   "id": "clip V3 prompt",
+   "type": "prompt",
+   "title": "clip V3 prompt: First light",
+   "text": "The camera moves slowly backward down the road at exactly the same calm speed as the car, so the car holds its place in the lower half of the frame. The car drives straight ahead in its own lane, following the gentle curve of the road. The road and its lane markings stay exactly as shown. Gold light sweeps slowly along the bodywork and the bronze flake shimmers. The car keeps its exact shape, wheels and light bars throughout. Audio: soft tyre hiss, birdsong, light wind. The car is silent. No music, no voices, no dialogue. One continuous, unbroken shot, no cuts."
+  },
+  {
+   "id": "clip V3",
+   "type": "video",
+   "title": "clip V3: First light",
+   "settings": {
+    "model": "Gemini Omni Flash 1.1",
+    "duration_s": 6,
+    "aspect_ratio": "9:16"
+   },
+   "save_as": "AUR_V3.mp4"
+  }
+ ],
+ "connections": [
+  {
+   "from": "R1 prompt",
+   "output": "prompt",
+   "to": "R1",
+   "input": "prompt"
+  },
+  {
+   "from": "R2 prompt",
+   "output": "prompt",
+   "to": "R2",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "R2",
+   "input": "image_1"
+  },
+  {
+   "from": "R3 prompt",
+   "output": "prompt",
+   "to": "R3",
+   "input": "prompt"
+  },
+  {
+   "from": "R4 prompt",
+   "output": "prompt",
+   "to": "R4",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "R4",
+   "input": "image_1"
+  },
+  {
+   "from": "R5 prompt",
+   "output": "prompt",
+   "to": "R5",
+   "input": "prompt"
+  },
+  {
+   "from": "R6 prompt",
+   "output": "prompt",
+   "to": "R6",
+   "input": "prompt"
+  },
+  {
+   "from": "R7 prompt",
+   "output": "prompt",
+   "to": "R7",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start prompt",
+   "output": "prompt",
+   "to": "S01 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S01 end prompt",
+   "output": "prompt",
+   "to": "S01 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start",
+   "output": "result",
+   "to": "S01 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S02 start prompt",
+   "output": "prompt",
+   "to": "S02 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S03 start prompt",
+   "output": "prompt",
+   "to": "S03 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S04 start prompt",
+   "output": "prompt",
+   "to": "S04 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S05 start prompt",
+   "output": "prompt",
+   "to": "S05 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S06 start prompt",
+   "output": "prompt",
+   "to": "S06 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S07 start prompt",
+   "output": "prompt",
+   "to": "S07 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S08 start prompt",
+   "output": "prompt",
+   "to": "S08 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S08 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S09 start prompt",
+   "output": "prompt",
+   "to": "S09 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S09 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S10 start prompt",
+   "output": "prompt",
+   "to": "S10 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S11 start prompt",
+   "output": "prompt",
+   "to": "S11 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S11 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S11 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S11 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S11 end prompt",
+   "output": "prompt",
+   "to": "S11 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S11 start",
+   "output": "result",
+   "to": "S11 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S12 start prompt",
+   "output": "prompt",
+   "to": "S12 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S12 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S13 start prompt",
+   "output": "prompt",
+   "to": "S13 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S13 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S13 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S14 start prompt",
+   "output": "prompt",
+   "to": "S14 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S14 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S14 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R7",
+   "output": "result",
+   "to": "S14 start",
+   "input": "image_3"
+  },
+  {
+   "from": "V1 start prompt",
+   "output": "prompt",
+   "to": "V1 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "V1 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "V1 start",
+   "input": "image_2"
+  },
+  {
+   "from": "V2 start prompt",
+   "output": "prompt",
+   "to": "V2 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "V2 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "V2 start",
+   "input": "image_2"
+  },
+  {
+   "from": "V3 start prompt",
+   "output": "prompt",
+   "to": "V3 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "V3 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "V3 start",
+   "input": "image_2"
+  },
+  {
+   "from": "clip S01 prompt",
+   "output": "prompt",
+   "to": "clip S01",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start",
+   "output": "result",
+   "to": "clip S01",
+   "input": "first_frame"
+  },
+  {
+   "from": "S01 end",
+   "output": "result",
+   "to": "clip S01",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S02 prompt",
+   "output": "prompt",
+   "to": "clip S02",
+   "input": "prompt"
+  },
+  {
+   "from": "S02 start",
+   "output": "result",
+   "to": "clip S02",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S03 prompt",
+   "output": "prompt",
+   "to": "clip S03",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "clip S03",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S04 prompt",
+   "output": "prompt",
+   "to": "clip S04",
+   "input": "prompt"
+  },
+  {
+   "from": "S04 start",
+   "output": "result",
+   "to": "clip S04",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S05 prompt",
+   "output": "prompt",
+   "to": "clip S05",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "clip S05",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S06 prompt",
+   "output": "prompt",
+   "to": "clip S06",
+   "input": "prompt"
+  },
+  {
+   "from": "S06 start",
+   "output": "result",
+   "to": "clip S06",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S07 prompt",
+   "output": "prompt",
+   "to": "clip S07",
+   "input": "prompt"
+  },
+  {
+   "from": "S07 start",
+   "output": "result",
+   "to": "clip S07",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S08 prompt",
+   "output": "prompt",
+   "to": "clip S08",
+   "input": "prompt"
+  },
+  {
+   "from": "S08 start",
+   "output": "result",
+   "to": "clip S08",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S09 prompt",
+   "output": "prompt",
+   "to": "clip S09",
+   "input": "prompt"
+  },
+  {
+   "from": "S09 start",
+   "output": "result",
+   "to": "clip S09",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S10 prompt",
+   "output": "prompt",
+   "to": "clip S10",
+   "input": "prompt"
+  },
+  {
+   "from": "S10 start",
+   "output": "result",
+   "to": "clip S10",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S11 prompt",
+   "output": "prompt",
+   "to": "clip S11",
+   "input": "prompt"
+  },
+  {
+   "from": "S11 start",
+   "output": "result",
+   "to": "clip S11",
+   "input": "first_frame"
+  },
+  {
+   "from": "S11 end",
+   "output": "result",
+   "to": "clip S11",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S12 prompt",
+   "output": "prompt",
+   "to": "clip S12",
+   "input": "prompt"
+  },
+  {
+   "from": "S12 start",
+   "output": "result",
+   "to": "clip S12",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S13 prompt",
+   "output": "prompt",
+   "to": "clip S13",
+   "input": "prompt"
+  },
+  {
+   "from": "S13 start",
+   "output": "result",
+   "to": "clip S13",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S14 prompt",
+   "output": "prompt",
+   "to": "clip S14",
+   "input": "prompt"
+  },
+  {
+   "from": "S14 start",
+   "output": "result",
+   "to": "clip S14",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip V1 prompt",
+   "output": "prompt",
+   "to": "clip V1",
+   "input": "prompt"
+  },
+  {
+   "from": "V1 start",
+   "output": "result",
+   "to": "clip V1",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip V2 prompt",
+   "output": "prompt",
+   "to": "clip V2",
+   "input": "prompt"
+  },
+  {
+   "from": "V2 start",
+   "output": "result",
+   "to": "clip V2",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip V3 prompt",
+   "output": "prompt",
+   "to": "clip V3",
+   "input": "prompt"
+  },
+  {
+   "from": "V3 start",
+   "output": "result",
+   "to": "clip V3",
+   "input": "first_frame"
+  }
+ ]
+}

@@ -1,0 +1,2128 @@
+{
+ "project": "OCCUPIED",
+ "purpose": "Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.",
+ "status": "Mapped from the guide. Not yet run in Weave.",
+ "counts": {
+  "nodes": 124,
+  "connections": 158
+ },
+ "run_order": [
+  [
+   "R1",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "S20 plate start"
+  ],
+  [
+   "R2",
+   "R7b"
+  ],
+  [
+   "R3",
+   "S03 start",
+   "S04 start",
+   "S05 start",
+   "S06 start",
+   "S08a start",
+   "S08b start",
+   "S12 start",
+   "S13 start",
+   "S16 start",
+   "S20 start",
+   "S21 start",
+   "S22 start"
+  ],
+  [
+   "S01 start",
+   "S02 start",
+   "S03 end",
+   "S07 start",
+   "S09 start",
+   "S10 start",
+   "S11 start",
+   "S14 start",
+   "S15 start",
+   "S17 start",
+   "S18 start",
+   "S19 start",
+   "S23 start"
+  ],
+  [
+   "S14 end",
+   "S18 end"
+  ],
+  [
+   "clip S01",
+   "clip S02",
+   "clip S03",
+   "clip S04",
+   "clip S05",
+   "clip S06",
+   "clip S07",
+   "clip S08a",
+   "clip S08b",
+   "clip S09",
+   "clip S10",
+   "clip S11",
+   "clip S12",
+   "clip S13",
+   "clip S14",
+   "clip S15",
+   "clip S16",
+   "clip S17",
+   "clip S18",
+   "clip S19",
+   "clip S20 plate",
+   "clip S20",
+   "clip S21",
+   "clip S22",
+   "clip S23"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "R1 prompt",
+   "type": "prompt",
+   "title": "R1 prompt: Eli, portrait",
+   "text": "Head-and-shoulders portrait of Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He looks just off camera with a quiet, preoccupied expression. Soft overcast window light from the left, a plain softly blurred dorm-room wall behind him. 85 mm look, eyes in sharp focus. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R1",
+   "type": "image",
+   "title": "R1: Eli, portrait",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R1.png"
+  },
+  {
+   "id": "R2 prompt",
+   "type": "prompt",
+   "title": "R2 prompt: Eli, full body",
+   "text": "Full-body photo of Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. The same man as in the attached portrait. He stands on a damp campus sidewalk with fallen leaves, a black backpack over one shoulder, hands in his jeans pockets, facing the camera. Overcast late-afternoon light. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R2",
+   "type": "image",
+   "title": "R2: Eli, full body",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R2.png"
+  },
+  {
+   "id": "R3 prompt",
+   "type": "prompt",
+   "title": "R3 prompt: Eli, from behind",
+   "text": "Full-body photo of a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers, walking away from the camera along a damp campus sidewalk with fallen leaves, a black backpack over one shoulder. The back of his head and his clothing are clearly visible. Overcast late-afternoon light. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R3",
+   "type": "image",
+   "title": "R3: Eli, from behind",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R3.png"
+  },
+  {
+   "id": "R4 prompt",
+   "type": "prompt",
+   "title": "R4 prompt: Maya, portrait",
+   "text": "Head-and-shoulders portrait of Maya, a 21-year-old college student: auburn hair in a loose low braid with a few loose strands, light freckles, green eyes, natural minimal makeup, a cream cable-knit sweater with the sleeves pushed up, small gold hoop earrings. A warm, slightly concerned half-smile, looking just off camera. Soft overcast window light, a softly blurred cafe interior behind her. 85 mm look. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R4",
+   "type": "image",
+   "title": "R4: Maya, portrait",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R4.png"
+  },
+  {
+   "id": "R5 prompt",
+   "type": "prompt",
+   "title": "R5 prompt: The cafe",
+   "text": "Interior of a small independent cafe near a university campus in autumn 2026: a large window onto the street with raindrops on the glass, warm pendant bulbs, pale oak tables, white ceramic cups, potted plants, a chrome espresso machine at the back, overcast late-afternoon daylight. An empty window table for two in the foreground with two white ceramic cups. Nobody in the frame. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R5",
+   "type": "image",
+   "title": "R5: The cafe",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R5.png"
+  },
+  {
+   "id": "R6 prompt",
+   "type": "prompt",
+   "title": "R6 prompt: The dorm room",
+   "text": "Wide view from the open doorway into Eli's dorm room: a narrow single room with cream-painted cinder-block walls, a plain wooden desk under a window with the blinds half closed, a large computer monitor on the desk, a black mesh office chair, a green-shaded desk lamp, a stack of textbooks with plain spines, a single bed with a grey blanket against the left wall, a few small plain photos pinned above the desk. The desk and chair are straight ahead, the chair facing the desk with its back to the camera, the monitor switched on and glowing pale blue. Grey late-afternoon light through the half-closed blinds. Nobody in the room. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R6",
+   "type": "image",
+   "title": "R6: The dorm room",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R6.png"
+  },
+  {
+   "id": "R7 prompt",
+   "type": "prompt",
+   "title": "R7 prompt: Second-floor corridor",
+   "text": "Wide view down the second-floor corridor of an older red-brick university residence hall: a long straight corridor, worn speckled linoleum floor, cream cinder-block walls, identical dark wooden doors evenly spaced on both sides, each with a small blank brass plate, fluorescent ceiling panels, a fire door with a narrow window at the far end. Symmetrical one-point perspective. Every door is closed. Nobody in the corridor. Camera at eye height in the exact centre of the corridor. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R7",
+   "type": "image",
+   "title": "R7: Second-floor corridor",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R7.png"
+  },
+  {
+   "id": "R7b prompt",
+   "type": "prompt",
+   "title": "R7b prompt: Corridor, side angle",
+   "text": "The same residence hall corridor as in the attached reference image, with the same cream cinder-block walls, speckled floor, dark wooden doors, brass plates and fluorescent ceiling lights, now seen from a different angle: the camera stands near the left-hand wall and looks diagonally across the corridor at one dark wooden door in the right-hand wall. That door is in the right third of the frame, closed. The corridor continues into the background on the left. Nobody in the corridor. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R7b",
+   "type": "image",
+   "title": "R7b: Corridor, side angle",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R7b.png"
+  },
+  {
+   "id": "R8 prompt",
+   "type": "prompt",
+   "title": "R8 prompt: Campus street",
+   "text": "Wide view of a tree-lined street at the edge of a North American university campus in late October 2026: red-brick academic buildings, maple trees with orange and yellow leaves, pavement damp from earlier rain with fallen leaves, students walking with backpacks, bicycles at racks, slim modern street lamps, overcast sky, late-afternoon light. A red-brick residence hall with a stone entrance and glass doors on the right side of the street. A few students in the distance, none close to the camera. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "R8",
+   "type": "image",
+   "title": "R8: Campus street",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_R8.png"
+  },
+  {
+   "id": "S01 start prompt",
+   "type": "prompt",
+   "title": "S01 start prompt: The dream door",
+   "text": "First-person view through a wide open door, looking into the dorm room from the attached room reference image, with its layout, furniture, walls and window exactly as shown. It is now night: the room is dark, lit only by the pale blue glow of the monitor. The young man from the attached back-view reference sits in the desk chair with his back to the camera. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S01 start",
+   "type": "image",
+   "title": "S01 start: The dream door",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S01_start.png"
+  },
+  {
+   "id": "S02 start prompt",
+   "type": "prompt",
+   "title": "S02 start prompt: The back of the chair",
+   "text": "Medium shot from just inside the doorway at night: a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers, sitting in the black mesh office chair at the desk, facing the glowing monitor, in the dorm room from the attached room reference image, with its layout, furniture, walls and window exactly as shown. The only light is the pale blue monitor glow rimming his hair and shoulders. His face is completely hidden. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S02 start",
+   "type": "image",
+   "title": "S02 start: The back of the chair",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S02_start.png"
+  },
+  {
+   "id": "S03 start prompt",
+   "type": "prompt",
+   "title": "S03 start prompt: The face",
+   "text": "Close-up at night: Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He sits in the black mesh chair at his desk, his head and shoulders turned three-quarters away from the camera, the right side of his face in deep shadow, lit only by pale blue monitor light from behind. Dark cinder-block wall behind. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S03 start",
+   "type": "image",
+   "title": "S03 start: The face",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S03_start.png"
+  },
+  {
+   "id": "S03 end prompt",
+   "type": "prompt",
+   "title": "S03 end prompt: The face, end frame",
+   "text": "Edit this image. Only change: he has turned fully toward the camera and looks straight into the lens with a calm, expressionless face, his face half lit by the cold blue monitor light from the side. Nothing else changes."
+  },
+  {
+   "id": "S03 end",
+   "type": "image",
+   "title": "S03 end: The face, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S03_end.png"
+  },
+  {
+   "id": "S04 start prompt",
+   "type": "prompt",
+   "title": "S04 start prompt: Cafe window",
+   "text": "Shot from outside on the rainy sidewalk, looking at the cafe window. The rain-covered glass fills the entire frame and the focus is on the raindrops on the glass, sharp and glistening. Behind the glass, soft and out of focus, Eli and Maya from the attached references sit across a small window table from each other, seen side-on in profile, warm pendant bulbs glowing above them. Eli is troubled and tense: shoulders hunched, head lowered, both hands gripping his cup, a worried frown. Maya leans toward him with concern. Reflections of maple trees, street lamps and the grey sky lie over the glass. Interior: the cafe from the attached cafe reference image, exactly as shown. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S04 start",
+   "type": "image",
+   "title": "S04 start: Cafe window",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S04_start.png"
+  },
+  {
+   "id": "S05 start prompt",
+   "type": "prompt",
+   "title": "S05 start prompt: Eli nods",
+   "text": "Medium close-up over Maya's shoulder, her auburn braid soft and out of focus in the left foreground: Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He sits at the window table, both hands around a white ceramic cup, looking down at it, lips closed, a tired, worried frown, tense and shaken. Setting: the cafe from the attached cafe reference image, exactly as shown. Rain-dotted window light on his face. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S05 start",
+   "type": "image",
+   "title": "S05 start: Eli nods",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S05_start.png"
+  },
+  {
+   "id": "S06 start prompt",
+   "type": "prompt",
+   "title": "S06 start prompt: Hands on the cup",
+   "text": "Close-up of a young man's hands wrapped around a white ceramic cup of black coffee on a pale oak cafe table, the cuffs of a rust-orange corduroy overshirt over charcoal grey hoodie sleeves. Rain-dotted window light. Shallow depth of field. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S06 start",
+   "type": "image",
+   "title": "S06 start: Hands on the cup",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S06_start.png"
+  },
+  {
+   "id": "S07 start prompt",
+   "type": "prompt",
+   "title": "S07 start prompt: Maya listens",
+   "text": "Medium close-up over Eli's shoulder (rust-orange corduroy overshirt and dark wavy hair soft in the right foreground, his face not visible): Maya, a 21-year-old college student: auburn hair in a loose low braid with a few loose strands, light freckles, green eyes, natural minimal makeup, a cream cable-knit sweater with the sleeves pushed up, small gold hoop earrings. She sits across the window table, listening closely with gentle concern, lips closed. Setting: the cafe from the attached cafe reference image, exactly as shown. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S07 start",
+   "type": "image",
+   "title": "S07 start: Maya listens",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S07_start.png"
+  },
+  {
+   "id": "S08a start prompt",
+   "type": "prompt",
+   "title": "S08a start prompt: \"And it's me.\"",
+   "text": "Profile close-up of Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He sits at the cafe window table, looking out through the rain-streaked glass, eyes unfocused, lost in the memory, his face drawn and anxious. Setting: the cafe from the attached cafe reference image, exactly as shown. Soft grey window light along his profile. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S08a start",
+   "type": "image",
+   "title": "S08a start: \"And it's me.\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S08a_start.png"
+  },
+  {
+   "id": "S08b start prompt",
+   "type": "prompt",
+   "title": "S08b start prompt: Her hand on his",
+   "text": "Close-up on a pale oak cafe table: a young woman's hand, the cuff of a cream cable-knit sweater at her wrist and a small gold ring, resting on top of a young man's hand beside a white ceramic cup. His sleeve is a rust-orange corduroy cuff over charcoal grey. Rain-dotted window light, shallow depth of field. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S08b start",
+   "type": "image",
+   "title": "S08b start: Her hand on his",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S08b_start.png"
+  },
+  {
+   "id": "S09 start prompt",
+   "type": "prompt",
+   "title": "S09 start prompt: \"Text me when you're home.\"",
+   "text": "On the damp sidewalk outside the cafe on the campus street from the attached street reference image, exactly as shown. Foreground right, out of focus: a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers, a black backpack over one shoulder. Mid-ground, several steps away and walking away from him: Maya, a 21-year-old college student: auburn hair in a loose low braid with a few loose strands, light freckles, green eyes, natural minimal makeup, a cream cable-knit sweater with the sleeves pushed up, small gold hoop earrings. now wearing a dark green wool coat over the sweater, a tote bag on her shoulder, glancing back at him over her shoulder with a smile. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S09 start",
+   "type": "image",
+   "title": "S09 start: \"Text me when you're home.\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S09_start.png"
+  },
+  {
+   "id": "S10 start prompt",
+   "type": "prompt",
+   "title": "S10 start prompt: Walking home",
+   "text": "Medium shot, camera tracking backwards in front of Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He walks toward the camera along the street, a black backpack over one shoulder, hands in pockets, eyes down, pensive. Setting: the campus street from the attached street reference image, exactly as shown. Students blurred in the background; far behind him, out of focus, one young man in the same rust-orange overshirt walks away from the camera. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S10 start",
+   "type": "image",
+   "title": "S10 start: Walking home",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S10_start.png"
+  },
+  {
+   "id": "S11 start prompt",
+   "type": "prompt",
+   "title": "S11 start prompt: His view ahead",
+   "text": "First-person view at eye level, walking along the sidewalk of the campus street from the attached street reference, looking ahead down the sidewalk. A few students walk ahead in the same direction, well spaced out, their backs to the camera. About ten metres ahead, among them, a young man in a rust-orange corduroy overshirt and dark jeans, with no bag, walks away from the camera, back turned, just about to turn left around the corner of a red-brick building. Damp pavement, fallen maple leaves, overcast late-afternoon light. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S11 start",
+   "type": "image",
+   "title": "S11 start: His view ahead",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S11_start.png"
+  },
+  {
+   "id": "S12 start prompt",
+   "type": "prompt",
+   "title": "S12 start prompt: The crosswalk",
+   "text": "Waist-up medium shot at a campus crosswalk. The camera stands on the sidewalk a couple of steps behind and beside the young man, looking across the road. In the left third of the frame: Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He stands at the edge of the curb facing the road, waiting for the walk signal, his head turned to his left to look up the street toward the oncoming traffic and the crossing light, so his face is seen in profile, troubled and lost in thought, a black backpack strap over his shoulder, hands in his jacket pockets. Setting: the campus street from the attached street reference image, exactly as shown. In the right two-thirds of the frame, across the road, softly out of focus in the background, a bus shelter with four people waiting: a woman in a camel coat holding a closed umbrella, an older man in a navy jacket reading a folded newspaper, a student in a grey puffer jacket looking down the road, and, sitting on the bench, a young man in a rust-orange corduroy jacket with his head bowed over his phone, his face hidden. Everyone is still. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S12 start",
+   "type": "image",
+   "title": "S12 start: The crosswalk",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S12_start.png"
+  },
+  {
+   "id": "S13 start prompt",
+   "type": "prompt",
+   "title": "S13 start prompt: Into the lobby",
+   "text": "Inside the warm, softly lit lobby of an older red-brick university residence hall on an autumn afternoon, looking toward the open front door. Through the doorway behind him: grey daylight, stone steps and orange maple leaves outside. A student sits on a worn sofa to one side, reading, and another stands at a row of wooden mail cubbies on the side wall. Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He has just stepped inside and stands one step in from the open doorway, facing the camera about four metres away, his head bowed as he looks down at the phone in his hand, his expression tired and troubled. The lobby is well lit by warm ceiling lights and lamps, well exposed, with soft fill light so his face and the room are clearly visible. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S13 start",
+   "type": "image",
+   "title": "S13 start: Into the lobby",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S13_start.png"
+  },
+  {
+   "id": "S14 start prompt",
+   "type": "prompt",
+   "title": "S14 start prompt: The stairwell",
+   "text": "Low angle from the bottom of a worn concrete stairwell in an older residence hall, looking up the stairs, cold fluorescent light, a painted metal handrail. a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers, a black backpack over one shoulder, is on the lower steps with his back to the camera, climbing upward, one hand on the rail. On the landing above the top of the flight, a young man in a rust-orange overshirt leans over the rail looking down, his face completely in shadow. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S14 start",
+   "type": "image",
+   "title": "S14 start: The stairwell",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S14_start.png"
+  },
+  {
+   "id": "S14 end prompt",
+   "type": "prompt",
+   "title": "S14 end prompt: The stairwell, end frame",
+   "text": "Edit this image. Only change: the young man with the backpack is now near the top of the flight, much higher up the stairs and smaller in the frame, still seen from behind, and the landing above is empty: the figure leaning on the rail is gone. Nothing else changes."
+  },
+  {
+   "id": "S14 end",
+   "type": "image",
+   "title": "S14 end: The stairwell, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S14_end.png"
+  },
+  {
+   "id": "S15 start prompt",
+   "type": "prompt",
+   "title": "S15 start prompt: The corridor",
+   "text": "Wide symmetrical one-point-perspective shot down the corridor from the attached corridor reference image, exactly as shown. a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers walks slowly away from the camera down the exact centre of the corridor, a black backpack over one shoulder. The fluorescent ceiling panels give steady, even light. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S15 start",
+   "type": "image",
+   "title": "S15 start: The corridor",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S15_start.png"
+  },
+  {
+   "id": "S16 start prompt",
+   "type": "prompt",
+   "title": "S16 start prompt: Someone is inside",
+   "text": "First-person view standing in a residence hall corridor, directly facing a closed dark wooden door in the side wall, about two steps away. The door fills the centre of the frame: dark wood grain, a small blank brass plate, a round brass doorknob on the right. Cream cinder-block walls on either side, a speckled linoleum floor. A thin, bright line of cold blue light glows through the gap under the door from the room inside. Steady, cold overhead fluorescent light in the corridor. Nobody in the frame. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S16 start",
+   "type": "image",
+   "title": "S16 start: Someone is inside",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S16_start.png"
+  },
+  {
+   "id": "S17 start prompt",
+   "type": "prompt",
+   "title": "S17 start prompt: The door opens",
+   "text": "First-person view from the corridor through a wide open dark wooden door into the dorm room from the attached room reference image, with its layout, furniture, walls and window exactly as shown. Grey late-afternoon light through the half-closed blinds, the monitor glowing pale blue. a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers, sits in the black mesh chair at the desk, back to the camera, facing the monitor. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S17 start",
+   "type": "image",
+   "title": "S17 start: The door opens",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S17_start.png"
+  },
+  {
+   "id": "S18 start prompt",
+   "type": "prompt",
+   "title": "S18 start prompt: The double turns",
+   "text": "Medium shot from the open doorway, grey late-afternoon light. The young man from the attached back-view reference sits in the black mesh office chair at the desk, facing the glowing monitor, seen from directly behind: the high back of the chair, the back of his head with its dark wavy hair, the grey hood and the rust-orange shoulders of his overshirt. The monitor glows pale blue in front of him. Setting: the dorm room from the attached room reference image, with its layout, furniture, walls and window exactly as shown. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S18 start",
+   "type": "image",
+   "title": "S18 start: The double turns",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S18_start.png"
+  },
+  {
+   "id": "S18 end prompt",
+   "type": "prompt",
+   "title": "S18 end prompt: The double turns, end frame",
+   "text": "Attach this image and OCC_R1_eli. Edit this image. Only change: the chair has turned and he faces the camera directly, with the face of the attached Eli portrait, relaxed in the chair, one arm on the armrest, looking straight into the lens with a calm, faintly patient expression. Nothing else changes."
+  },
+  {
+   "id": "S18 end",
+   "type": "image",
+   "title": "S18 end: The double turns, end frame",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S18_end.png"
+  },
+  {
+   "id": "S19 start prompt",
+   "type": "prompt",
+   "title": "S19 start prompt: \"You're early.\" / \"No, no, no.\"",
+   "text": "Inside the dorm room, looking back toward the open doorway. The camera is at the desk end of the room, so the desk, the lamp and the window are behind the camera and out of view. In the soft foreground on the left, a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers, sits in the black mesh office chair, which is turned to face the doorway. The plain cream cinder-block wall runs along the left side of the frame; the foot of a single bed with a grey blanket runs along the right-hand wall. In the open doorway stands Eli, a 21-year-old college student: slim build, about 180 cm tall, olive-toned skin, dark brown eyes, medium-length dark brown wavy hair pushed back and slightly messy, light stubble, tired eyes with faint shadows beneath them. He wears a rust-orange corduroy overshirt open over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers. He is frozen, his face pale with shock, the corridor behind him lit by steady fluorescent light. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S19 start",
+   "type": "image",
+   "title": "S19 start: \"You're early.\" / \"No, no, no.\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S19_start.png"
+  },
+  {
+   "id": "S20 plate start prompt",
+   "type": "prompt",
+   "title": "S20 plate start prompt: Closed door plate",
+   "text": "First-person view at eye level in a residence hall corridor, facing a closed dark wooden door straight on, about one step away. The door is set flush in a flat cream cinder-block wall and fills the centre of the frame: dark wood grain, a small blank brass plate, a round brass doorknob. Warm yellow light glows in the thin gap under the door. Steady, cold corridor light. Nobody in the frame. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S20 plate start",
+   "type": "image",
+   "title": "S20 plate start: Closed door plate",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S20_plate.png"
+  },
+  {
+   "id": "S20 start prompt",
+   "type": "prompt",
+   "title": "S20 start prompt: Door 1: \"Seriously?\"",
+   "text": "First-person view at eye level from a residence hall corridor, looking straight into an open dorm room doorway. The doorway is set flush in the flat corridor wall and seen straight on: the camera faces the wall squarely, and only a narrow strip of flat cream cinder-block wall, in the same plane as the dark wooden door frame, shows at the left and right edges of the frame. The corridor ceiling lights are above the frame, out of view. Standing in the doorway, facing the camera, one hand resting on the edge of the open wooden door: a man with the face of the attached Eli portrait, in the same rust-orange corduroy overshirt and charcoal grey hoodie, irritated. He carries no bag. Behind him, a clearly different dorm room: warm yellow lamplight, a string of warm fairy lights along the wall, colourful abstract posters with no words, an acoustic guitar on an unmade bed, clothes piled on a chair. He is the only person in the frame. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S20 start",
+   "type": "image",
+   "title": "S20 start: Door 1: \"Seriously?\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S20_start.png"
+  },
+  {
+   "id": "S21 start prompt",
+   "type": "prompt",
+   "title": "S21 start prompt: Door 2: noodles",
+   "text": "First-person view at eye level from a residence hall corridor, looking straight into an open dorm room doorway. The doorway is set flush in the flat corridor wall and seen straight on: the camera faces the wall squarely, and only a narrow strip of flat cream cinder-block wall, in the same plane as the dark wooden door frame, shows at the left and right edges of the frame. The corridor ceiling lights are above the frame, out of view. Standing in the doorway, facing the camera, he carries no bag. One hand rests on the edge of the open door; the other holds a paper cup of instant noodles with a plastic fork in it. He has the face of the attached Eli portrait and wears the same rust-orange corduroy overshirt and charcoal grey hoodie, mid-chew, with a completely blank expression. Behind him, a clearly different dorm room: dim, lit by blue and purple LED strip light, a desk with two glowing monitors, a gaming chair, empty cans on the desk. He is the only person in the frame. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S21 start",
+   "type": "image",
+   "title": "S21 start: Door 2: noodles",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S21_start.png"
+  },
+  {
+   "id": "S22 start prompt",
+   "type": "prompt",
+   "title": "S22 start prompt: Door 3: \"One sec.\"",
+   "text": "First-person view at eye level from a residence hall corridor, looking straight into an open dorm room doorway. The doorway is set flush in the flat corridor wall and seen straight on: the camera faces the wall squarely, and only a narrow strip of flat cream cinder-block wall, in the same plane as the dark wooden door frame, shows at the left and right edges of the frame. The corridor ceiling lights are above the frame, out of view. Standing in the doorway, facing the camera, he carries no bag. One hand rests on the edge of the open door; the other holds a phone to his ear. He has the face of the attached Eli portrait and wears the same rust-orange corduroy overshirt and charcoal grey hoodie, busy and distracted. Behind him, a clearly different dorm room: tidy and bright, golden evening light through the window, potted plants on the windowsill, a neatly made bed. He is the only person in the frame. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S22 start",
+   "type": "image",
+   "title": "S22 start: Door 3: \"One sec.\"",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S22_start.png"
+  },
+  {
+   "id": "S23 start prompt",
+   "type": "prompt",
+   "title": "S23 start prompt: Every door",
+   "text": "Wide symmetrical one-point-perspective shot down the corridor from the attached corridor reference image, exactly as shown. In the exact centre foreground, a young man seen only from behind, the same height and build as Eli, with the same medium-length dark brown wavy hair, wearing the same rust-orange corduroy overshirt over a charcoal grey hoodie, dark indigo straight-leg jeans and white canvas sneakers stands frozen in fear: shoulders hunched and raised toward his ears, both hands out of his pockets and held tense and half raised in front of him, one foot half a step back as if about to retreat, his head turning from side to side toward the doorways. Every door on both sides of the corridor is open, and in each doorway stands the same young man in the same rust-orange corduroy overshirt and charcoal grey hoodie, all with the face of the attached Eli portrait, all looking at the man in the centre. Photorealistic cinematic film still from a modern psychological thriller, shot on an ARRI Alexa 35 with anamorphic lenses, shallow depth of field, oval bokeh, natural skin texture with visible pores, subtle film grain, soft halation on highlights, muted teal-and-amber grade with print-film contrast, motivated practical lighting. Composed for a 2.39:1 widescreen crop: heads and key action sit in the middle band of the frame. No text, signs, captions, logos or watermarks anywhere."
+  },
+  {
+   "id": "S23 start",
+   "type": "image",
+   "title": "S23 start: Every door",
+   "settings": {
+    "model": "Nano Banana 2.1",
+    "resolution": "2K",
+    "aspect_ratio": "16:9",
+    "thinking": "High"
+   },
+   "save_as": "OCC_S23_start.png"
+  },
+  {
+   "id": "clip S01 prompt",
+   "type": "prompt",
+   "title": "clip S01 prompt: The dream door",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. The single dark wooden door slowly swings closed on its own and keeps closing until it hides the desk and the seated figure completely. It stops just short of shut: the door now fills the frame, with only a thin vertical sliver of blue light along its edge and nothing of the room visible. The figure at the desk stays perfectly still with his back to the camera until the door hides him. Audio: a low electrical room hum. Nobody speaks."
+  },
+  {
+   "id": "clip S01",
+   "type": "video",
+   "title": "clip S01: The dream door",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S01.mp4"
+  },
+  {
+   "id": "clip S02 prompt",
+   "type": "prompt",
+   "title": "clip S02 prompt: The back of the chair",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in toward the seated figure. Near the end the chair begins to rotate slowly toward the camera, a few degrees only. His face stays hidden. The pale blue monitor light stays steady. Audio: only the low hum of the monitor. Nobody speaks."
+  },
+  {
+   "id": "clip S02",
+   "type": "video",
+   "title": "clip S02: The back of the chair",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S02.mp4"
+  },
+  {
+   "id": "clip S03 prompt",
+   "type": "prompt",
+   "title": "clip S03 prompt: The face",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. The chair rotates slowly and he turns to face the camera, ending with his eyes looking straight into the lens. He does not blink. Completely still at the end. His face, hair and clothing stay exactly the same throughout. Audio: only a low hum and the faint creak of the chair. Nobody speaks."
+  },
+  {
+   "id": "clip S03",
+   "type": "video",
+   "title": "clip S03: The face",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S03.mp4"
+  },
+  {
+   "id": "clip S04 prompt",
+   "type": "prompt",
+   "title": "clip S04 prompt: Cafe window",
+   "text": "One continuous, unbroken shot, no cuts. Slow lateral dolly along the outside of the window. The focus stays on the raindrops on the glass for the whole shot; the couple inside stays soft and out of focus. Raindrops run slowly down the glass and reflections slide across it. Inside, Eli stays hunched and troubled, staring down into his cup with a worried frown, rubbing his forehead once with one hand; Maya leans toward him, concerned. Both stay seated. Audio: only rain tapping on the glass and the muffled street outside. No voices are heard."
+  },
+  {
+   "id": "clip S04",
+   "type": "video",
+   "title": "clip S04: Cafe window",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S04.mp4"
+  },
+  {
+   "id": "clip S05 prompt",
+   "type": "prompt",
+   "title": "clip S05 prompt: Eli nods",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in. Eli keeps his lips closed and his worried frown, looks up at Maya with troubled eyes, nods slowly once, then looks back down at his cup, his jaw tight. Maya stays still in the foreground. His face, hair and clothing stay exactly the same throughout. Audio: soft rain on the window and a quiet cafe murmur in the distance. Eli and Maya are silent."
+  },
+  {
+   "id": "clip S05",
+   "type": "video",
+   "title": "clip S05: Eli nods",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S05.mp4"
+  },
+  {
+   "id": "clip S06 prompt",
+   "type": "prompt",
+   "title": "clip S06 prompt: Hands on the cup",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in. The hands stay still around the cup; one thumb moves slowly along the rim. The surface of the coffee trembles very slightly. The cup keeps its exact shape. Audio: soft rain on the window and a quiet cafe murmur. Nobody nearby speaks."
+  },
+  {
+   "id": "clip S06",
+   "type": "video",
+   "title": "clip S06: Hands on the cup",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S06.mp4"
+  },
+  {
+   "id": "clip S07 prompt",
+   "type": "prompt",
+   "title": "clip S07 prompt: Maya listens",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. Maya listens in silence, her lips closed. Her expression shifts slowly from concern to unease. She keeps looking at him. Audio: soft rain on the window and a quiet cafe murmur. Maya is silent."
+  },
+  {
+   "id": "clip S07",
+   "type": "video",
+   "title": "clip S07: Maya listens",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S07.mp4"
+  },
+  {
+   "id": "clip S08a prompt",
+   "type": "prompt",
+   "title": "clip S08a prompt: \"And it's me.\"",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in. Still looking out of the window, he says very quietly: \"And it's me.\" Then he is silent and still, unsettled. His face, hair and clothing stay exactly the same throughout. Natural, understated film acting. No subtitles. No music. Audio: he speaks only these three words, then soft rain and a quiet cafe murmur. No other speech."
+  },
+  {
+   "id": "clip S08a",
+   "type": "video",
+   "title": "clip S08a: \"And it's me.\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S08a.mp4"
+  },
+  {
+   "id": "clip S08b prompt",
+   "type": "prompt",
+   "title": "clip S08b prompt: Her hand on his",
+   "text": "One continuous, unbroken shot, no cuts. Static camera, very slow push-in. Her hand rests on his and gives one small, gentle squeeze. Both hands stay in place and keep their exact shape and five fingers each. Steam rises faintly from the cup. Audio: soft rain on the window and a quiet cafe murmur. Nobody speaks."
+  },
+  {
+   "id": "clip S08b",
+   "type": "video",
+   "title": "clip S08b: Her hand on his",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S08b.mp4"
+  },
+  {
+   "id": "clip S09 prompt",
+   "type": "prompt",
+   "title": "clip S09 prompt: \"Text me when you're home.\"",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. Maya, walking slowly away, looks back over her shoulder, smiles and calls out: \"Text me when you're home.\" Then she faces forward and keeps walking down the street. Eli stays still in the foreground, watching her go. Leaves drift down. Natural, understated film acting. No subtitles. No music. Audio: she speaks only that one line; otherwise damp street ambience, distant traffic and footsteps. No other speech."
+  },
+  {
+   "id": "clip S09",
+   "type": "video",
+   "title": "clip S09: \"Text me when you're home.\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S09.mp4"
+  },
+  {
+   "id": "clip S10 prompt",
+   "type": "prompt",
+   "title": "clip S10 prompt: Walking home",
+   "text": "One continuous, unbroken shot, no cuts. Smooth steady backwards tracking shot at walking pace. Eli walks toward the camera, deep in thought. Leaves fall slowly. Background students walk naturally and stay out of focus. His face, hair and clothing stay exactly the same throughout. Audio: his footsteps on wet leaves and distant campus ambience. Nobody near the camera speaks."
+  },
+  {
+   "id": "clip S10",
+   "type": "video",
+   "title": "clip S10: Walking home",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S10.mp4"
+  },
+  {
+   "id": "clip S11 prompt",
+   "type": "prompt",
+   "title": "clip S11 prompt: His view ahead",
+   "text": "One continuous, unbroken shot, no cuts. Smooth forward walking point-of-view shot with a gentle, natural sway, moving slowly down the sidewalk. The people ahead keep walking away at an easy pace, their backs to the camera. The young man in the rust-orange overshirt turns left around the corner of the building and is gone. Leaves drift down. Everyone keeps their back to the camera. Audio: footsteps on damp pavement, distant traffic and faint campus chatter. Nobody near the camera speaks."
+  },
+  {
+   "id": "clip S11",
+   "type": "video",
+   "title": "clip S11: His view ahead",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S11.mp4"
+  },
+  {
+   "id": "clip S12 prompt",
+   "type": "prompt",
+   "title": "clip S12 prompt: The crosswalk",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. A quiet held moment: everyone stays where they are, waiting. Eli stands completely still at the curb, feet planted, lost in thought; only his eyes move, and he blinks once. Across the road, the people at the bus shelter wait with small natural movements only: the woman shifts her umbrella, the older man turns a page, the young man on the bench keeps his head bowed over his phone. Nobody walks and nobody turns around. A few leaves drift down. His face, hair and clothing stay exactly the same throughout. Audio: the steady tick of a crossing signal, distant traffic and a light breeze. Nobody speaks."
+  },
+  {
+   "id": "clip S12",
+   "type": "video",
+   "title": "clip S12: The crosswalk",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S12.mp4"
+  },
+  {
+   "id": "clip S13 prompt",
+   "type": "prompt",
+   "title": "clip S13 prompt: Into the lobby",
+   "text": "One continuous, unbroken shot, no cuts. Static camera inside the lobby. The young man in the rust-orange overshirt takes two slow steps toward the camera, his head bowed, looking down at his phone the whole time. The student on the sofa keeps reading and the student at the mail cubbies stays at the wall. Calm, everyday scene. His face, hair and clothing stay exactly the same throughout. Audio: his footsteps on a tiled lobby floor, a page turning, muffled street ambience from the open door. Nobody speaks."
+  },
+  {
+   "id": "clip S13",
+   "type": "video",
+   "title": "clip S13: Into the lobby",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S13.mp4"
+  },
+  {
+   "id": "clip S14 prompt",
+   "type": "prompt",
+   "title": "clip S14 prompt: The stairwell",
+   "text": "One continuous, unbroken shot, no cuts. Static camera at the bottom of the stairs. The young man with the backpack climbs up the stairs, step by step, moving away from the camera and higher in the frame, his back to the camera the whole time. Above, the shadowed figure leans on the rail for a moment, then steps back out of view. The fluorescent light stays steady and even. Audio: footsteps climbing echoing concrete stairs and a fluorescent hum. Nobody speaks."
+  },
+  {
+   "id": "clip S14",
+   "type": "video",
+   "title": "clip S14: The stairwell",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S14.mp4"
+  },
+  {
+   "id": "clip S15 prompt",
+   "type": "prompt",
+   "title": "clip S15 prompt: The corridor",
+   "text": "One continuous, unbroken shot, no cuts. The camera follows slowly behind him at a steady distance, perfectly centred. He walks slowly down the middle of the corridor. The lighting stays steady and even. All the doors stay closed. Audio: his slow footsteps and a buzzing fluorescent light. Nobody speaks."
+  },
+  {
+   "id": "clip S15",
+   "type": "video",
+   "title": "clip S15: The corridor",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S15.mp4"
+  },
+  {
+   "id": "clip S16 prompt",
+   "type": "prompt",
+   "title": "clip S16 prompt: Someone is inside",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in toward the closed door, with a faint, slightly unsteady handheld drift, as if someone is holding their breath. The solid wooden door stays closed, still and completely opaque, and the thin line of blue light under it stays steady and unchanged. Only the camera moves. Audio: slow, held breathing and a quiet corridor hum. Nobody speaks."
+  },
+  {
+   "id": "clip S16",
+   "type": "video",
+   "title": "clip S16: Someone is inside",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S16.mp4"
+  },
+  {
+   "id": "clip S17 prompt",
+   "type": "prompt",
+   "title": "clip S17 prompt: The door opens",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. The single dark wooden door slowly swings closed on its own and keeps closing until it hides the desk and the seated figure completely. It stops just short of shut: the door now fills the frame, with only a thin vertical sliver of grey light along its edge and nothing of the room visible. The seated figure stays perfectly still with his back to the camera until the door hides him. Audio: a low room hum. Nobody speaks."
+  },
+  {
+   "id": "clip S17",
+   "type": "video",
+   "title": "clip S17: The door opens",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S17.mp4"
+  },
+  {
+   "id": "clip S18 prompt",
+   "type": "prompt",
+   "title": "clip S18 prompt: The double turns",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. The chair turns slowly toward the camera. He looks straight into the lens with his lips closed and then simply waits, perfectly still. His face, hair and clothing stay exactly the same throughout. Audio: the soft creak of the turning chair and a low room hum. Nobody speaks."
+  },
+  {
+   "id": "clip S18",
+   "type": "video",
+   "title": "clip S18: The double turns",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S18.mp4"
+  },
+  {
+   "id": "clip S19 prompt",
+   "type": "prompt",
+   "title": "clip S19 prompt: \"You're early.\" / \"No, no, no.\"",
+   "text": "One continuous, unbroken shot, no cuts. Static camera. For a moment Eli stands frozen in the doorway, staring. Then he stumbles backwards out of the doorway into the corridor, shaking his head, breathing hard, saying: \"No. No, no, no.\" The seated figure in the foreground stays perfectly still. His face, hair and clothing stay exactly the same throughout. Natural, understated film acting. No subtitles. No music. Audio: silence and hard breathing, then he speaks only the words \"No. No, no, no.\" No other speech."
+  },
+  {
+   "id": "clip S19",
+   "type": "video",
+   "title": "clip S19: \"You're early.\" / \"No, no, no.\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S19.mp4"
+  },
+  {
+   "id": "clip S20 plate prompt",
+   "type": "prompt",
+   "title": "clip S20 plate prompt: Closed door plate",
+   "text": "One continuous, unbroken shot, no cuts. Static camera with a faint, slightly unsteady handheld drift. The closed door stays shut and still. Nothing else moves. Audio: a quiet corridor hum. Nobody speaks."
+  },
+  {
+   "id": "clip S20 plate",
+   "type": "video",
+   "title": "clip S20 plate: Closed door plate",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S20_plate.mp4"
+  },
+  {
+   "id": "clip S20 prompt",
+   "type": "prompt",
+   "title": "clip S20 prompt: Door 1: \"Seriously?\"",
+   "text": "One continuous, unbroken shot, no cuts. Static camera at eye level. The man in the doorway frowns and says, annoyed: \"Seriously?\" Then he stares into the lens, waiting. He keeps his hand on the door and stays in the doorway. He is the only person in the shot. Natural, understated film acting. No subtitles. No music. Audio: he speaks only the word \"Seriously?\" No other speech. Audio: hard breathing and a corridor hum, then the man in the doorway speaks only the word \"Seriously?\" No other speech."
+  },
+  {
+   "id": "clip S20",
+   "type": "video",
+   "title": "clip S20: Door 1: \"Seriously?\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S20.mp4"
+  },
+  {
+   "id": "clip S21 prompt",
+   "type": "prompt",
+   "title": "clip S21 prompt: Door 2: noodles",
+   "text": "One continuous, unbroken shot, no cuts. Static camera at eye level. The man in the doorway keeps chewing slowly, staring blankly into the lens, saying nothing. He stays in the doorway. The noodle cup stays in his hand and keeps its shape. He is the only person in the shot. Audio: slow chewing and a faint hum. Nobody speaks. Audio: slow chewing, hard breathing and a fluorescent hum. Nobody speaks."
+  },
+  {
+   "id": "clip S21",
+   "type": "video",
+   "title": "clip S21: Door 2: noodles",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S21.mp4"
+  },
+  {
+   "id": "clip S22 prompt",
+   "type": "prompt",
+   "title": "clip S22 prompt: Door 3: \"One sec.\"",
+   "text": "One continuous, unbroken shot, no cuts. Static camera at eye level. Holding a phone to his ear, the man in the doorway glances at the lens, lifts one finger and says flatly: \"One sec.\" Then he looks away, back to his phone call, calm and distracted. He stays in the doorway. He is the only person in the shot. Natural, understated film acting. No subtitles. No music. Audio: the man in the doorway speaks only the words \"One sec.\" No other speech."
+  },
+  {
+   "id": "clip S22",
+   "type": "video",
+   "title": "clip S22: Door 3: \"One sec.\"",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S22.mp4"
+  },
+  {
+   "id": "clip S23 prompt",
+   "type": "prompt",
+   "title": "clip S23 prompt: Every door",
+   "text": "One continuous, unbroken shot, no cuts. Very slow push-in from behind the man in the centre. Along both sides, the young men in the doorways step forward half a pace into the corridor in unison and stand still, all staring at him. The man in the centre flinches, takes one small step backwards and turns his head from side to side, his shoulders hunched, his hands raised and tense. The fluorescent lighting stays steady and even. Audio: a steady fluorescent hum and the shuffle of feet stepping forward in unison. Nobody speaks."
+  },
+  {
+   "id": "clip S23",
+   "type": "video",
+   "title": "clip S23: Every door",
+   "settings": {
+    "model": "Gemini Omni Flash 1.2",
+    "duration_s": 6,
+    "aspect_ratio": "16:9"
+   },
+   "save_as": "OCC_S23.mp4"
+  }
+ ],
+ "connections": [
+  {
+   "from": "R1 prompt",
+   "output": "prompt",
+   "to": "R1",
+   "input": "prompt"
+  },
+  {
+   "from": "R2 prompt",
+   "output": "prompt",
+   "to": "R2",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "R2",
+   "input": "image_1"
+  },
+  {
+   "from": "R3 prompt",
+   "output": "prompt",
+   "to": "R3",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "R3",
+   "input": "image_1"
+  },
+  {
+   "from": "R4 prompt",
+   "output": "prompt",
+   "to": "R4",
+   "input": "prompt"
+  },
+  {
+   "from": "R5 prompt",
+   "output": "prompt",
+   "to": "R5",
+   "input": "prompt"
+  },
+  {
+   "from": "R6 prompt",
+   "output": "prompt",
+   "to": "R6",
+   "input": "prompt"
+  },
+  {
+   "from": "R7 prompt",
+   "output": "prompt",
+   "to": "R7",
+   "input": "prompt"
+  },
+  {
+   "from": "R7b prompt",
+   "output": "prompt",
+   "to": "R7b",
+   "input": "prompt"
+  },
+  {
+   "from": "R7",
+   "output": "result",
+   "to": "R7b",
+   "input": "image_1"
+  },
+  {
+   "from": "R8 prompt",
+   "output": "prompt",
+   "to": "R8",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start prompt",
+   "output": "prompt",
+   "to": "S01 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S01 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S02 start prompt",
+   "output": "prompt",
+   "to": "S02 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S02 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S03 start prompt",
+   "output": "prompt",
+   "to": "S03 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S03 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S03 end prompt",
+   "output": "prompt",
+   "to": "S03 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "S03 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S04 start prompt",
+   "output": "prompt",
+   "to": "S04 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S04 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S05 start prompt",
+   "output": "prompt",
+   "to": "S05 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S05 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S06 start prompt",
+   "output": "prompt",
+   "to": "S06 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S06 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S07 start prompt",
+   "output": "prompt",
+   "to": "S07 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S07 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S08a start prompt",
+   "output": "prompt",
+   "to": "S08a start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S08a start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S08a start",
+   "input": "image_2"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S08a start",
+   "input": "image_3"
+  },
+  {
+   "from": "S08b start prompt",
+   "output": "prompt",
+   "to": "S08b start",
+   "input": "prompt"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S08b start",
+   "input": "image_1"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S08b start",
+   "input": "image_2"
+  },
+  {
+   "from": "R5",
+   "output": "result",
+   "to": "S08b start",
+   "input": "image_3"
+  },
+  {
+   "from": "S09 start prompt",
+   "output": "prompt",
+   "to": "S09 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S09 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R4",
+   "output": "result",
+   "to": "S09 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R8",
+   "output": "result",
+   "to": "S09 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S10 start prompt",
+   "output": "prompt",
+   "to": "S10 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R8",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S10 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S11 start prompt",
+   "output": "prompt",
+   "to": "S11 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S11 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R8",
+   "output": "result",
+   "to": "S11 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S12 start prompt",
+   "output": "prompt",
+   "to": "S12 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S12 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S12 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R8",
+   "output": "result",
+   "to": "S12 start",
+   "input": "image_3"
+  },
+  {
+   "from": "S13 start prompt",
+   "output": "prompt",
+   "to": "S13 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S13 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S13 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S14 start prompt",
+   "output": "prompt",
+   "to": "S14 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S14 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S14 end prompt",
+   "output": "prompt",
+   "to": "S14 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S14 start",
+   "output": "result",
+   "to": "S14 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S15 start prompt",
+   "output": "prompt",
+   "to": "S15 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S15 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R7",
+   "output": "result",
+   "to": "S15 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S16 start prompt",
+   "output": "prompt",
+   "to": "S16 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R7b",
+   "output": "result",
+   "to": "S16 start",
+   "input": "image_1"
+  },
+  {
+   "from": "S17 start prompt",
+   "output": "prompt",
+   "to": "S17 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S17 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S17 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S18 start prompt",
+   "output": "prompt",
+   "to": "S18 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S18 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R6",
+   "output": "result",
+   "to": "S18 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S18 end prompt",
+   "output": "prompt",
+   "to": "S18 end",
+   "input": "prompt"
+  },
+  {
+   "from": "S18 start",
+   "output": "result",
+   "to": "S18 end",
+   "input": "image_1"
+  },
+  {
+   "from": "S19 start prompt",
+   "output": "prompt",
+   "to": "S19 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S19 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S19 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S19 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R7",
+   "output": "result",
+   "to": "S19 start",
+   "input": "image_4"
+  },
+  {
+   "from": "S20 plate start prompt",
+   "output": "prompt",
+   "to": "S20 plate start",
+   "input": "prompt"
+  },
+  {
+   "from": "S20 start prompt",
+   "output": "prompt",
+   "to": "S20 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S20 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S20 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S21 start prompt",
+   "output": "prompt",
+   "to": "S21 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S21 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S21 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S22 start prompt",
+   "output": "prompt",
+   "to": "S22 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S22 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S22 start",
+   "input": "image_2"
+  },
+  {
+   "from": "S23 start prompt",
+   "output": "prompt",
+   "to": "S23 start",
+   "input": "prompt"
+  },
+  {
+   "from": "R1",
+   "output": "result",
+   "to": "S23 start",
+   "input": "image_1"
+  },
+  {
+   "from": "R2",
+   "output": "result",
+   "to": "S23 start",
+   "input": "image_2"
+  },
+  {
+   "from": "R3",
+   "output": "result",
+   "to": "S23 start",
+   "input": "image_3"
+  },
+  {
+   "from": "R7",
+   "output": "result",
+   "to": "S23 start",
+   "input": "image_4"
+  },
+  {
+   "from": "clip S01 prompt",
+   "output": "prompt",
+   "to": "clip S01",
+   "input": "prompt"
+  },
+  {
+   "from": "S01 start",
+   "output": "result",
+   "to": "clip S01",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S02 prompt",
+   "output": "prompt",
+   "to": "clip S02",
+   "input": "prompt"
+  },
+  {
+   "from": "S02 start",
+   "output": "result",
+   "to": "clip S02",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S03 prompt",
+   "output": "prompt",
+   "to": "clip S03",
+   "input": "prompt"
+  },
+  {
+   "from": "S03 start",
+   "output": "result",
+   "to": "clip S03",
+   "input": "first_frame"
+  },
+  {
+   "from": "S03 end",
+   "output": "result",
+   "to": "clip S03",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S04 prompt",
+   "output": "prompt",
+   "to": "clip S04",
+   "input": "prompt"
+  },
+  {
+   "from": "S04 start",
+   "output": "result",
+   "to": "clip S04",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S05 prompt",
+   "output": "prompt",
+   "to": "clip S05",
+   "input": "prompt"
+  },
+  {
+   "from": "S05 start",
+   "output": "result",
+   "to": "clip S05",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S06 prompt",
+   "output": "prompt",
+   "to": "clip S06",
+   "input": "prompt"
+  },
+  {
+   "from": "S06 start",
+   "output": "result",
+   "to": "clip S06",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S07 prompt",
+   "output": "prompt",
+   "to": "clip S07",
+   "input": "prompt"
+  },
+  {
+   "from": "S07 start",
+   "output": "result",
+   "to": "clip S07",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S08a prompt",
+   "output": "prompt",
+   "to": "clip S08a",
+   "input": "prompt"
+  },
+  {
+   "from": "S08a start",
+   "output": "result",
+   "to": "clip S08a",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S08b prompt",
+   "output": "prompt",
+   "to": "clip S08b",
+   "input": "prompt"
+  },
+  {
+   "from": "S08b start",
+   "output": "result",
+   "to": "clip S08b",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S09 prompt",
+   "output": "prompt",
+   "to": "clip S09",
+   "input": "prompt"
+  },
+  {
+   "from": "S09 start",
+   "output": "result",
+   "to": "clip S09",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S10 prompt",
+   "output": "prompt",
+   "to": "clip S10",
+   "input": "prompt"
+  },
+  {
+   "from": "S10 start",
+   "output": "result",
+   "to": "clip S10",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S11 prompt",
+   "output": "prompt",
+   "to": "clip S11",
+   "input": "prompt"
+  },
+  {
+   "from": "S11 start",
+   "output": "result",
+   "to": "clip S11",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S12 prompt",
+   "output": "prompt",
+   "to": "clip S12",
+   "input": "prompt"
+  },
+  {
+   "from": "S12 start",
+   "output": "result",
+   "to": "clip S12",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S13 prompt",
+   "output": "prompt",
+   "to": "clip S13",
+   "input": "prompt"
+  },
+  {
+   "from": "S13 start",
+   "output": "result",
+   "to": "clip S13",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S14 prompt",
+   "output": "prompt",
+   "to": "clip S14",
+   "input": "prompt"
+  },
+  {
+   "from": "S14 start",
+   "output": "result",
+   "to": "clip S14",
+   "input": "first_frame"
+  },
+  {
+   "from": "S14 end",
+   "output": "result",
+   "to": "clip S14",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S15 prompt",
+   "output": "prompt",
+   "to": "clip S15",
+   "input": "prompt"
+  },
+  {
+   "from": "S15 start",
+   "output": "result",
+   "to": "clip S15",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S16 prompt",
+   "output": "prompt",
+   "to": "clip S16",
+   "input": "prompt"
+  },
+  {
+   "from": "S16 start",
+   "output": "result",
+   "to": "clip S16",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S17 prompt",
+   "output": "prompt",
+   "to": "clip S17",
+   "input": "prompt"
+  },
+  {
+   "from": "S17 start",
+   "output": "result",
+   "to": "clip S17",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S18 prompt",
+   "output": "prompt",
+   "to": "clip S18",
+   "input": "prompt"
+  },
+  {
+   "from": "S18 start",
+   "output": "result",
+   "to": "clip S18",
+   "input": "first_frame"
+  },
+  {
+   "from": "S18 end",
+   "output": "result",
+   "to": "clip S18",
+   "input": "last_frame"
+  },
+  {
+   "from": "clip S19 prompt",
+   "output": "prompt",
+   "to": "clip S19",
+   "input": "prompt"
+  },
+  {
+   "from": "S19 start",
+   "output": "result",
+   "to": "clip S19",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S20 plate prompt",
+   "output": "prompt",
+   "to": "clip S20 plate",
+   "input": "prompt"
+  },
+  {
+   "from": "S20 plate start",
+   "output": "result",
+   "to": "clip S20 plate",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S20 prompt",
+   "output": "prompt",
+   "to": "clip S20",
+   "input": "prompt"
+  },
+  {
+   "from": "S20 start",
+   "output": "result",
+   "to": "clip S20",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S21 prompt",
+   "output": "prompt",
+   "to": "clip S21",
+   "input": "prompt"
+  },
+  {
+   "from": "S21 start",
+   "output": "result",
+   "to": "clip S21",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S22 prompt",
+   "output": "prompt",
+   "to": "clip S22",
+   "input": "prompt"
+  },
+  {
+   "from": "S22 start",
+   "output": "result",
+   "to": "clip S22",
+   "input": "first_frame"
+  },
+  {
+   "from": "clip S23 prompt",
+   "output": "prompt",
+   "to": "clip S23",
+   "input": "prompt"
+  },
+  {
+   "from": "S23 start",
+   "output": "result",
+   "to": "clip S23",
+   "input": "first_frame"
+  }
+ ]
+}

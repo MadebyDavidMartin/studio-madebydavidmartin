@@ -378,6 +378,12 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 #selected-video .btn-page-w:hover{background:#E8E3D9;color:#14100C}
 #selected-video .btn-page-k{background:#16130E;color:#fff}
 #selected-video .btn-page-k:hover{background:#000;color:#fff}
+#selected-video .wf-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,52px);align-items:center;background:#15181C;color:#F2F0EB;border-radius:18px;padding:clamp(22px,3.4vw,42px);margin:30px 0 18px}
+#selected-video .wf-panel h3{color:#fff;font-size:clamp(24px,2.6vw,32px);line-height:1.18;margin:0 0 12px;text-wrap:balance}#selected-video .wf-panel p{color:#D5D3CD;font-size:16.5px;line-height:1.6;margin:0 0 20px;max-width:52ch}
+#selected-video .wf-go{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;border-radius:999px;background:#fff;color:#15181C;font-weight:600;font-size:15px;text-decoration:none;transition:background .15s ease,transform .15s ease}#selected-video .wf-go:hover{background:#FFD27A}#selected-video .wf-go:active{transform:scale(.98)}#selected-video .wf-go:focus-visible{outline:3px solid #FFD27A;outline-offset:3px}
+#selected-video .wf-panel figure{margin:0}#selected-video .wf-panel svg{display:block;width:100%;height:auto}#selected-video .wf-panel svg path{fill:none;stroke:#8B95A3;stroke-width:1.6}#selected-video .wf-panel svg text{font:500 11.5px Montserrat,system-ui,sans-serif;fill:#15181C}#selected-video .wf-panel svg text.b{font-weight:700;font-size:12.5px}#selected-video .wf-panel figcaption{color:#AEB3BB;font-size:13.5px;margin-top:12px}
+#selected-video .wf-more{margin:0 0 34px;font-size:16px}#selected-video .wf-more a{color:inherit;text-decoration:underline}
+@media(max-width:820px){#selected-video .wf-panel{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){#selected-video .wf-panel svg text{display:none}#selected-video .wf-panel svg text.b{display:block;font-size:16px;letter-spacing:-.02em;transform:translate(-2px,10px)}}@media(prefers-reduced-motion:reduce){#selected-video .wf-go{transition:none}}
 </style>
 
 
@@ -386,91 +392,93 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 <section class="kwq-sec kwq-beige"><figure class="kwq"><blockquote>“Incredibly talented, great to work with, and exceptionally fast.”</blockquote><figcaption>Senior Executive · Technology Company</figcaption></figure></section>
 <section class="sec band-white" id="selected-video">
   <div class="sec-head"><div><span class="sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></svg></span><h2>Brand films, commercials and a thriller.</h2></div></div>
-  <p class="lede" style="max-width:700px">Selected work, from B2B brand films and product launches to cinematic spec trailers and a short film. Each piece was directed end to end: concept, script, every shot, sound and edit. The full archive, including the six-part cybersecurity series and the DJC catalogue, lives on the video page.</p>
+  <p class="lede" style="max-width:700px">Selected work, from B2B brand films and product launches to cinematic spec trailers and a short film. Each piece was directed end to end: concept, script, every shot, sound and edit. Every film below also has a production guide that maps the process as a node-based workflow for Figma Weave, so a team can reuse it.</p>
+  <div class="wf-panel"><div class="wf-txt"><h3>Made once, then repeatable.</h3><p>Open any production guide below and the finished film is laid out as a workflow: prompts, reference images, frames and clips, wired in the order they run. Swap a character or a product, rerun the steps that depend on it, and keep everything else.</p><a class="wf-go" href="guides/pactline-459-production-guide.html#figma-weave" target="_blank" rel="noopener">See the Pactline workflow</a></div><figure><svg viewBox="0 0 500 226" role="img" aria-label="Part of the Pactline workflow: two reference images feed two start frames, and each start frame feeds its clip"><path d="M140 61C166 61 158 39 184 39"/><path d="M140 165C166 165 158 39 184 39"/><path d="M140 61C166 61 158 187 184 187"/><path d="M250 62C250 100 250 126 250 164"/><path d="M316 39C342 39 334 39 360 39"/><path d="M316 187C342 187 334 187 360 187"/><rect x="8" y="38" width="132" height="46" rx="8" fill="#FFB48C"/><text x="19" y="57" class="b">R1 reference</text><text x="19" y="73">Maya, proposal lead</text><rect x="8" y="142" width="132" height="46" rx="8" fill="#FFB48C"/><text x="19" y="161" class="b">R4 reference</text><text x="19" y="177">The office</text><rect x="184" y="16" width="132" height="46" rx="8" fill="#FFD27A"/><text x="195" y="35" class="b">S1 start frame</text><text x="195" y="51">Buried in the bid</text><rect x="184" y="164" width="132" height="46" rx="8" fill="#FFD27A"/><text x="195" y="183" class="b">S2 start frame</text><text x="195" y="199">The deadline</text><rect x="360" y="16" width="132" height="46" rx="8" fill="#C8A8FF"/><text x="371" y="35" class="b">S1 clip</text><text x="371" y="51">6 seconds</text><rect x="360" y="164" width="132" height="46" rx="8" fill="#C8A8FF"/><text x="371" y="183" class="b">S2 clip</text><text x="371" y="199">6 seconds</text></svg><figcaption>Part of the Pactline workflow. The full one has 46 nodes.</figcaption></figure></div>
+  <p class="wf-more">The full archive, including the six-part cybersecurity series and the DJC catalogue, lives on the <a href="video.html">video page</a>.</p>
       <div class="show-grid">
 <div class="mini-prod">
       <span class="eyebrow">Brand film &middot; AI proposal software</span>
       <h3>Pactline.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/pactline/pactline-thumbnail.jpg" aria-label="Pactline, a 45-second spec brand film"><source src="video/pactline-459-brand-film.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/pactline-459-brand-film.mp4">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="pactline.html">Official Pactline page</a>
       <p>45 seconds. A spec brand film for Pactline, a fictional AI proposal platform: one bid team, one deadline, people in charge.</p>
-      <a class="guide-link" href="guides/pactline-459-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/pactline-459-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Flagship &middot; AI-directed product film</span>
       <h3>ORIVEX ARC-7.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="metadata" poster="img/thumbnails/orivex-thumbnail.jpg" aria-label="ORIVEX ARC-7, an AI-directed product film, 45 seconds"><source src="video/orivex-arc7.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/orivex-arc7.mp4">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="orivex.html">Official ORIVEX page</a>
       <p>45 seconds. A product film for a proof-of-concept seven-axis robotic arm, concept to finished film in a single working session.</p>
-      <a class="guide-link" href="guides/orivex-arc-7-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/orivex-arc-7-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Commercial &middot; Luxury automotive</span>
       <h3>SOLENTEI 369.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/solentei-thumbnail.jpg" aria-label="SOLENTEI 369: First Light, a 60-second spec commercial"><source src="video/solentei-first-light.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/solentei-first-light.mp4">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="solentei.html">Official SOLENTEI page</a>
       <p>First Light. A 60-second launch film for a proof-of-concept luxury electric grand tourer. 2.39:1.</p>
-      <a class="guide-link" href="guides/solentei-first-light-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/solentei-first-light-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Commercial &middot; Mobile carrier</span>
       <h3>flaminGO Mobile.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/flamingo-thumbnail.jpg" aria-label="flaminGO Mobile, Big-Carrier Bill, a 35-second spec commercial"><source src="video/flamingo.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/flamingo.mp4">Download the MP4</a>.</video></figure>
       <span class="pill-row"><a class="page-pill" href="flamingo.html">Official flaminGO page</a><a class="count-pill" href="flamingo.html">3 videos</a></span>
       <p>Big-Carrier Bill. 35 seconds. A phone-sized flamingo named Frankie talks Marcus out of a very long phone bill.</p>
-      <a class="guide-link" href="guides/flamingo-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/flamingo-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Brand film &middot; Women&rsquo;s clothing</span>
       <h3>SEAZN.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="metadata" poster="img/thumbnails/seazn-thumbnail.jpg" aria-label="SEAZN, Always in Season, a 20-second spec brand film"><source src="video/SZ_Seasons_20s_v4_web.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/SZ_Seasons_20s_v4_web.mp4">Download the MP4</a>.</video></figure>
       <span class="pill-row"><a class="page-pill" href="seazn.html">Official SEAZN page</a><a class="count-pill" href="seazn.html">3 videos</a></span>
       <p>20 seconds. Always in Season. One woman walks through all four seasons, one look per season, and the flower in the logo changes shape with her. The 15-second and 7-second cuts are on the project page.</p>
-      <a class="guide-link" href="guides/seazn-2026-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/seazn-2026-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Short film &middot; Psychological thriller</span>
       <h3>OCCUPIED.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="metadata" poster="img/thumbnails/occupied-thumbnail.jpg" aria-label="OCCUPIED, a short film, 1 minute 58 seconds"><source src="video/occupied-v7.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/occupied-v7.mp4">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="occupied.html">Official OCCUPIED page</a>
       <p>1:58. A college student keeps dreaming he opens his dorm door and finds himself already at his desk.</p>
-      <a class="guide-link" href="guides/occupied-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/occupied-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Teaser trailer &middot; Roman epic</span>
       <h3>COLOSSI.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/colossi-thumbnail.jpg" aria-label="COLOSSI, a 53-second spec teaser trailer"><source src="video/colossi-trailer-2026.mp4?v=38" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/colossi-trailer-2026.mp4?v=38">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="colossi.html">Official COLOSSI page</a>
       <p>53 seconds. A spec teaser trailer for a fictional epic. Ancient stone gods wake across a Roman empire at the same dawn.</p>
-      <a class="guide-link" href="guides/colossi-2026-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/colossi-2026-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Testimonial &middot; Music app</span>
       <h3>11:11 Sound Club.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/already-playing/poster-sound-club-unified-linkedin.jpg?v=4" aria-label="SOUND CLUB UNIFIED, a 44 second photoreal spec testimonial for 11:11 Sound Club, a fictional music app"><source src="video/same-second-11-11-sound-club.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/same-second-11-11-sound-club.mp4">Download the MP4</a>.</video></figure>
       <span class="pill-row"><a class="page-pill" href="already-playing.html">Official 11:11 Sound Club page</a><a class="count-pill" href="already-playing.html">2 videos</a></span>
       <p>44 seconds. Kai takes one earbud out in a supermarket and hears his song on the store speakers at the exact same second. In sync with your world.</p>
-      <a class="guide-link" href="guides/already-playing-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/already-playing-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Commercial &middot; Cherry cola</span>
       <h3>Fizzy Pop! 2026.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="metadata" poster="img/thumbnails/fizzypop-2026-thumbnail.jpg" aria-label="Fizzy Pop Cherry Cola, the 2026 remake, a 30-second spec commercial"><source src="video/fizzypop-2026.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/fizzypop-2026.mp4">Download the MP4</a>.</video></figure>
       <span class="pill-row"><a class="page-pill" href="fizzypop.html">Official Fizzy Pop! page</a><a class="count-pill" href="fizzypop.html">5 videos</a></span>
       <p>30 seconds. The 2026 remake. The 1976 original, rebuilt fifty years later: same cherry cola, new streets, new cast, and the jingle recorded again.</p>
-      <a class="guide-link" href="guides/fizzypop-2026-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/fizzypop-2026-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Spec commercial &middot; Sparkling water</span>
       <h3>SKYLET Sparkling Water.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="metadata" poster="img/thumbnails/skylet-thumbnail.jpg" aria-label="SKYLET Sparkling Water, Feel the Lift, the 30-second song version"><source src="video/SKY_Lift_v8_song_web.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/SKY_Lift_v8_song_web.mp4">Download the MP4</a>.</video></figure>
       <span class="pill-row"><a class="page-pill" href="skylet.html">Official SKYLET page</a><a class="count-pill" href="skylet.html">3 videos</a></span>
       <p>30 seconds. Feel the Lift. The song version: a sparkling water commercial carried by an original song. The voiceover and Japanese versions are on the project page.</p>
-      <a class="guide-link" href="guides/skylet-2026-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/skylet-2026-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Commercial &middot; Japanese TV &middot; Batteries</span>
       <h3>TSUZUKU <span lang="ja">「四季」</span>.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/tsuzuku-thumbnail.jpg" aria-label="TSUZUKU Four Seasons, a 30-second Japanese spec commercial"><source src="video/TSZ_FourSeasons_v2_web.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/TSZ_FourSeasons_v2_web.mp4">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="tsuzuku.html">Official TSUZUKU page</a>
       <p>30 seconds. Four Seasons. A capybara, a toy train and four seasons in a spec spot for a fictional Japanese battery brand, made to pass as a real Japanese TV commercial.</p>
-      <a class="guide-link" href="guides/tsuzuku-2026-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/tsuzuku-2026-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Brand film &middot; Cherry cream soda</span>
       <h3>Fizzy Pop! The Last Bottle.</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="metadata" poster="img/thumbnails/fizzypop-last-bottle-thumbnail.jpg?v=2" aria-label="Fizzy Pop! The Last Bottle, a 66-second spec brand film"><source src="video/fizzy-pop-the-last-bottle.mp4" type="video/mp4"><track kind="captions" src="video/fizzy-pop-the-last-bottle.en.vtt" srclang="en" label="English">Your browser can&rsquo;t play this video. <a href="video/fizzy-pop-the-last-bottle.mp4">Download the MP4</a>.</video></figure>
       <span class="pill-row"><a class="page-pill" href="fizzypop.html">Official Fizzy Pop! page</a><a class="count-pill" href="fizzypop.html">5 videos</a></span>
       <p>66 seconds. The Last Bottle. A boy is a dime short in 1976. Fifty years later, he comes back to pay.</p>
-      <a class="guide-link" href="guides/fizzypop-last-bottle-production-guide.html" target="_blank" rel="noopener">View Production Guide</a>
+      <a class="guide-link" href="guides/fizzypop-last-bottle-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 </div>
   
