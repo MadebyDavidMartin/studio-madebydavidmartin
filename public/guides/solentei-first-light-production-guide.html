@@ -152,7 +152,6 @@ td.t{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowra
   </div>
   <div class="meta">
     <p class="logline">An electric car makes almost no sound, so the sound of the world becomes the product. One driver, one coastal mountain road, the last hour before dawn. Move beyond the noise.</p>
-    <p class="note">Status 19 Oct 2026: all stills, clips, vertical clips and key visuals are finished. Voiceover recorded (AUR_VO_ALL_v1). Next: music and sound effects, then Claude assembles v1.</p>
     <div class="chips"><span class="chip b">60 s hero</span><span class="chip">15 s cutdown</span><span class="chip">15 s vertical</span><span class="chip">Key visual</span><span class="chip">2.39:1 inside 16:9 · 24 fps · 1080p</span><span class="chip">Stills: Nano Banana Pro</span><span class="chip">Video: Omni Flash 1.1</span><span class="chip">Speechify</span><span class="chip">Suno Pro</span><span class="chip">File prefix AUR_</span></div>
   </div>
 </header><!--weave--><div class="fwb" style='--fa:#C9CED4;--fb:#121820;--fp:#18202A;--fi:#F2EEE6;--fm:#93A0AD;--fl:#26313D;--fh:"Marcellus","Optima",serif;--fo:#0B0F14'><div><b>This film is also a repeatable workflow</b><span>Every step is mapped as a node for Figma Weave, so a team can swap one part and rerun only what changes. 86 nodes, 98 connections.</span></div><a class="go" href="#figma-weave" data-fw>See the workflow</a></div><!--/weave-->
@@ -181,7 +180,7 @@ td.t{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowra
 
 <section id="brand">
   <h2>Brand and car</h2>
-  <p class="lead">SOLENTEI 369 (so-LEN-tay, three six nine) is a proof-of-concept ultra-premium electric marque. Philosophy: harmony, energy, completeness. Renamed from Eastmere on 19 Oct 2026; file names keep the AUR_ prefix and nothing generated needs to change, because no shot shows a badge.</p>
+  <p class="lead">SOLENTEI 369 (so-LEN-tay, three six nine) is a proof-of-concept ultra-premium electric marque. Philosophy: harmony, energy, completeness. File names use the prefix AUR_, and no shot shows a badge.</p>
   <div class="grid2">
     <div class="panel"><h3>The car, rule by rule</h3>
       <div class="tablewrap" style="border:none;margin-top:8px"><table style="min-width:0"><tbody>
@@ -350,7 +349,7 @@ td.t{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowra
 
 <section id="files">
   <h2>Folder and naming</h2>
-  <p class="lead">Save into Videos\Aurenne First Light. Strict names let Claude assemble automatically; Flow's added timestamps are fine.</p>
+  <p class="lead">Save into Videos\SOLENTEI First Light. Strict names let Claude assemble automatically; Flow's added timestamps are fine.</p>
   <div class="tablewrap"><table>
     <thead><tr><th>Folder</th><th>What goes in</th><th>Names</th></tr></thead>
     <tbody>
@@ -403,7 +402,7 @@ function fill(s){return s.replace(/\[(\w+)\]/g,(m,k)=>B[k]||m)}
 
 const PHASES = [
  {id:'p1',t:'Set up',d:'',items:[
-  ['d','Create Videos\\Aurenne First Light with refs, frames, clips, clips\\vertical, audio\\vo, audio\\music, audio\\sfx, overlays, renders, site'],
+  ['d','Create Videos\\SOLENTEI First Light with refs, frames, clips, clips\\vertical, audio\\vo, audio\\music, audio\\sfx, overlays, renders, site'],
   ['d','Read the concept and shot list; flag anything to change before generating']]},
  {id:'p2',t:'Hero car',d:'R1',items:[
   ['d','Generate R1 in Nano Banana Pro (3 or 4 variants)'],
@@ -442,9 +441,9 @@ const PHASES = [
 ];
 
 const REFS = [
- {id:'R1',file:'AUR_R1_hero.png',name:'AURENNE_ONE_HERO',attach:'nothing',why:'The car of the film. Every shot that shows the car attaches it. Generate until the shape is clean and specific; this is the one image everything else depends on.',
+ {id:'R1',file:'AUR_R1_hero.png',name:'SOLENTEI_369_HERO',attach:'nothing',why:'The car of the film. Every shot that shows the car attaches it. Generate until the shape is clean and specific; this is the one image everything else depends on.',
   img:'[CAR] Three-quarter front view from a low camera at headlight height, the car parked on a dark wet asphalt road at deep blue pre-dawn, the warm-white front light bar glowing, soft mist in a cedar forest behind, the whole car in frame with space around it. [STYLE]'},
- {id:'R2',file:'AUR_R2_rear.png',name:'AURENNE_ONE_REAR',attach:'AUR_R1_hero',why:'Locks the tail and the amber light bar for S06.',
+ {id:'R2',file:'AUR_R2_rear.png',name:'SOLENTEI_369_REAR',attach:'AUR_R1_hero',why:'Locks the tail and the amber light bar for S06.',
   img:'Exactly the car shown in the attached reference. [CAR] Three-quarter rear view from a low camera, the deep-amber rear light bar glowing, parked on a dark wet asphalt road at deep blue pre-dawn, soft mist in a cedar forest behind, the whole car in frame. [STYLE]'},
  {id:'R3',file:'AUR_R3_driver.png',name:'DRIVER_ONE_REF',attach:'nothing',why:'Locks her coat, sweater, ring and hair. She is only seen in fragments, but they must all be the same woman.',
   img:'Portrait of [DRIVER], seated, looking calmly slightly off camera, soft cool pre-dawn window light from the left, plain dark background. [STYLE]'},

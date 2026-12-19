@@ -63,7 +63,7 @@ def scripted(pg,slug):
         return p
     if slug=='solentei-first-light':
         d=pg.evaluate("({R:REFS.map(r=>({...r,img:fill(r.img)})),S:SHOTS.map(r=>({...r,img:fill(r.img)})),V:VERT.map(r=>({...r,img:fill(r.img)}))})")
-        nm={'AURENNE_ONE_HERO':'The car, hero view','AURENNE_ONE_REAR':'The car, rear view','DRIVER_ONE_REF':'The driver','INTERIOR_REF':'The cabin','LOC_HOUSE':'The cedar house','LOC_ROAD':'The cliff road','LOC_LOOKOUT':'The lookout'}
+        nm={'SOLENTEI_369_HERO':'The car, hero view','SOLENTEI_369_REAR':'The car, rear view','DRIVER_ONE_REF':'The driver','INTERIOR_REF':'The cabin','LOC_HOUSE':'The cedar house','LOC_ROAD':'The cliff road','LOC_LOOKOUT':'The lookout'}
         F=lambda a:[p.ref(x.strip()+'.png') for x in a.split(',') if x.strip()!='nothing']
         for r in d['R']: p.image(r['id'],nm[r['name']],r['img'],F(r['attach']),r['file'],'ref')
         for s in d['S']+d['V']:
