@@ -1,2 +1,5 @@
 .wrangler/
 node_modules/
+
+# Weave board files are kept private
+source/weave/boards/

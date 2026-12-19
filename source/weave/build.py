@@ -124,7 +124,7 @@ def make(p):
     order=[[n['id'] for n in N.values() if n['lev']==l and n['k'] not in('file','clip')] for l in range(L+1)]; order=[o for o in order if o]+[[n['id'] for n in N.values() if n['k']=='clip']]
     bf=dict(project=NAME[g],purpose='Board plan for Figma Weave, mapped from the production guide. Node and input names follow the guide; match them to the node types Weave offers when building.',status='Mapped from the guide. Not yet run in Weave.',counts=dict(nodes=nodes,connections=wires),run_order=order,nodes=J,connections=E)
     if fl: bf['note']='This guide does not publish its prompts, so the prompt nodes are empty and ready to fill.'
-    os.makedirs(G+'weave',exist_ok=True); json.dump(bf,open(G+f'weave/{g}-weave-board.json','w'),ensure_ascii=False,indent=1)
+    os.makedirs('boards',exist_ok=True); json.dump(bf,open(f'boards/{g}-weave-board.json','w'),ensure_ascii=False,indent=1)
     # page
     sk=SKIN.get(g,SKIN['default']) or '--fa:var(--acc2,#C8102E);--fb:transparent;--fp:transparent;--fi:inherit;--fm:inherit;--fl:currentColor'
     if g=='fizzypop-2026': sk=FZ
@@ -160,6 +160,8 @@ def make(p):
 <h3>Run order</h3><ol class="st">{''.join(f"<li>{s}</li>" for s in st)}</ol>
 <h3>Creating a new version</h3><p>Replace one input with {lo}, then rerun the steps that depend on it. The remaining images and clips stay as approved.</p><div class="fwt"><table><tr><th>Input</th><th>What it is</th><th>What runs again</th></tr>{sw}</table></div>
 <details><summary>Every node and what connects to it</summary><div class="fwt"><table><tr><th>Node</th><th>Title</th><th>Inputs</th><th>Setting</th></tr>{wt}</table></div></details>
+<h3>Building the board</h3><p>This workflow can be exported as a structured file that lists every node, {"setting" if fl else "prompt, setting"} and connection. It is designed so that Claude, or another AI assistant with access to Figma Weave, can read the file, create the nodes and connect them in the right order. A team can also build the board by hand from the tables above.</p>
+<p>Once the board is built, check it against the node and connection counts in this section. Then run it one stage at a time and approve the references, frames and clips before moving on.</p>
 </section>'''
     js='''<script>(()=>{const D=%s,r=document.getElementById('figma-weave'),s=r.querySelector('svg'),o=r.querySelector('.fwo'),o0=o.innerHTML;let cur='';
 const up=k=>{const z=new Set();(function f(x){s.querySelectorAll('.wr').forEach(w=>{if(w.dataset.b===x&&!z.has(w.dataset.a)){z.add(w.dataset.a);f(w.dataset.a)}})})(k);return z};
