@@ -368,6 +368,10 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 
 .show-grid .mini-prod p{flex:1}
 .show-grid .mini-prod .guide-link{align-self:flex-start}
+.show-grid .mini-prod.is-latest{position:relative}
+.latest-badge{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;background:#D85F23;color:#fff;font:700 12px/1 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px 8px 12px;border-radius:999px;margin:0 0 12px;box-shadow:0 6px 16px rgba(216,95,35,.35)}
+.latest-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
+
 .page-pill{display:inline-block;vertical-align:middle;margin-left:14px;padding:9px 18px;border-radius:999px;background:#C15334;color:#fff;font:600 14px/1.2 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap;transform:translateY(-4px)}
 .page-pill:hover{background:#9C3D22;color:#fff}
 .guide-link{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:999px;border:1.5px solid #C15334;color:#9C3D22;background:transparent;font:600 13.5px/1.2 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap}
@@ -406,6 +410,14 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
   <div class="wf-panel"><div class="wf-txt"><h3>Production guides with reusable workflows</h3><p>Each guide documents how the film was made, then maps the process as a node-based workflow showing how the prompts, reference images, frames and clips connect. To make a new version, a team can replace a character or product and rerun only the steps that use it.</p><a class="wf-go" href="guides/pactline-459-production-guide.html#figma-weave" target="_blank" rel="noopener">View the Pactline workflow</a></div><figure><svg viewBox="0 0 500 226" role="img" aria-label="Part of the Pactline workflow: two reference images feed two start frames, and each start frame feeds its clip"><path d="M140 61C166 61 158 39 184 39"/><path d="M140 165C166 165 158 39 184 39"/><path d="M140 61C166 61 158 187 184 187"/><path d="M250 62C250 100 250 126 250 164"/><path d="M316 39C342 39 334 39 360 39"/><path d="M316 187C342 187 334 187 360 187"/><rect x="8" y="38" width="132" height="46" rx="8" fill="#FFB48C"/><text x="19" y="57" class="b">R1 reference</text><text x="19" y="73">Maya, proposal lead</text><rect x="8" y="142" width="132" height="46" rx="8" fill="#FFB48C"/><text x="19" y="161" class="b">R4 reference</text><text x="19" y="177">The office</text><rect x="184" y="16" width="132" height="46" rx="8" fill="#FFD27A"/><text x="195" y="35" class="b">S1 start frame</text><text x="195" y="51">Buried in the bid</text><rect x="184" y="164" width="132" height="46" rx="8" fill="#FFD27A"/><text x="195" y="183" class="b">S2 start frame</text><text x="195" y="199">The deadline</text><rect x="360" y="16" width="132" height="46" rx="8" fill="#C8A8FF"/><text x="371" y="35" class="b">S1 clip</text><text x="371" y="51">6 seconds</text><rect x="360" y="164" width="132" height="46" rx="8" fill="#C8A8FF"/><text x="371" y="183" class="b">S2 clip</text><text x="371" y="199">6 seconds</text></svg><figcaption>Part of the Pactline workflow, which has 46 nodes in total.</figcaption></figure></div>
   <p class="wf-more">The full archive, including the six-part cybersecurity series and the DJC catalogue, is on the <a href="video.html">video page</a>.</p>
       <div class="show-grid">
+<div class="mini-prod is-latest">
+      <span class="latest-badge">New &middot; Latest film</span>
+      <span class="eyebrow">Concept commercial &middot; Credit card</span>
+      <h3>Halden Credit</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/halden-thumbnail.jpg" aria-label="There's a Gift Shop, a 30-second concept commercial for Halden Credit"><source src="video/halden-theres-a-gift-shop.mp4" type="video/mp4"><track kind="captions" src="video/halden-theres-a-gift-shop.en.vtt" srclang="en" label="English">Your browser can&rsquo;t play this video. <a href="video/halden-theres-a-gift-shop.mp4">Download the MP4</a>.</video></figure>
+      <a class="page-pill" href="halden.html">Official Halden page</a>
+      <p>30 seconds. There&rsquo;s a Gift Shop. A koala wakes up, realises he is in a zoo, and uses his new credit card to leave. A commercial for a fictional credit card.</p>
+      <a class="guide-link" href="guides/halden-gift-shop-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
+    </div>
 <div class="mini-prod">
       <span class="eyebrow">Brand film &middot; AI proposal software</span>
       <h3>Pactline</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/pactline/pactline-thumbnail.jpg" aria-label="Pactline, a 45-second spec brand film"><source src="video/pactline-459-brand-film.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/pactline-459-brand-film.mp4">Download the MP4</a>.</video></figure>
@@ -440,13 +452,6 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
       <span class="pill-row"><a class="page-pill" href="seazn.html">Official SEAZN page</a><a class="count-pill" href="seazn.html">3 videos</a></span>
       <p>20 seconds. Always in Season. One woman walks through all four seasons, one look per season, and the flower in the logo changes shape with her. The 15-second and 7-second cuts are on the project page.</p>
       <a class="guide-link" href="guides/seazn-2026-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
-    </div>
-<div class="mini-prod">
-      <span class="eyebrow">Concept commercial &middot; Credit card</span>
-      <h3>Halden Credit</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/halden-thumbnail.jpg" aria-label="There's a Gift Shop, a 30-second concept commercial for Halden Credit"><source src="video/halden-theres-a-gift-shop.mp4" type="video/mp4"><track kind="captions" src="video/halden-theres-a-gift-shop.en.vtt" srclang="en" label="English">Your browser can&rsquo;t play this video. <a href="video/halden-theres-a-gift-shop.mp4">Download the MP4</a>.</video></figure>
-      <a class="page-pill" href="halden.html">Official Halden page</a>
-      <p>30 seconds. There&rsquo;s a Gift Shop. A koala wakes up, realises he is in a zoo, and uses his new credit card to leave. A commercial for a fictional credit card.</p>
-      <a class="guide-link" href="guides/halden-gift-shop-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
     </div>
 <div class="mini-prod">
       <span class="eyebrow">Short film &middot; Psychological thriller</span>
