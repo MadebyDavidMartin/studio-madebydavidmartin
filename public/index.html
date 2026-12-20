@@ -368,8 +368,8 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 
 .show-grid .mini-prod p{flex:1}
 .show-grid .mini-prod .guide-link{align-self:flex-start}
-.show-grid .mini-prod.is-latest{position:relative}
-.latest-badge{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;background:#D85F23;color:#fff;font:700 12px/1 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px 8px 12px;border-radius:999px;margin:0 0 12px;box-shadow:0 6px 16px rgba(216,95,35,.35)}
+.show-grid .mini-prod.is-latest .feature-vid{position:relative}
+.latest-badge{position:absolute;top:14px;left:14px;z-index:3;display:inline-flex;align-items:center;gap:7px;background:#D85F23;color:#fff;font:700 12px/1 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px 8px 12px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.35)}
 .latest-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
 
 .page-pill{display:inline-block;vertical-align:middle;margin-left:14px;padding:9px 18px;border-radius:999px;background:#C15334;color:#fff;font:600 14px/1.2 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap;transform:translateY(-4px)}
@@ -411,9 +411,8 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
   <p class="wf-more">The full archive, including the six-part cybersecurity series and the DJC catalogue, is on the <a href="video.html">video page</a>.</p>
       <div class="show-grid">
 <div class="mini-prod is-latest">
-      <span class="latest-badge">New &middot; Latest film</span>
       <span class="eyebrow">Concept commercial &middot; Credit card</span>
-      <h3>Halden Credit</h3><figure class="feature-vid"><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/halden-thumbnail.jpg" aria-label="There's a Gift Shop, a 30-second concept commercial for Halden Credit"><source src="video/halden-theres-a-gift-shop.mp4" type="video/mp4"><track kind="captions" src="video/halden-theres-a-gift-shop.en.vtt" srclang="en" label="English">Your browser can&rsquo;t play this video. <a href="video/halden-theres-a-gift-shop.mp4">Download the MP4</a>.</video></figure>
+      <h3>Halden Credit</h3><figure class="feature-vid"><span class="latest-badge">New &middot; Latest film</span><video controlsList="nodownload" controls playsinline preload="none" poster="img/thumbnails/halden-thumbnail.jpg" aria-label="There's a Gift Shop, a 30-second concept commercial for Halden Credit"><source src="video/halden-theres-a-gift-shop.mp4" type="video/mp4"><track kind="captions" src="video/halden-theres-a-gift-shop.en.vtt" srclang="en" label="English">Your browser can&rsquo;t play this video. <a href="video/halden-theres-a-gift-shop.mp4">Download the MP4</a>.</video></figure>
       <a class="page-pill" href="halden.html">Official Halden page</a>
       <p>30 seconds. There&rsquo;s a Gift Shop. A koala wakes up, realises he is in a zoo, and uses his new credit card to leave. A commercial for a fictional credit card.</p>
       <a class="guide-link" href="guides/halden-gift-shop-production-guide.html" target="_blank" rel="noopener">Production guide + workflow</a>
