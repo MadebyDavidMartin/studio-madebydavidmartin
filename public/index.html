@@ -310,6 +310,11 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 .cine-hero .demo-reel{border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5),0 4px 18px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14)}
 @media(min-width:901px){.cine-hero{gap:clamp(36px,4.5vw,72px);padding:clamp(12px,2vw,28px) 0}.cine-hero .cine-title{font-size:clamp(42px,4vw,64px)}}
 @media(max-width:900px){.cine-hero{gap:28px}.cine-hero .cine-lede{max-width:38ch}}
+.cine::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,8,.72) 0%,rgba(5,5,8,.45) 42%,rgba(5,5,8,.08) 72%,rgba(5,5,8,.25) 100%);pointer-events:none}
+.cine-in{position:relative;z-index:2}
+.cine-hero .cine-lede{border-left:3px solid #D85F23;padding-left:16px;margin-top:26px}
+@media(min-width:901px){.cine-hero{padding:clamp(20px,3vw,44px) 0 clamp(28px,4vw,56px)}}
+@media(max-width:900px){.cine::after{background:linear-gradient(180deg,rgba(5,5,8,.55),rgba(5,5,8,.35) 55%,rgba(5,5,8,.6))}}
 </style>
         
       </div>
