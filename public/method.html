@@ -31,7 +31,8 @@
 .mk ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .mk li{font-size:13.5px;border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--muted)}
 
-.slate-in.ph-hero{grid-template-columns:minmax(0,1fr)}
+.slate-in.ph-hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+@media(max-width:900px){.slate-in.ph-hero{grid-template-columns:minmax(0,1fr)}}
 .ph-hero .lede{max-width:62ch}
 /* ===== Method hero chair (Oct 2026, static) ===== */
 .chair-wrap{position:relative;width:min(100%,430px);margin:44px auto 0}
@@ -74,6 +75,11 @@ main section.cta-band-white .btn-primary{background:#fff;color:#121619}
 .mk p{margin:0;max-width:640px}
 .mk ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .mk li{font-size:13.5px;border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--muted)}
+.method-eliza{margin:0;min-width:0;position:relative;z-index:2}
+.method-eliza-frame{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 70px rgba(0,0,0,.5),0 4px 18px rgba(0,0,0,.35);background:#000}
+.method-eliza video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.method-eliza figcaption{margin-top:11px;padding:0 6px;color:rgba(255,255,255,.85);font-size:14px;line-height:1.45}
+@media(max-width:900px){.method-eliza{width:100%}}
 </style>
 
 <section class="band slate has-banner banner-method">
@@ -84,6 +90,10 @@ main section.cta-band-white .btn-primary{background:#fff;color:#121619}
       <p class="lede">A method for directing AI in film, code, documents, campaigns and workflows.</p>
       <p class="lede">AI now does a large share of the production in many kinds of work. Someone still has to set the intent, choose the tools, write the brief, review the results and decide what is released. I call that the director’s job. AI is the crew. The director is still the director.</p>
     </div>
+    <figure class="method-eliza ph-visual">
+      <div class="method-eliza-frame"><video controlsList="nodownload" controls playsinline preload="none" poster="img/eliza-effect-poster.jpg" width="1920" height="1080" aria-label="The ELIZA Effect, 2 minutes 31 seconds: why good AI prompts still produce bad results"><source src="video/eliza-effect.mp4" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/eliza-effect.mp4">Download the film (MP4, 2:31)</a>.</video></div>
+      <figcaption>The ELIZA Effect &middot; Why good AI prompts still produce bad results &middot; 2:31</figcaption>
+    </figure>
     <dl class="credits ph-credits">
       <div><dt>What it is</dt><dd>An analogy for directing AI in any kind of work</dd></div>
       <div><dt>Built from</dt><dd>Directing film and video at catalogue scale, and building AI systems inside a technology company</dd></div>
