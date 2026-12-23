@@ -304,7 +304,7 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
         <h1 class="cine-title"><em>Creative <span class="mob-br">direction</span></em> for brands, <span class="mob-br">training,</span> campaigns <span class="mob-br">and film.</span></h1>
         <p class="cine-lede" style="margin-top:20px">Commercial production, brand systems, content programs, and AI workflows.</p><style>@media(max-width:900px){.cine-title .mob-br{display:block}}</style><style>
 /* Hero polish Dec 2026 */
-.cine-hero{align-items:center}
+.cine-hero{align-items:start}
 .cine-hero .cine-title{line-height:1.04;letter-spacing:-.02em;margin:0}
 .cine-hero .cine-lede{font-size:clamp(16px,1.35vw,19px);line-height:1.55;color:rgba(242,238,230,.92);max-width:34ch}
 .cine-hero .demo-reel{border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5),0 4px 18px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14)}
@@ -318,7 +318,7 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 /* Hero buttons (Dec 2026) */
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.cine-hero .hero-btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:7px;margin-left:19px}
+.cine-hero .hero-btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;margin-left:0;justify-content:flex-start}
 .cine-hero .hero-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border-radius:10px;color:#fff;font:700 14px/1.2 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap;transition:background .15s ease,transform .15s ease}
 .cine-hero .sw-hero-btn{background:#D85F23;box-shadow:0 10px 28px rgba(216,95,35,.35)}
 .cine-hero .sw-hero-btn:hover{background:#B74A16;color:#fff}
@@ -327,11 +327,10 @@ html{scroll-behavior:smooth}
 .cine-hero .hero-btn:active{transform:scale(.98)}
 .cine-hero .hero-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(min-width:901px){.cine-hero .hero-btn-row{flex-wrap:nowrap;width:max-content;max-width:calc(100vw - 48px)}}
-@media(max-width:900px){.cine-hero .hero-btn-row{margin-top:1px}.cine-hero .hero-btn{font-size:14.5px}}
+@media(max-width:900px){.cine-hero .hero-btn-row{margin-top:16px}.cine-hero .hero-btn{font-size:14.5px}}
 @media(prefers-reduced-motion:reduce){.cine-hero .hero-btn{transition:none}}
 #selected-work-films,#node-workflows{scroll-margin-top:96px}
 </style>
-        <div class="hero-btn-row"><a class="hero-btn sw-hero-btn" href="#selected-work-films">Selected Work</a><a class="hero-btn hero-btn-secondary" href="raw-to-final.html">Raw to Final Explainer</a></div>
       </div>
       <div class="cine-visual hero-latest">
         <div class="demo-reel" id="demo-reel">
@@ -339,6 +338,7 @@ html{scroll-behavior:smooth}
           <div class="demo-reel-cap">
           </div>
         </div>
+        <div class="hero-btn-row"><a class="hero-btn sw-hero-btn" href="#selected-work-films">Selected Work</a><a class="hero-btn hero-btn-secondary" href="raw-to-final.html">Raw to Final Explainer</a></div>
       </div>
     </div>
   </div>
