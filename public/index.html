@@ -315,8 +315,17 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 .cine-hero .cine-lede{border-left:3px solid #D85F23;padding-left:16px;margin-top:26px}
 @media(min-width:901px){.cine-hero{padding:clamp(20px,3vw,44px) 0 clamp(28px,4vw,56px)}}
 @media(max-width:900px){.cine::after{background:linear-gradient(180deg,rgba(5,5,8,.55),rgba(5,5,8,.35) 55%,rgba(5,5,8,.6))}}
+/* Selected Work hero button (Dec 2026) */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.cine-hero .sw-hero-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:28px;padding:13px 28px;border-radius:999px;background:#D85F23;color:#fff;font:700 15.5px/1.2 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;box-shadow:0 10px 28px rgba(216,95,35,.35);transition:background .15s ease,transform .15s ease}
+.cine-hero .sw-hero-btn:hover{background:#B74A16;color:#fff}
+.cine-hero .sw-hero-btn:active{transform:scale(.98)}
+.cine-hero .sw-hero-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.cine-hero .sw-hero-btn{transition:none}}
+#selected-work-films{scroll-margin-top:96px}
 </style>
-        
+        <a class="sw-hero-btn" href="#selected-work-films">Selected Work</a>
       </div>
       <div class="cine-visual hero-latest">
         <div class="demo-reel" id="demo-reel">
@@ -420,7 +429,7 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 @media(prefers-reduced-motion:reduce){#selected-video .rtf-go{transition:none}}
 </style>
 <div class="rtf-home"><div><p class="rtf-k">Before and after</p><h3>Raw to Final: 15 shot corrections from six films</h3><p>Raw AI takes, the problem in each one, and the finished shot. Two minutes twenty seconds on the eye, the judgment and the corrections behind the films below.</p><a class="rtf-go" href="raw-to-final.html">Watch Raw to Final</a></div><figure><a href="raw-to-final.html" aria-label="Watch Raw to Final, 15 shot corrections from six films"><img src="img/thumbnails/raw-to-final-thumbnail.jpg" alt="Raw to Final: 15 shot corrections from six films, Skylet bottle split raw blue and final clear" width="1280" height="720" loading="lazy"></a><figcaption>Raw to Final &middot; 2:20 &middot; Callisto&rsquo;s, Tsuzuku, Fizzy Pop!, SKYLET, 11:11 Sound Club and OCCUPIED</figcaption></figure></div>
-  <div class="sec-head"><div><h2>Selected Work</h2></div></div>
+  <div class="sec-head" id="selected-work-films"><div><h2>Selected Work</h2></div></div>
   <p class="lede" style="max-width:700px">Brand films, training, product launches, commercials, a trailer and a short film. I directed each one from concept and script through to sound and final edit. Each film has a production guide, and each guide includes a node-based workflow plan for Figma Weave.</p>
 <div class="show-grid">
 <div class="mini-prod is-latest">
