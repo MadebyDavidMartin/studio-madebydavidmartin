@@ -1312,3 +1312,10 @@ main .band.slate.has-banner.banner-about::after{background-image:url(/img/hero-a
 
 /* Phone: let the "At a glance" pills wrap instead of cutting off (16 Dec 2026) */
 @media (max-width:560px){main ul.pjump-tags li{white-space:normal;line-height:1.3;border-radius:18px;display:grid;place-items:center}main ul.pjump-tags li::before{display:none}}
+
+/* Film dropdown toggle matches header nav items */
+.site-head .dd-btn{font-weight:600;font-size:14px;letter-spacing:.01em;padding:8px 8px}
+.site-head .dd-btn:hover,.site-head .dd.open .dd-btn{color:#8F351E;background:#F8E7DC}
+@media (min-width:1000px) and (max-width:1279px){.site-head .dd-btn{font-size:13.5px;padding:8px 6px}}
+@media (min-width:1000px) and (max-width:1099px){.site-head .dd-btn{font-size:13px;padding:8px 5px}}
+@media (max-width:999px){.site-head .dd-btn{font-size:16px;padding:12px 10px}}
