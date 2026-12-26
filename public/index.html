@@ -315,21 +315,8 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 .cine-hero .cine-lede{border-left:3px solid #D85F23;padding-left:16px;margin-top:26px}
 @media(min-width:901px){.cine-hero{padding:clamp(20px,3vw,44px) 0 clamp(28px,4vw,56px)}}
 @media(max-width:900px){.cine::after{background:linear-gradient(180deg,rgba(5,5,8,.55),rgba(5,5,8,.35) 55%,rgba(5,5,8,.6))}}
-/* Hero jump buttons (Dec 2026): moved below the hero into the white band above Raw to Final */
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.hero-jump{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:clamp(6px,1.5vw,18px) 0 clamp(30px,4vw,44px)}
-.hero-jump .hero-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:16px 30px;border-radius:12px;color:#fff;font:700 16px/1.2 var(--sans,'Montserrat',system-ui,sans-serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .15s ease,transform .15s ease,box-shadow .15s ease}
-.hero-jump .hero-btn .arr{font-weight:700;transition:transform .15s ease}
-.hero-jump .hero-btn:hover .arr{transform:translateX(3px)}
-.hero-jump .sw-hero-btn{background:#D85F23;box-shadow:none}
-.hero-jump .sw-hero-btn:hover{background:#B74A16;color:#fff;transform:translateY(-2px);box-shadow:none}
-.hero-jump .hero-btn-secondary{background:#15181C;border:1.5px solid #15181C;box-shadow:none}
-.hero-jump .hero-btn-secondary:hover{background:#262B31;border-color:#262B31;color:#fff;transform:translateY(-2px);box-shadow:none}
-.hero-jump .hero-btn:active{transform:scale(.98)}
-.hero-jump .hero-btn:focus-visible{outline:3px solid #D85F23;outline-offset:3px}
-@media(max-width:900px){.hero-jump{gap:12px}.hero-jump .hero-btn{flex:1 1 100%;min-height:56px;font-size:16px}}
-@media(prefers-reduced-motion:reduce){.hero-jump .hero-btn,.hero-jump .hero-btn .arr{transition:none}}
 #selected-work-films,#node-workflows{scroll-margin-top:96px}
 </style>
       </div>
@@ -417,7 +404,6 @@ html{scroll-behavior:smooth}
 
 
 <section class="sec band-white" id="selected-video">
-  <nav class="hero-jump" aria-label="Jump to"><a class="hero-btn sw-hero-btn" href="#selected-work-films">Selected Work <span class="arr" aria-hidden="true">&rarr;</span></a><a class="hero-btn hero-btn-secondary" href="workflows.html" target="_blank" rel="noopener">Node Based Workflows <span class="arr" aria-hidden="true">&rarr;</span></a><a class="hero-btn hero-btn-secondary" href="raw-to-final.html" target="_blank" rel="noopener">Raw to Final Explainer <span class="arr" aria-hidden="true">&rarr;</span></a></nav>
       <style>
 #selected-video .rtf-home{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;background:#1B1F21;color:#F0ECE2;border-radius:18px;padding:clamp(22px,3.4vw,42px);margin:0 0 18px}
 #selected-video .rtf-home .rtf-k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F08A4B;margin:0 0 12px}
