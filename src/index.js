@@ -56,7 +56,10 @@ async function serve(request, env, url) {
 
   const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim());
   if (!m || (!m[1] && !m[2])) return whole();
-  const size = Number(res.headers.get("Content-Length")) || (await measure(env, url, res.headers.get("ETag")));
+  const stated = Number(res.headers.get("Content-Length"));
+  // Asking for everything from the start: send it now, with no wait to count.
+  if (!stated && m[1] && Number(m[1]) === 0 && !m[2]) return whole();
+  const size = stated || (await measure(env, url, res.headers.get("ETag")));
   if (!size) return whole();
   const start = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]));
   const end = m[1] && m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
@@ -83,11 +86,21 @@ const sizes = new Map();
 async function measure(env, url, etag) {
   const key = `${url.pathname} ${etag}`;
   if (sizes.has(key)) return sizes.get(key);
+  const note = new Request(new URL(`/__size/${encodeURIComponent(key)}`, url));
+  const saved = etag && (await caches.default.match(note));
+  if (saved) {
+    const known = Number(await saved.text());
+    sizes.set(key, known);
+    return known;
+  }
   const res = await env.ASSETS.fetch(new Request(url));
   if (res.status !== 200 || !res.body) return 0;
   let total = 0;
   for await (const chunk of chunks(res.body)) total += chunk.length;
-  if (etag) sizes.set(key, total);
+  if (etag && total) {
+    sizes.set(key, total);
+    await caches.default.put(note, new Response(String(total), { headers: { "Cache-Control": "max-age=2592000" } }));
+  }
   return total;
 }
 
