@@ -324,6 +324,15 @@ html{scroll-behavior:smooth}
 .hero-proof b{display:block;color:#fff;font-size:18px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
 .hero-proof span{display:block;margin-top:5px;color:#D5D9DD;font-size:13.5px;line-height:1.4}
 @media(max-width:600px){.hero-proof{grid-template-columns:minmax(0,1fr)}.hero-proof li{padding:11px 16px}.hero-proof li+li{border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+.hero-how{display:grid;gap:12px;align-self:start}
+.hero-how a{display:block;padding:14px 18px;border-radius:12px;background:rgba(5,5,8,.82);border:1px solid rgba(255,255,255,.2);border-left:3px solid #D85F23;text-decoration:none;transition:background .15s ease,border-color .15s ease}
+.hero-how a:hover{background:#1B1D22;border-color:#D85F23}
+.hero-how a:focus-visible{outline:3px solid #FFD27A;outline-offset:3px}
+.hero-how b{display:block;color:#fff;font-size:17px;font-weight:700;line-height:1.25}
+.hero-how b span{color:#F08A4B}
+.hero-how a>span{display:block;margin-top:4px;color:#D5D9DD;font-size:14px;line-height:1.4}
+@media(min-width:901px){.cine-hero{grid-template-rows:auto 1fr;row-gap:28px!important}.cine-copy{grid-column:1;grid-row:1}.hero-how{grid-column:1;grid-row:2}.cine-visual{grid-column:2;grid-row:1/span 2}}
+@media(prefers-reduced-motion:reduce){.hero-how a{transition:none}}
 .reel-films{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0}
 .hero-made{background:#C15334;color:#fff}.hero-made:hover{background:#A8442A}
 .reel-films .btn:focus-visible{outline:3px solid #FFD27A;outline-offset:3px}
@@ -341,6 +350,10 @@ html{scroll-behavior:smooth}
           <li><b>16 AI films</b><span>directed from script to final mix</span></li>
         </ul>
               </div>
+      <nav class="hero-how" aria-label="How the films are made">
+        <a href="raw-to-final.html" target="_blank" rel="noopener"><b>Raw to Final <span aria-hidden="true">&rarr;</span></b><span>Before and after: 21 shot corrections from eight films</span></a>
+        <a href="workflows.html" target="_blank" rel="noopener"><b>Node-based workflows <span aria-hidden="true">&rarr;</span></b><span>How prompts, reference images, frames and clips connect</span></a>
+      </nav>
     </div>
   </div>
 </section>
