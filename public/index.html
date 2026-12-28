@@ -405,9 +405,24 @@ html{scroll-behavior:smooth}
 
 
 
+
+<section class="sec band-white" id="selected-video">
+      <style>
+#selected-video .rtf-home{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:clamp(24px,4vw,48px);align-items:center;background:#101214;color:#FFFFFF;color-scheme:dark;border-radius:18px;padding:clamp(20px,2.5vw,28px) clamp(22px,3vw,36px);margin:0;overflow:hidden}
+#selected-video .rtf-home>div{display:block}#selected-video .rtf-home .rtf-k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F08A4B;margin:0 0 10px}
+#selected-video .rtf-home h3{color:#fff;font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:0 0 10px}
+#selected-video .rtf-home p{color:#C9CED6;font-size:16px;line-height:1.55;margin:0 0 16px;max-width:52ch}
+#selected-video .rtf-go{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;border-radius:999px;background:#FF6600;box-shadow:0 8px 20px rgba(0,0,0,.25);color:#fff;font-weight:700;font-size:15px;text-decoration:none;transition:background .15s ease,transform .15s ease}
+#selected-video .rtf-go:hover{background:#E65A00}#selected-video .rtf-go:active{transform:scale(.98)}#selected-video .rtf-go:focus-visible{outline:3px solid #F08A4B;outline-offset:3px}
+#selected-video .rtf-home figure{margin:0}#selected-video .rtf-home img,#selected-video .rtf-home video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
+#selected-video .rtf-home figcaption{color:#AEB6BC;font-size:13.5px;margin-top:10px}
+@media(max-width:820px){#selected-video .rtf-home{grid-template-columns:minmax(0,1fr);row-gap:18px}}
+@media(prefers-reduced-motion:reduce){#selected-video .rtf-go{transition:none}}
+</style>
+<div class="panels-duo" style="margin-bottom:0"><div class="rtf-home"><div><p class="rtf-k">Before and after</p><h3>Raw to Final: 21 shot corrections from eight films</h3><p>Raw AI takes, the problem in each one, and the finished shot. Three minutes twelve seconds on the eye, the judgment and the corrections behind the films below.</p><a class="rtf-go" href="raw-to-final.html" target="_blank" rel="noopener">View the full breakdown</a></div><figure><video controls controlsList="nodownload" playsinline preload="none" poster="img/thumbnails/raw-to-final-thumbnail.jpg" width="1280" height="720" aria-label="Play Raw to Final, 21 shot corrections from eight films, 3 minutes 12 seconds"><source src="video/raw-to-final-15-shot-corrections.mp4" type="video/mp4">Your browser does not support embedded video. <a href="raw-to-final.html">Watch Raw to Final</a></video><figcaption>Raw to Final &middot; 3:12 &middot; 21 corrections from eight films</figcaption></figure></div></div>
 <style>
-.gd-sec{box-shadow:0 0 0 100vmax #FFFDF9;clip-path:inset(0 -100vmax);background:#FFFDF9;color:#15191C;color-scheme:light;padding:clamp(36px,5vw,64px) 0}
-.gd-sec .gd-in{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.gd-sec{color:#15191C;color-scheme:light;padding:clamp(30px,4vw,46px) 0 clamp(30px,4vw,42px)}
+.gd-sec .gd-in{max-width:none;margin:0;padding:0}
 .gd-sec .gd-k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#C15334;margin:0 0 10px}
 .gd-sec h2{margin:0 0 10px;color:#15191C}
 .gd-sec p{color:#44484A;max-width:68ch;line-height:1.6}
@@ -428,21 +443,7 @@ html{scroll-behavior:smooth}
 <figure><a href="orivex.html#graphic-design"><img src="img/orivex/design/orivex-design-01-poster.jpg" alt="ORIVEX ARC-7 poster key art" loading="lazy"></a><figcaption><a href="orivex.html#graphic-design">ORIVEX ARC-7</a></figcaption></figure>
 </div>
 </div></section>
-
-<section class="sec band-white" id="selected-video">
-      <style>
-#selected-video .rtf-home{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:clamp(24px,4vw,48px);align-items:center;background:#101214;color:#FFFFFF;color-scheme:dark;border-radius:18px;padding:clamp(20px,2.5vw,28px) clamp(22px,3vw,36px);margin:0;overflow:hidden}
-#selected-video .rtf-home>div{display:block}#selected-video .rtf-home .rtf-k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F08A4B;margin:0 0 10px}
-#selected-video .rtf-home h3{color:#fff;font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:0 0 10px}
-#selected-video .rtf-home p{color:#C9CED6;font-size:16px;line-height:1.55;margin:0 0 16px;max-width:52ch}
-#selected-video .rtf-go{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;border-radius:999px;background:#FF6600;box-shadow:0 8px 20px rgba(0,0,0,.25);color:#fff;font-weight:700;font-size:15px;text-decoration:none;transition:background .15s ease,transform .15s ease}
-#selected-video .rtf-go:hover{background:#E65A00}#selected-video .rtf-go:active{transform:scale(.98)}#selected-video .rtf-go:focus-visible{outline:3px solid #F08A4B;outline-offset:3px}
-#selected-video .rtf-home figure{margin:0}#selected-video .rtf-home img,#selected-video .rtf-home video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
-#selected-video .rtf-home figcaption{color:#AEB6BC;font-size:13.5px;margin-top:10px}
-@media(max-width:820px){#selected-video .rtf-home{grid-template-columns:minmax(0,1fr);row-gap:18px}}
-@media(prefers-reduced-motion:reduce){#selected-video .rtf-go{transition:none}}
-</style>
-<div class="panels-duo"><div class="rtf-home"><div><p class="rtf-k">Before and after</p><h3>Raw to Final: 21 shot corrections from eight films</h3><p>Raw AI takes, the problem in each one, and the finished shot. Three minutes twelve seconds on the eye, the judgment and the corrections behind the films below.</p><a class="rtf-go" href="raw-to-final.html" target="_blank" rel="noopener">View the full breakdown</a></div><figure><video controls controlsList="nodownload" playsinline preload="none" poster="img/thumbnails/raw-to-final-thumbnail.jpg" width="1280" height="720" aria-label="Play Raw to Final, 21 shot corrections from eight films, 3 minutes 12 seconds"><source src="video/raw-to-final-15-shot-corrections.mp4" type="video/mp4">Your browser does not support embedded video. <a href="raw-to-final.html">Watch Raw to Final</a></video><figcaption>Raw to Final &middot; 3:12 &middot; 21 corrections from eight films</figcaption></figure></div>
+<div class="panels-duo">
   <div class="wf-panel" id="node-workflows"><div class="wf-txt"><h3>Production guides with reusable workflows</h3><p>Each guide documents how the film was made, then maps the process as a node-based workflow showing how the prompts, reference images, frames and clips connect. The three Callisto&rsquo;s guides are public samples, and full guides for the other films are available on request.</p><a class="wf-go" href="workflows.html" target="_blank" rel="noopener">View node based workflows</a></div><figure><svg viewBox="0 0 500 226" role="img" aria-label="Part of the Pactline workflow: two reference images feed two start frames, and each start frame feeds its clip"><path d="M140 61C166 61 158 39 184 39"/><path d="M140 165C166 165 158 39 184 39"/><path d="M140 61C166 61 158 187 184 187"/><path d="M250 62C250 100 250 126 250 164"/><path d="M316 39C342 39 334 39 360 39"/><path d="M316 187C342 187 334 187 360 187"/><rect x="8" y="38" width="132" height="46" rx="8" fill="#FF9E66"/><text x="19" y="57" class="b">R1 reference</text><text x="19" y="73">Maya, proposal lead</text><rect x="8" y="142" width="132" height="46" rx="8" fill="#FF9E66"/><text x="19" y="161" class="b">R4 reference</text><text x="19" y="177">The office</text><rect x="184" y="16" width="132" height="46" rx="8" fill="#FFC233"/><text x="195" y="35" class="b">S1 start frame</text><text x="195" y="51">Buried in the bid</text><rect x="184" y="164" width="132" height="46" rx="8" fill="#FFC233"/><text x="195" y="183" class="b">S2 start frame</text><text x="195" y="199">The deadline</text><rect x="360" y="16" width="132" height="46" rx="8" fill="#A87DFF"/><text x="371" y="35" class="b">S1 clip</text><text x="371" y="51">6 seconds</text><rect x="360" y="164" width="132" height="46" rx="8" fill="#A87DFF"/><text x="371" y="183" class="b">S2 clip</text><text x="371" y="199">6 seconds</text></svg><figcaption>Part of the Pactline workflow, which has 46 nodes in total.</figcaption></figure></div></div>
   <div class="sec-head" id="selected-work-films"><div><h2>Selected Work</h2></div></div>
   <p class="lede sw-intro">Brand films, training, product launches, commercials, a trailer and a short film.<br><span class="sw-intro-line">I directed each one from concept and script through to sound and final edit.</span></p>
