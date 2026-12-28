@@ -324,18 +324,21 @@ html{scroll-behavior:smooth}
 .hero-proof b{display:block;color:#fff;font-size:18px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
 .hero-proof span{display:block;margin-top:5px;color:#D5D9DD;font-size:13.5px;line-height:1.4}
 @media(max-width:600px){.hero-proof{grid-template-columns:minmax(0,1fr)}.hero-proof li{padding:11px 16px}.hero-proof li+li{border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
-#selected-work-films,#node-workflows{scroll-margin-top:96px}
+.reel-films{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0}
+.hero-made{background:#C15334;color:#fff}.hero-made:hover{background:#A8442A}
+.reel-films .btn:focus-visible{outline:3px solid #FFD27A;outline-offset:3px}
+#selected-work-films,#node-workflows,#how-made{scroll-margin-top:104px}
 </style>
       </div>
       <div class="cine-visual hero-latest">
         <div class="demo-reel" id="demo-reel">
           <video controlsList="nodownload" controls playsinline preload="none" poster="img/showreel-2026-poster-v3.jpg" aria-label="Studio showreel 2026, 1 minute 30 seconds: commercials, brand worlds, characters, Japanese-language work, product films and a short film by David Martin"><source src="video/showreel-2026.mp4?v=8" type="video/mp4">Your browser can&rsquo;t play this video. <a href="video/showreel-2026.mp4?v=8">Download the MP4</a>.</video>
         </div>
-        <p class="reel-films" style="margin:16px 0 0"><a class="btn btn-line btn-sm" style="background:rgba(5,5,8,.78)" href="#selected-work-films">See the films &darr;</a></p>
+        <p class="reel-films"><a class="btn hero-made" href="#how-made">How the films are made &darr;</a><a class="btn btn-line" style="background:rgba(5,5,8,.78)" href="#selected-work-films">See the films &darr;</a></p>
         <ul class="hero-proof" aria-label="Track record">
-          <li><b>Quarter billion+</b><span>YouTube views on DJC Kids, the channel I founded</span></li>
+          <li><b>Quarter billion+</b><span>YouTube views for DJC Media, the animation studio I founded</span></li>
           <li><b>15+ years</b><span>directing and producing video</span></li>
-          <li><b>16 AI films</b><span>concept to final mix, shown below</span></li>
+          <li><b>16 AI films</b><span>directed from script to final mix</span></li>
         </ul>
               </div>
     </div>
@@ -542,7 +545,7 @@ html{scroll-behavior:smooth}
     </div>
 </div>
   <p class="films-yt" style="margin:28px 0 0"><a class="btn btn-ghost" href="https://www.youtube.com/@madebydavidmartin" target="_blank" rel="noopener">Watch all the films on YouTube &rarr;</a></p>
-  <h2 class="made-h">How the films are made</h2>
+  <h2 class="made-h" id="how-made">How the films are made</h2>
 <div class="panels-duo"><div class="rtf-home"><div><p class="rtf-k">Before and after</p><h3>Raw to Final: 21 shot corrections from eight films</h3><p>Raw AI takes, the problem in each one, and the finished shot. Three minutes twelve seconds on the eye, the judgment and the corrections behind the films above.</p><a class="rtf-go" href="raw-to-final.html" target="_blank" rel="noopener">View the full breakdown</a></div><figure><video controls controlsList="nodownload" playsinline preload="none" poster="img/thumbnails/raw-to-final-thumbnail.jpg" width="1280" height="720" aria-label="Play Raw to Final, 21 shot corrections from eight films, 3 minutes 12 seconds"><source src="video/raw-to-final-15-shot-corrections.mp4" type="video/mp4">Your browser does not support embedded video. <a href="raw-to-final.html">Watch Raw to Final</a></video><figcaption>Raw to Final &middot; 3:12 &middot; 21 corrections from eight films</figcaption></figure></div><div class="wf-panel" id="node-workflows"><div class="wf-txt"><h3>Production guides with reusable workflows</h3><p>Each guide documents how the film was made, then maps the process as a node-based workflow showing how the prompts, reference images, frames and clips connect. The three Callisto&rsquo;s guides are public samples, and full guides for the other films are available on request.</p><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto"><a class="wf-go" style="margin-top:0" href="guides/callistos-make-it-right-production-guide.html" target="_blank" rel="noopener">Sample Production Plan</a><a class="wf-go" style="margin-top:0" href="workflows.html" target="_blank" rel="noopener">View node based workflows</a></div></div><figure><svg viewBox="0 0 500 226" role="img" aria-label="Part of the Pactline workflow: two reference images feed two start frames, and each start frame feeds its clip"><path d="M140 61C166 61 158 39 184 39"/><path d="M140 165C166 165 158 39 184 39"/><path d="M140 61C166 61 158 187 184 187"/><path d="M250 62C250 100 250 126 250 164"/><path d="M316 39C342 39 334 39 360 39"/><path d="M316 187C342 187 334 187 360 187"/><rect x="8" y="38" width="132" height="46" rx="8" fill="#FF9E66"/><text x="19" y="57" class="b">R1 reference</text><text x="19" y="73">Maya, proposal lead</text><rect x="8" y="142" width="132" height="46" rx="8" fill="#FF9E66"/><text x="19" y="161" class="b">R4 reference</text><text x="19" y="177">The office</text><rect x="184" y="16" width="132" height="46" rx="8" fill="#FFC233"/><text x="195" y="35" class="b">S1 start frame</text><text x="195" y="51">Buried in the bid</text><rect x="184" y="164" width="132" height="46" rx="8" fill="#FFC233"/><text x="195" y="183" class="b">S2 start frame</text><text x="195" y="199">The deadline</text><rect x="360" y="16" width="132" height="46" rx="8" fill="#A87DFF"/><text x="371" y="35" class="b">S1 clip</text><text x="371" y="51">6 seconds</text><rect x="360" y="164" width="132" height="46" rx="8" fill="#A87DFF"/><text x="371" y="183" class="b">S2 clip</text><text x="371" y="199">6 seconds</text></svg><figcaption>Part of the Pactline workflow, which has 46 nodes in total.</figcaption></figure></div></div>
 </section>
 
