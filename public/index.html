@@ -315,23 +315,26 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 @media(max-width:900px){.cine::after{background:linear-gradient(180deg,rgba(5,5,8,.55),rgba(5,5,8,.35) 55%,rgba(5,5,8,.6))}}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.hero-proof{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.16);border-radius:12px}
+.hero-proof{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .hero-proof li{padding:14px 16px;margin:0}
 .hero-proof li+li{border-left:1px solid rgba(255,255,255,.14)}
 .hero-proof b{display:block;color:#fff;font-size:18px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
 .hero-proof span{display:block;margin-top:5px;color:#D5D9DD;font-size:13.5px;line-height:1.4}
 @media(max-width:600px){.hero-proof{grid-template-columns:minmax(0,1fr)}.hero-proof li{padding:11px 16px}.hero-proof li+li{border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
 .hero-how{display:grid;gap:12px;align-self:start}
-.hero-how a{display:block;padding:14px 18px;border-radius:12px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.2);border-left:3px solid #D85F23;text-decoration:none;transition:background .15s ease,border-color .15s ease}
-.hero-how a:hover{background:rgba(255,255,255,.09);border-color:#D85F23}
+.hero-how a{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:18px;align-items:center;padding:16px 18px 16px 20px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.3);text-decoration:none;transition:background .2s cubic-bezier(.22,1,.36,1),border-color .2s cubic-bezier(.22,1,.36,1)}
+.hero-how a:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.6)}
 .hero-how a:focus-visible{outline:3px solid #FFD27A;outline-offset:3px}
-.hero-how b{display:block;color:#fff;font-size:17px;font-weight:700;line-height:1.25}
-.hero-how b span{color:#F08A4B}
-.hero-how a>span{display:block;margin-top:4px;color:#D5D9DD;font-size:14px;line-height:1.4}
+.hero-how b{grid-column:1;color:#fff;font-size:17px;font-weight:700;line-height:1.25}
+.hero-how a>span{grid-column:1;margin-top:4px;color:#D5D9DD;font-size:14px;line-height:1.4}
+.hero-how a>i{grid-column:2;grid-row:1/span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#C15334;color:#fff;transition:background .2s cubic-bezier(.22,1,.36,1)}
+.hero-how i svg{width:20px;height:20px;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.hero-how a:hover>i{background:#D85F23}.hero-how a:hover i svg{transform:translateX(3px)}.hero-how a:active>i{background:#A8442A}
 @media(max-width:900px){.hero-proof{margin-top:0}}
-@media(min-width:901px){.cine-hero{row-gap:12px!important}.cine-copy{grid-column:1;grid-row:1}.cine-visual{grid-column:2;grid-row:1}.hero-proof,.hero-how{grid-column:1/-1}.hero-proof{margin:24px 0 0}.hero-proof li{padding:18px 22px}.hero-proof li+li{padding-left:22px}.hero-proof b{font-size:21px}.hero-proof span{font-size:14.5px}.hero-how{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-how a{padding:18px 22px}.hero-how b{font-size:18px}.hero-how a>span{font-size:14.5px}}
-@media(min-width:1200px){.hero-proof{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){.hero-how a{transition:none}}
+@media(min-width:901px){.cine-hero{row-gap:12px!important}.cine-copy{grid-column:1;grid-row:1}.cine-visual{grid-column:2;grid-row:1}.hero-proof,.hero-how{grid-column:1/-1}.hero-proof{margin:24px 0 0}.hero-proof li{padding:18px 22px}.hero-proof li+li{padding-left:22px}.hero-proof b{font-size:21px}.hero-proof span{font-size:14.5px}.hero-how{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-how a{padding:18px 20px 18px 22px}.hero-how b{font-size:18px}.hero-how a>span{font-size:14.5px}}
+.hero-proof li:first-child{padding-left:0!important}@media(max-width:600px){.hero-proof li{padding-left:0!important}}@media(min-width:901px){.hero-proof{margin:20px 0 8px!important}}
+@media(min-width:1200px){.hero-proof{grid-template-columns:minmax(0,1.6fr) minmax(0,.95fr) minmax(0,1.05fr)}}
+@media(prefers-reduced-motion:reduce){.hero-how a,.hero-how a>i,.hero-how i svg{transition:none}.hero-how a:hover i svg{transform:none}}
 #selected-work-films,#node-workflows,#how-made{scroll-margin-top:104px}
 </style>
       </div>
@@ -346,8 +349,8 @@ html{scroll-behavior:smooth}
         <li><b>200+ videos</b><span>from hand-drawn animation to AI film</span></li>
       </ul>
       <nav class="hero-how" aria-label="How the films are made">
-        <a href="raw-to-final.html" target="_blank" rel="noopener"><b>Raw to Final <span aria-hidden="true">&rarr;</span></b><span>Before and after: 21 shot corrections from eight films</span></a>
-        <a href="workflows.html" target="_blank" rel="noopener"><b>Node-based workflows <span aria-hidden="true">&rarr;</span></b><span>How prompts, reference images, frames and clips connect</span></a>
+        <a href="raw-to-final.html" target="_blank" rel="noopener"><b>Raw to Final</b><span>Before and after: 21 shot corrections from eight films</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        <a href="workflows.html" target="_blank" rel="noopener"><b>Node-based workflows</b><span>How prompts, reference images, frames and clips connect</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
       </nav>
     </div>
   </div>
