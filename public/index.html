@@ -311,7 +311,9 @@ main .band-sage .btn-line:hover{background:#9C3D22;border-color:#9C3D22;color:#f
 .cine::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,8,.72) 0%,rgba(5,5,8,.45) 42%,rgba(5,5,8,.08) 72%,rgba(5,5,8,.25) 100%);pointer-events:none}
 .cine-in{position:relative;z-index:2}
 .cine-hero .cine-lede{border-left:3px solid #D85F23;padding-left:16px;margin-top:26px}
-@media(min-width:901px){.cine-hero{padding:clamp(20px,3vw,44px) 0 clamp(28px,4vw,56px)}}
+/* Dec 28, 2026: hero top and bottom space cut by 10% (David) */
+.cine .cine-in{padding-top:calc(clamp(36px,5vw,64px)*.9);padding-bottom:calc(clamp(40px,5vw,64px)*.9)}
+@media(min-width:901px){.cine-hero{padding:calc(clamp(20px,3vw,44px)*.9) 0 calc(clamp(28px,4vw,56px)*.9)}}
 @media(max-width:900px){.cine::after{background:linear-gradient(180deg,rgba(5,5,8,.55),rgba(5,5,8,.35) 55%,rgba(5,5,8,.6))}}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -333,7 +335,7 @@ html{scroll-behavior:smooth}
 @media(max-width:900px){.hero-proof{margin-top:0}}
 @media(min-width:901px){.cine-hero{row-gap:12px!important}.cine-copy{grid-column:1;grid-row:1}.cine-visual{grid-column:2;grid-row:1}.hero-proof,.hero-how{grid-column:1/-1}.hero-proof{margin:24px 0 0}.hero-proof li{padding:18px 22px}.hero-proof li+li{padding-left:22px}.hero-proof b{font-size:21px}.hero-proof span{font-size:14.5px}.hero-how{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-how a{padding:18px 20px 18px 22px}.hero-how b{font-size:18px}.hero-how a>span{font-size:14.5px}}
 .hero-proof li:first-child{padding-left:0!important}@media(max-width:600px){.hero-proof li{padding-left:0!important}}@media(min-width:901px){.hero-proof{margin:20px 0 8px!important}}
-@media(min-width:1200px){.hero-proof{grid-template-columns:minmax(0,1.6fr) minmax(0,.95fr) minmax(0,1.05fr)}}
+.hero-proof span,.hero-how a>span{text-wrap:balance}@media(min-width:901px){.hero-proof{grid-template-columns:minmax(0,1fr) auto auto}.hero-proof li+li span{white-space:nowrap}.hero-proof li+li{padding-right:clamp(16px,3vw,44px)}.hero-proof li:last-child{padding-right:0}}
 @media(prefers-reduced-motion:reduce){.hero-how a,.hero-how a>i,.hero-how i svg{transition:none}.hero-how a:hover i svg{transform:none}}
 #selected-work-films,#node-workflows,#how-made{scroll-margin-top:104px}
 </style>
