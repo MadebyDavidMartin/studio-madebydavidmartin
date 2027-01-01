@@ -6,6 +6,8 @@
 const ASSET = /\.(css|js|jpe?g|png|svg|webp|gif|mp4|mp3|ico|woff2?|pdf)$/i;
 const MEDIA = /\.(mp4|mp3|webm|mov|m4a)$/i;
 const CHUNK = 256 * 1024;
+// Proof of ownership for Google Search Console. Do not remove.
+const GOOGLE = "/google23c59216a22964e7.html";
 const LEGACY = {
   "/fizola": "/fizzypop",
   "/fizola.html": "/fizzypop",
@@ -60,6 +62,9 @@ export default {
 
 async function route(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === GOOGLE) {
+      return new Response(`google-site-verification: ${GOOGLE.slice(1)}`, { headers: { "content-type": "text/html; charset=utf-8" } });
+    }
 
     if (url.hostname.startsWith("fizola.")) {
       if (url.pathname === "/") {
