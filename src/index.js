@@ -13,8 +13,52 @@ const LEGACY = {
   "/lab.html": "/method#lab",
 };
 
+// Security headers, added to every answer. If the site starts to load something
+// from a new outside address, add that address to the policy below.
+const SECURITY = {
+  "Strict-Transport-Security": 'max-age=31536000',
+  "X-Content-Type-Options": 'nosniff',
+  "X-Frame-Options": 'SAMEORIGIN',
+  "Referrer-Policy": 'strict-origin-when-cross-origin',
+  "Permissions-Policy": 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+  "Content-Security-Policy": [
+    "default-src 'self'",
+    "script-src 'self' 'unsafe-inline' https://studio.madebydavidmartin.com https://static.cloudflareinsights.com",
+    "style-src 'self' 'unsafe-inline' https://studio.madebydavidmartin.com https://fonts.googleapis.com https://api.fontshare.com",
+    "font-src 'self' data: https://studio.madebydavidmartin.com https://fonts.gstatic.com https://cdn.fontshare.com",
+    "img-src 'self' data: blob: https://studio.madebydavidmartin.com https://i.ytimg.com",
+    "media-src 'self' blob: https://studio.madebydavidmartin.com",
+    "frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com",
+    "connect-src 'self' https://studio.madebydavidmartin.com https://formsubmit.co https://cloudflareinsights.com",
+    "form-action 'self' https://formsubmit.co",
+    "base-uri 'self'",
+    "object-src 'none'",
+    "frame-ancestors 'self'",
+    "upgrade-insecure-requests",
+  ].join("; "),
+};
+// Business paperwork stays out of search results.
+const UNLISTED = /^\/looker-docs\//i;
+
+function secure(res, pathname) {
+  const out = new Response(res.body, res);
+  const page = /text\/html/i.test(out.headers.get("Content-Type") || "");
+  for (const [name, value] of Object.entries(SECURITY)) {
+    // The content policy is for pages; PDF viewers and media do not need it.
+    if (name === "Content-Security-Policy" && !page) continue;
+    out.headers.set(name, value);
+  }
+  if (UNLISTED.test(pathname)) out.headers.set("X-Robots-Tag", "noindex");
+  return out;
+}
+
 export default {
   async fetch(request, env) {
+    return secure(await route(request, env), new URL(request.url).pathname);
+  },
+};
+
+async function route(request, env) {
     const url = new URL(request.url);
 
     if (url.hostname.startsWith("fizola.")) {
@@ -34,8 +78,7 @@ export default {
       return Response.redirect(new URL(LEGACY[url.pathname], url).toString(), 301);
     }
     return serve(request, env, url);
-  },
-};
+}
 
 // Static files ignore Range requests, but Safari and iPhones need them to play
 // video, and every browser needs them to skip ahead. So films and audio are
