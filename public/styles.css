@@ -1319,3 +1319,13 @@ main .band.slate.has-banner.banner-about::after{background-image:url(/img/hero-a
 @media (min-width:1000px) and (max-width:1279px){.site-head .dd-btn{font-size:13.5px;padding:8px 6px}}
 @media (min-width:1000px) and (max-width:1099px){.site-head .dd-btn{font-size:13px;padding:8px 5px}}
 @media (max-width:999px){.site-head .dd-btn{font-size:16px;padding:12px 10px}}
+
+/* Phone and tablet menu (Dec 31, 2026): the header is sticky, so an open menu taller than the
+   screen could not be scrolled. The open menu now scrolls inside the space below the logo row. */
+@media (max-width:999px){
+  .site-head .nav.open{flex:0 0 auto;flex-wrap:nowrap;justify-content:flex-start;
+    max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px - env(safe-area-inset-top,0px));
+    overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+    padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+  .site-head .nav.open > *{flex-shrink:0}
+}
